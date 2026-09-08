@@ -1,0 +1,11 @@
+PSELDnet C3 recon smoke (2026-07-18), env: system torch 2.5.1+cu121 + torchaudio 2.5.1+cu121, RTX 2080 Ti
+-----------------------------------------------------------------------------------------------------
+torch 2.5.1+cu121  cuda True
+input FOA: <ROOT>/mmhoa/data/starss23/foa_dev/dev-test-tau/fold4_room10_mix001.wav
+  native sr 24000 Hz (== PSELDnet target, no resample), shape (3308863, 4) = 4-ch FOA
+FRONT-END (repo src/utils/feature.py LogmelIV_Extractor) ran on 10 s chunk:
+  output logmelIV feature = (1, 7, 1001, 64)  [4 logmel + 3 active-intensity, 64 mel, 1001 frames]
+CHECKPOINT mACCDOA-HTSAT-0.567.ckpt (140 MB) loaded: 227 tensors, Lightning state_dict
+  bundles af_extractor (LogmelIV) + net._orig_mod.* (HTS-AT, torch.compile-wrapped)
+  output head net._orig_mod.tscam_conv.weight = (1530, 768, 2, 3) = ~510-class x 3-xyz ACCDOA head
+VERDICT: weights load + FOA->logmelIV front-end runs on real STARSS23 FOA in THIS env. GO.

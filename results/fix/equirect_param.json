@@ -1,0 +1,96 @@
+{
+  "sign": 1.0,
+  "rows": [
+    {
+      "tag": "fold3_room12_mix003_574",
+      "n": 27,
+      "azmae_geo": 17.1,
+      "gt_span": 44.0,
+      "azmae_learned_loso": 65.3
+    },
+    {
+      "tag": "fold3_room21_mix020_102",
+      "n": 27,
+      "azmae_geo": 1.0,
+      "gt_span": 25.0,
+      "azmae_learned_loso": 11.8
+    },
+    {
+      "tag": "fold3_room21_mix020_480",
+      "n": 27,
+      "azmae_geo": 34.3,
+      "gt_span": 37.0,
+      "azmae_learned_loso": 25.5
+    },
+    {
+      "tag": "fold3_room22_mix008_383",
+      "n": 27,
+      "azmae_geo": 38.2,
+      "gt_span": 60.0,
+      "azmae_learned_loso": 157.5
+    },
+    {
+      "tag": "fold4_room15_mix004_1205",
+      "n": 27,
+      "azmae_geo": 7.1,
+      "gt_span": 49.0,
+      "azmae_learned_loso": 1.2
+    },
+    {
+      "tag": "fold4_room15_mix010_1306",
+      "n": 27,
+      "azmae_geo": 5.5,
+      "gt_span": 30.0,
+      "azmae_learned_loso": 16.3
+    },
+    {
+      "tag": "fold4_room15_mix010_1369",
+      "n": 27,
+      "azmae_geo": 6.3,
+      "gt_span": 48.0,
+      "azmae_learned_loso": 18.3
+    },
+    {
+      "tag": "fold4_room23_mix011_257",
+      "n": 27,
+      "azmae_geo": 10.0,
+      "gt_span": 58.0,
+      "azmae_learned_loso": 25.6
+    },
+    {
+      "tag": "fold4_room23_mix011_452",
+      "n": 27,
+      "azmae_geo": 9.7,
+      "gt_span": 36.0,
+      "azmae_learned_loso": 60.8
+    },
+    {
+      "tag": "fold4_room23_mix011_644",
+      "n": 27,
+      "azmae_geo": 2.3,
+      "gt_span": 38.0,
+      "azmae_learned_loso": 19.7
+    },
+    {
+      "tag": "fold4_room24_mix012_1513",
+      "n": 27,
+      "azmae_geo": 101.9,
+      "gt_span": 43.0,
+      "azmae_learned_loso": 91.3
+    },
+    {
+      "tag": "fold4_room24_mix012_445",
+      "n": 27,
+      "azmae_geo": 120.9,
+      "gt_span": 57.0,
+      "azmae_learned_loso": 102.1
+    },
+    {
+      "tag": "fold4_room24_mix012_725",
+      "n": 27,
+      "azmae_geo": 135.5,
+      "gt_span": 59.0,
+      "azmae_learned_loso": 164.0
+    }
+  ]
+}

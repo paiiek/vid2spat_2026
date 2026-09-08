@@ -1,0 +1,47 @@
+{
+ "tag": "fold3_room6_mix001_660",
+ "kind": "static",
+ "class_names": [
+  "instrument"
+ ],
+ "gt_span": 0.0,
+ "scores": {
+  "visage_raw": {
+   "azmae_ew": 40.97,
+   "azmae_hi": 41.58,
+   "dAz_point": 40.97,
+   "r": 0.0,
+   "est_span": 10.75,
+   "gt_span": 0.0,
+   "span_comp": 10752295.685
+  },
+  "omni_wxyz": {
+   "azmae_ew": 41.7,
+   "azmae_hi": 38.03,
+   "dAz_point": 36.67,
+   "r": 0.0,
+   "est_span": 3.09,
+   "gt_span": 0.0,
+   "span_comp": 3093653.107
+  },
+  "omni_acn": {
+   "azmae_ew": 2.86,
+   "azmae_hi": 3.15,
+   "dAz_point": 2.86,
+   "r": 0.0,
+   "est_span": 2.4,
+   "gt_span": 0.0,
+   "span_comp": 2404888.153
+  },
+  "omni_best": {
+   "azmae_ew": 2.86,
+   "azmae_hi": 3.15,
+   "dAz_point": 2.86,
+   "r": 0.0,
+   "est_span": 2.4,
+   "gt_span": 0.0,
+   "span_comp": 2404888.153
+  }
+ },
+ "best_hyp": "acn"
+}

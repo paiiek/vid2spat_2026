@@ -1,0 +1,27 @@
+{
+ "tag": "fold4_room24_mix012_445",
+ "clip": "fold4_room24_mix012",
+ "split": "dev-test-sony",
+ "win_f": [
+  445,
+  494
+ ],
+ "win_t": [
+  44.5,
+  49.5
+ ],
+ "gt_span_deg": 57.0,
+ "visage_raw_span_deg": 502.8,
+ "omni_raw_span_deg": 561.4,
+ "gt_span_robust_deg": 48.4,
+ "visage_span_robust_deg": 141.3,
+ "omni_span_robust_deg": 191.0,
+ "gt_endpoint_excursion_deg": 54.0,
+ "files": {
+  "gt": "STARSS23 metadata_dev",
+  "raw_visage": "<ROOT>/mmhoa/icassp2027/spike_week12/V1b_phase2_dirfix/foa/fold4_room24_mix012_445.visage_sam2.foa.wav",
+  "raw_omni": "<ROOT>/mmhoa/icassp2027/spike_week12/V1c_omniaudio/foa/fold4_room24_mix012_445.omni_wxyz.wav",
+  "fix": "<ROOT>/mmhoa/icassp2027/spike_week12/V1b_phase2_dirfix/foa/fold4_room24_mix012_445.resteer_pred.wav"
+ },
+ "note": "Per-exemplar spans only. *_raw_span_deg = raw min-max (estimates unwrapped); *_robust_deg = circ_span_deg (5-95th pct about the circular mean), which is the paper's/verdicts' span metric and the one the caption quotes. Authoritative AGGREGATE span-compression numbers are in the verdicts, not here. The figure carries no inline numeric annotation by design: the caption is the single source."
+}

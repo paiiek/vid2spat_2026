@@ -1,0 +1,47 @@
+{
+  "clip": "03_drone13",
+  "window_t0": 2.0,
+  "per_condition": {
+    "correct": {
+      "est_span_deg": 144.82,
+      "azmae": 110.631,
+      "corr": 0.5416,
+      "sign_flip": false,
+      "gt_span": 26.81
+    },
+    "reversed": {
+      "est_span_deg": 241.03,
+      "azmae": 97.244,
+      "corr": -0.2798,
+      "sign_flip": false,
+      "gt_span": 26.81
+    },
+    "static": {
+      "est_span_deg": 244.37,
+      "azmae": 82.367,
+      "corr": -0.6005,
+      "sign_flip": false,
+      "gt_span": 26.81
+    }
+  },
+  "between": {
+    "correct_vs_reversed": {
+      "rms_az_diff_deg": 106.01,
+      "median_abs_diff_deg": 94.12,
+      "between_corr": -0.3525,
+      "n": 99
+    },
+    "correct_vs_static": {
+      "rms_az_diff_deg": 123.94,
+      "median_abs_diff_deg": 125.09,
+      "between_corr": -0.1466,
+      "n": 99
+    },
+    "reversed_vs_static": {
+      "rms_az_diff_deg": 86.95,
+      "median_abs_diff_deg": 62.07,
+      "between_corr": 0.2867,
+      "n": 99
+    }
+  }
+}

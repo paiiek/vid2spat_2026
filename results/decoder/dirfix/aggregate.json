@@ -1,0 +1,38 @@
+{
+  "real": {
+    "n": 156,
+    "psi_mean": 0.5059,
+    "psi_std": 0.1376,
+    "psi_median": 0.5136,
+    "direct_pct": 49.41,
+    "psi_moving": 0.5756,
+    "psi_static": 0.4985
+  },
+  "oracle": {
+    "n": 156,
+    "psi_mean": 0.0,
+    "psi_std": 0.0,
+    "psi_median": 0.0,
+    "direct_pct": 100.0,
+    "psi_moving": 0.0,
+    "psi_static": 0.0
+  },
+  "visage": {
+    "n": 156,
+    "psi_mean": 0.4937,
+    "psi_std": 0.1973,
+    "psi_median": 0.4616,
+    "direct_pct": 50.63,
+    "psi_moving": 0.509,
+    "psi_static": 0.4921
+  },
+  "omni": {
+    "n": 156,
+    "psi_mean": 0.3019,
+    "psi_std": 0.2318,
+    "psi_median": 0.317,
+    "direct_pct": 69.81,
+    "psi_moving": 0.3735,
+    "psi_static": 0.2942
+  }
+}

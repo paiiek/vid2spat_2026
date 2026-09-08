@@ -1,0 +1,44 @@
+% SCALED master results table --- vid2spatial ICASSP 2027 (C4 scale-up)
+% Numbers trace to: C4_scaleup/results/aggregate_c4.json, multiseed_c4.json.
+% GT = STARSS23 optical-mocap per-source DoA (tracker-independent).
+% n = 15 moving + 141 static windows across 67 sources / 13 rooms (exhaustive over the
+%     video-available STARSS23 subset). Windows NESTED within 67 sources -> both per-window and
+%     cluster-robust (per-source) 95% bootstrap CIs are reported. seed 0 main table.
+\begin{table*}[t]
+\centering
+\caption{Trajectory fidelity on STARSS23 optical-mocap DoA (energy-weighted, native intensity-vector),
+scaled to 15+141 windows across 67 sources/13 rooms. Two recent video-to-spatial-audio
+generators fail to place the source (raw AzMAE far above the $\sim$15--20$^\circ$ reverb floor); a
+training-free geometric re-steer of the generator's \emph{own} omni content along the true trajectory
+is near-perfect (oracle) and the deployable predicted variant recovers gross placement. Brackets are
+95\% bootstrap CIs. Because the 67 sources each contribute several windows, we give both the
+per-window CI and the cluster-robust per-source mean.}
+\label{tab:main_scaled}
+\small
+\begin{tabular}{llcccc}
+\toprule
+Model & Variant & \multicolumn{2}{c}{AzMAE $\downarrow$ per-window (mean [95\% CI] $^\circ$)}
+      & \multicolumn{2}{c}{AzMAE per-source (mean [95\% CI] $^\circ$)} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+ & & moving & static & moving & static \\
+\midrule
+\multirow{3}{*}{\shortstack[l]{ViSAGe\\ \scriptsize AR-DAC, FoV-crop}}
+ & raw                & 42.32 [28.25,58.61] & 45.98 [40.26,51.99] & 39.83 [26.78,53.0] & 49.98 [41.51,59.29] \\
+ & predicted re-steer & 14.27 [10.24,18.87] & 5.41 [4.74,6.13] & 14.35 [10.14,19.15] & 6.26 [5.18,7.55] \\
+ & oracle re-steer    & \textbf{0.42 [0.32,0.51]} & \textbf{0.02 [0.01,0.03]} & \textbf{0.43 [0.31,0.55]} & \textbf{0.02 [0.01,0.04]} \\
+\midrule
+\multirow{3}{*}{\shortstack[l]{OmniAudio\\ \scriptsize diffusion, native 360}}
+ & raw$^{\S}$       & 70.15 [58.44,82.52] & 61.44 [56.22,66.74] & 67.49 [53.98,80.74] & 65.14 [57.17,72.93] \\
+ & predicted re-steer & 13.37 [9.43,18.06] & 5.38 [4.73,6.13] & 13.85 [8.84,20.44] & 6.19 [5.11,7.44] \\
+ & oracle re-steer    & \textbf{0.39 [0.32,0.47]} & \textbf{0.02 [0.01,0.03]} & \textbf{0.39 [0.3,0.49]} & \textbf{0.02 [0.01,0.03]} \\
+\bottomrule
+\end{tabular}
+\vspace{2pt}
+\begin{flushleft}\scriptsize
+Multi-seed raw AzMAE (0 seeds, subset): ViSAGe moving ---, static ---;
+OmniAudio moving ---, static --- --- every run stays catastrophic.
+$^{\S}$ OmniAudio raw = per-window best of two channel orderings (charitable). Raw span-compression
+(moving) ViSAGe 2.96$\times$, OmniAudio
+5.96$\times$ (over-spin). Windows nested within 67 sources.
+\end{flushleft}
+\end{table*}

@@ -1,0 +1,1430 @@
+{
+  "per_seg": [
+    {
+      "model": "visage",
+      "tag": "fold3_room12_mix003_574",
+      "kind": "moving",
+      "class": "domestic",
+      "raw": {
+        "doa_err": 32.68,
+        "omni_mrstft": 0.0005666566881555766,
+        "omni_logmel": 0.0005885649303550606,
+        "dir3_mrstft": 1.0854907876984294,
+        "full4_mrstft": 0.814259754945861
+      },
+      "pred": {
+        "doa_err": 7.96,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.34347213025467854,
+        "full4_mrstft": 0.2576040976910089
+      },
+      "orac": {
+        "doa_err": 0.37,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.0,
+        "full4_mrstft": 0.0
+      }
+    },
+    {
+      "model": "visage",
+      "tag": "fold4_room24_mix012_445",
+      "kind": "moving",
+      "class": "domestic",
+      "raw": {
+        "doa_err": 43.35,
+        "omni_mrstft": 0.0012800755827640845,
+        "omni_logmel": 0.0017197789948277026,
+        "dir3_mrstft": 0.9126713869982419,
+        "full4_mrstft": 0.6848235591443723
+      },
+      "pred": {
+        "doa_err": 9.36,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.34057591237199647,
+        "full4_mrstft": 0.25543193427899735
+      },
+      "orac": {
+        "doa_err": 0.42,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.0,
+        "full4_mrstft": 0.0
+      }
+    },
+    {
+      "model": "visage",
+      "tag": "fold4_room15_mix004_1205",
+      "kind": "moving",
+      "class": "instrument",
+      "raw": {
+        "doa_err": 35.73,
+        "omni_mrstft": 0.001400165128437709,
+        "omni_logmel": 0.0017814357001160865,
+        "dir3_mrstft": 1.0729186161695738,
+        "full4_mrstft": 0.80503900340929
+      },
+      "pred": {
+        "doa_err": 7.73,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.4659661908379302,
+        "full4_mrstft": 0.34947464312844767
+      },
+      "orac": {
+        "doa_err": 0.65,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.0,
+        "full4_mrstft": 0.0
+      }
+    },
+    {
+      "model": "visage",
+      "tag": "fold4_room24_mix012_725",
+      "kind": "moving",
+      "class": "domestic",
+      "raw": {
+        "doa_err": 18.48,
+        "omni_mrstft": 0.0005712716562667915,
+        "omni_logmel": 0.000587869096191492,
+        "dir3_mrstft": 1.0328325571753862,
+        "full4_mrstft": 0.7747672357956064
+      },
+      "pred": {
+        "doa_err": 9.96,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.3548682029348807,
+        "full4_mrstft": 0.26615115220116053
+      },
+      "orac": {
+        "doa_err": 0.3,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.0,
+        "full4_mrstft": 0.0
+      }
+    },
+    {
+      "model": "visage",
+      "tag": "fold3_room21_mix020_480",
+      "kind": "moving",
+      "class": "domestic",
+      "raw": {
+        "doa_err": 113.11,
+        "omni_mrstft": 0.001206160025580948,
+        "omni_logmel": 0.0006438129900107303,
+        "dir3_mrstft": 1.4620567042477968,
+        "full4_mrstft": 1.096844068192243
+      },
+      "pred": {
+        "doa_err": 20.38,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.5207816872778482,
+        "full4_mrstft": 0.39058626545838615
+      },
+      "orac": {
+        "doa_err": 0.23,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.0,
+        "full4_mrstft": 0.0
+      }
+    },
+    {
+      "model": "visage",
+      "tag": "fold4_room15_mix010_1306",
+      "kind": "moving",
+      "class": "instrument",
+      "raw": {
+        "doa_err": 7.96,
+        "omni_mrstft": 0.002219746119687298,
+        "omni_logmel": 0.0037930673809235278,
+        "dir3_mrstft": 0.9150047288930283,
+        "full4_mrstft": 0.686808483199693
+      },
+      "pred": {
+        "doa_err": 6.31,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.4689671512236904,
+        "full4_mrstft": 0.35172536341776783
+      },
+      "orac": {
+        "doa_err": 0.7,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.0,
+        "full4_mrstft": 0.0
+      }
+    },
+    {
+      "model": "visage",
+      "tag": "fold4_room23_mix011_452",
+      "kind": "moving",
+      "class": "domestic",
+      "raw": {
+        "doa_err": 29.23,
+        "omni_mrstft": 0.003990118576787995,
+        "omni_logmel": 0.003854455663930919,
+        "dir3_mrstft": 0.940780245225067,
+        "full4_mrstft": 0.7065827135629973
+      },
+      "pred": {
+        "doa_err": 22.06,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.41314794896859014,
+        "full4_mrstft": 0.3098609617264426
+      },
+      "orac": {
+        "doa_err": 0.4,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.0,
+        "full4_mrstft": 0.0
+      }
+    },
+    {
+      "model": "visage",
+      "tag": "fold3_room22_mix008_383",
+      "kind": "moving",
+      "class": "domestic",
+      "raw": {
+        "doa_err": 23.12,
+        "omni_mrstft": 0.0005564643447319865,
+        "omni_logmel": 0.0006342895019480835,
+        "dir3_mrstft": 1.5207476237267743,
+        "full4_mrstft": 1.1406998338812637
+      },
+      "pred": {
+        "doa_err": 26.58,
+        "omni_mrstft": 0.00045892925815634765,
+        "omni_logmel": 0.0008165218712029919,
+        "dir3_mrstft": 0.5661139619906502,
+        "full4_mrstft": 0.42470020380752677
+      },
+      "orac": {
+        "doa_err": 0.39,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.0,
+        "full4_mrstft": 0.0
+      }
+    },
+    {
+      "model": "visage",
+      "tag": "fold4_room15_mix001_17",
+      "kind": "static",
+      "class": "instrument",
+      "raw": {
+        "doa_err": 19.99,
+        "omni_mrstft": 0.0014909145362826893,
+        "omni_logmel": 0.0012031782781649985,
+        "dir3_mrstft": 1.3021852163555603,
+        "full4_mrstft": 0.9770116409007409
+      },
+      "pred": {
+        "doa_err": 13.44,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.43429885681666636,
+        "full4_mrstft": 0.32572414261249977
+      },
+      "orac": {
+        "doa_err": 0.01,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.0,
+        "full4_mrstft": 0.0
+      }
+    },
+    {
+      "model": "visage",
+      "tag": "fold4_room15_mix003_1872",
+      "kind": "static",
+      "class": "instrument",
+      "raw": {
+        "doa_err": 30.68,
+        "omni_mrstft": 0.0007778779011598056,
+        "omni_logmel": 0.0008123222334385175,
+        "dir3_mrstft": 1.1957916480263113,
+        "full4_mrstft": 0.8970382054950234
+      },
+      "pred": {
+        "doa_err": 2.47,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.2321806659513795,
+        "full4_mrstft": 0.17413549946353463
+      },
+      "orac": {
+        "doa_err": 0.05,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.0,
+        "full4_mrstft": 0.0
+      }
+    },
+    {
+      "model": "visage",
+      "tag": "fold4_room23_mix010_73",
+      "kind": "static",
+      "class": "domestic",
+      "raw": {
+        "doa_err": 48.51,
+        "omni_mrstft": 0.00365621059808345,
+        "omni_logmel": 0.004414290193591211,
+        "dir3_mrstft": 1.1801013817701334,
+        "full4_mrstft": 0.885990088977121
+      },
+      "pred": {
+        "doa_err": 9.68,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.3645828338544262,
+        "full4_mrstft": 0.27343712539081966
+      },
+      "orac": {
+        "doa_err": 0.0,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.0,
+        "full4_mrstft": 0.0
+      }
+    },
+    {
+      "model": "visage",
+      "tag": "fold3_room22_mix007_738",
+      "kind": "static",
+      "class": "music",
+      "raw": {
+        "doa_err": 47.17,
+        "omni_mrstft": 0.0016189479790222135,
+        "omni_logmel": 0.0012942420660228924,
+        "dir3_mrstft": 1.6205730839808972,
+        "full4_mrstft": 1.2158345499804284
+      },
+      "pred": {
+        "doa_err": 10.34,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.3874005799090206,
+        "full4_mrstft": 0.29055043493176547
+      },
+      "orac": {
+        "doa_err": 0.0,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.0,
+        "full4_mrstft": 0.0
+      }
+    },
+    {
+      "model": "omni",
+      "tag": "fold3_room12_mix003_574",
+      "kind": "moving",
+      "class": "domestic",
+      "raw": {
+        "doa_err": 37.98,
+        "omni_mrstft": 0.0006263627939381733,
+        "omni_logmel": 0.0005268370341278757,
+        "dir3_mrstft": 1.3588049455896571,
+        "full4_mrstft": 1.0192602998907274
+      },
+      "pred": {
+        "doa_err": 7.06,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.41032707039584465,
+        "full4_mrstft": 0.3077453027968835
+      },
+      "orac": {
+        "doa_err": 0.29,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.0,
+        "full4_mrstft": 0.0
+      }
+    },
+    {
+      "model": "omni",
+      "tag": "fold4_room24_mix012_445",
+      "kind": "moving",
+      "class": "domestic",
+      "raw": {
+        "doa_err": 50.86,
+        "omni_mrstft": 0.0006005233854362859,
+        "omni_logmel": 0.0004896587494304352,
+        "dir3_mrstft": 1.1545142567795423,
+        "full4_mrstft": 0.8660358234310158
+      },
+      "pred": {
+        "doa_err": 7.72,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.29833475701295425,
+        "full4_mrstft": 0.2237510677597157
+      },
+      "orac": {
+        "doa_err": 0.4,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.0,
+        "full4_mrstft": 0.0
+      }
+    },
+    {
+      "model": "omni",
+      "tag": "fold4_room15_mix004_1205",
+      "kind": "moving",
+      "class": "instrument",
+      "raw": {
+        "doa_err": 50.99,
+        "omni_mrstft": 0.00036903046751398923,
+        "omni_logmel": 0.0003436403330873935,
+        "dir3_mrstft": 1.1340140546596007,
+        "full4_mrstft": 0.850602798611579
+      },
+      "pred": {
+        "doa_err": 5.37,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.48280133171200945,
+        "full4_mrstft": 0.3621009987840071
+      },
+      "orac": {
+        "doa_err": 0.49,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.0,
+        "full4_mrstft": 0.0
+      }
+    },
+    {
+      "model": "omni",
+      "tag": "fold4_room24_mix012_725",
+      "kind": "moving",
+      "class": "domestic",
+      "raw": {
+        "doa_err": 116.37,
+        "omni_mrstft": 0.0006420712214407855,
+        "omni_logmel": 0.0005127932252633574,
+        "dir3_mrstft": 1.2069670548630966,
+        "full4_mrstft": 0.9053858089526827
+      },
+      "pred": {
+        "doa_err": 9.08,
+        "omni_mrstft": 0.00044970681033615437,
+        "omni_logmel": 0.000299742352218869,
+        "dir3_mrstft": 0.3957132038645945,
+        "full4_mrstft": 0.29689732960102994
+      },
+      "orac": {
+        "doa_err": 0.39,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.0,
+        "full4_mrstft": 0.0
+      }
+    },
+    {
+      "model": "omni",
+      "tag": "fold3_room21_mix020_480",
+      "kind": "moving",
+      "class": "domestic",
+      "raw": {
+        "doa_err": 39.12,
+        "omni_mrstft": 0.0005896017639257824,
+        "omni_logmel": 0.0007033017345817363,
+        "dir3_mrstft": 1.4219796275764036,
+        "full4_mrstft": 1.066632121123284
+      },
+      "pred": {
+        "doa_err": 15.66,
+        "omni_mrstft": 0.0003499743685099206,
+        "omni_logmel": 0.0005525407372665631,
+        "dir3_mrstft": 0.4498012845033513,
+        "full4_mrstft": 0.3374384569696409
+      },
+      "orac": {
+        "doa_err": 0.22,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.0,
+        "full4_mrstft": 0.0
+      }
+    },
+    {
+      "model": "omni",
+      "tag": "fold4_room15_mix010_1306",
+      "kind": "moving",
+      "class": "instrument",
+      "raw": {
+        "doa_err": 89.51,
+        "omni_mrstft": 0.00045455060753508487,
+        "omni_logmel": 0.000587121721648539,
+        "dir3_mrstft": 1.3059979759901648,
+        "full4_mrstft": 0.9796121196445073
+      },
+      "pred": {
+        "doa_err": 5.48,
+        "omni_mrstft": 0.0002631075501606223,
+        "omni_logmel": 0.0004502960048406081,
+        "dir3_mrstft": 0.5579915395893923,
+        "full4_mrstft": 0.41855943157958436
+      },
+      "orac": {
+        "doa_err": 0.77,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.0,
+        "full4_mrstft": 0.0
+      }
+    },
+    {
+      "model": "omni",
+      "tag": "fold4_room23_mix011_452",
+      "kind": "moving",
+      "class": "domestic",
+      "raw": {
+        "doa_err": 108.35,
+        "omni_mrstft": 0.0004912820218393296,
+        "omni_logmel": 0.0005359867718471809,
+        "dir3_mrstft": 1.1280216055045933,
+        "full4_mrstft": 0.8461390246339048
+      },
+      "pred": {
+        "doa_err": 21.02,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.5730626204403024,
+        "full4_mrstft": 0.4297969653302268
+      },
+      "orac": {
+        "doa_err": 0.41,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.0,
+        "full4_mrstft": 0.0
+      }
+    },
+    {
+      "model": "omni",
+      "tag": "fold3_room22_mix008_383",
+      "kind": "moving",
+      "class": "domestic",
+      "raw": {
+        "doa_err": 96.89,
+        "omni_mrstft": 0.0006366131497999738,
+        "omni_logmel": 0.0004984300685200087,
+        "dir3_mrstft": 4.288974589401673,
+        "full4_mrstft": 3.216890095338705
+      },
+      "pred": {
+        "doa_err": 33.86,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.7808600867277736,
+        "full4_mrstft": 0.5856450650458302
+      },
+      "orac": {
+        "doa_err": 0.46,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.0,
+        "full4_mrstft": 0.0
+      }
+    },
+    {
+      "model": "omni",
+      "tag": "fold4_room15_mix001_17",
+      "kind": "static",
+      "class": "instrument",
+      "raw": {
+        "doa_err": 47.86,
+        "omni_mrstft": 0.00042445362480122723,
+        "omni_logmel": 0.0003666580199035825,
+        "dir3_mrstft": 1.237222948018289,
+        "full4_mrstft": 0.928023324419917
+      },
+      "pred": {
+        "doa_err": 13.54,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.4207861026204518,
+        "full4_mrstft": 0.31558957696533885
+      },
+      "orac": {
+        "doa_err": 0.0,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.0,
+        "full4_mrstft": 0.0
+      }
+    },
+    {
+      "model": "omni",
+      "tag": "fold4_room15_mix003_1872",
+      "kind": "static",
+      "class": "instrument",
+      "raw": {
+        "doa_err": 68.35,
+        "omni_mrstft": 0.00047032061806707705,
+        "omni_logmel": 0.0006250697785527193,
+        "dir3_mrstft": 1.0448439222766788,
+        "full4_mrstft": 0.7837505218620259
+      },
+      "pred": {
+        "doa_err": 2.36,
+        "omni_mrstft": 0.00027901478738351777,
+        "omni_logmel": 0.0005086549413024102,
+        "dir3_mrstft": 0.21749392919344493,
+        "full4_mrstft": 0.1631902005919296
+      },
+      "orac": {
+        "doa_err": 0.05,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.0,
+        "full4_mrstft": 0.0
+      }
+    },
+    {
+      "model": "omni",
+      "tag": "fold4_room23_mix010_73",
+      "kind": "static",
+      "class": "domestic",
+      "raw": {
+        "doa_err": 105.56,
+        "omni_mrstft": 0.0005968548110574746,
+        "omni_logmel": 0.0006656104169640052,
+        "dir3_mrstft": 0.8670810032579975,
+        "full4_mrstft": 0.6504599661462626
+      },
+      "pred": {
+        "doa_err": 9.62,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.3944442838383264,
+        "full4_mrstft": 0.2958332128787448
+      },
+      "orac": {
+        "doa_err": 0.0,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.0,
+        "full4_mrstft": 0.0
+      }
+    },
+    {
+      "model": "omni",
+      "tag": "fold3_room22_mix007_738",
+      "kind": "static",
+      "class": "music",
+      "raw": {
+        "doa_err": 87.0,
+        "omni_mrstft": 0.0005690142628680699,
+        "omni_logmel": 0.0005551381280373789,
+        "dir3_mrstft": 1.1201236055360677,
+        "full4_mrstft": 0.8402349577177677
+      },
+      "pred": {
+        "doa_err": 10.33,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.3259155225396917,
+        "full4_mrstft": 0.24443664190476877
+      },
+      "orac": {
+        "doa_err": 0.0,
+        "omni_mrstft": 0.0,
+        "omni_logmel": 0.0,
+        "dir3_mrstft": 0.0,
+        "full4_mrstft": 0.0
+      }
+    }
+  ],
+  "vs_gt": [
+    {
+      "model": "visage",
+      "tag": "fold3_room12_mix003_574",
+      "clip": "fold3_room12_mix003",
+      "kind": "moving",
+      "raw": {
+        "doa_err": 32.68,
+        "omni_mrstft": 3.219602734383172,
+        "omni_logmel": 6.478903146835725,
+        "dir3_mrstft": 4.110291656505458,
+        "full4_mrstft": 3.8876194259748864
+      },
+      "pred": {
+        "doa_err": 7.96,
+        "omni_mrstft": 3.2195439426201165,
+        "omni_logmel": 6.478800162374919,
+        "dir3_mrstft": 4.619515690438708,
+        "full4_mrstft": 4.26952275348406
+      },
+      "orac": {
+        "doa_err": 0.37,
+        "omni_mrstft": 3.2195439426201165,
+        "omni_logmel": 6.478800162374919,
+        "dir3_mrstft": 4.58060653899767,
+        "full4_mrstft": 4.2403408899032815
+      },
+      "ast_emb_l2": {
+        "raw": 12.773582683634265,
+        "pred": 12.77763826199233,
+        "orac": 12.77763826199233
+      }
+    },
+    {
+      "model": "visage",
+      "tag": "fold4_room24_mix012_445",
+      "clip": "fold4_room24_mix012",
+      "kind": "moving",
+      "raw": {
+        "doa_err": 43.35,
+        "omni_mrstft": 3.6224946223211854,
+        "omni_logmel": 5.355828150078552,
+        "dir3_mrstft": 3.774578225845575,
+        "full4_mrstft": 3.736557324964478
+      },
+      "pred": {
+        "doa_err": 9.36,
+        "omni_mrstft": 3.622153972517819,
+        "omni_logmel": 5.354307015387328,
+        "dir3_mrstft": 4.1282504724008255,
+        "full4_mrstft": 4.001726347430074
+      },
+      "orac": {
+        "doa_err": 0.42,
+        "omni_mrstft": 3.622153972517819,
+        "omni_logmel": 5.354307015387328,
+        "dir3_mrstft": 4.124015581499433,
+        "full4_mrstft": 3.99855017925403
+      },
+      "ast_emb_l2": {
+        "raw": 13.014734189283406,
+        "pred": 13.029525726797129,
+        "orac": 13.029525726797129
+      }
+    },
+    {
+      "model": "visage",
+      "tag": "fold4_room15_mix004_1205",
+      "clip": "fold4_room15_mix004",
+      "kind": "moving",
+      "raw": {
+        "doa_err": 35.73,
+        "omni_mrstft": 2.6479039515011067,
+        "omni_logmel": 3.3374451287453017,
+        "dir3_mrstft": 3.2961391960594235,
+        "full4_mrstft": 3.1340803849198444
+      },
+      "pred": {
+        "doa_err": 7.73,
+        "omni_mrstft": 2.6478532362581615,
+        "omni_logmel": 3.3373707694152053,
+        "dir3_mrstft": 4.325632173927568,
+        "full4_mrstft": 3.9061874395102163
+      },
+      "orac": {
+        "doa_err": 0.65,
+        "omni_mrstft": 2.6478532362581615,
+        "omni_logmel": 3.3373707694152053,
+        "dir3_mrstft": 4.378324255784208,
+        "full4_mrstft": 3.945706500902696
+      },
+      "ast_emb_l2": {
+        "raw": 11.352615057287636,
+        "pred": 11.35256700124296,
+        "orac": 11.35256700124296
+      }
+    },
+    {
+      "model": "visage",
+      "tag": "fold4_room24_mix012_725",
+      "clip": "fold4_room24_mix012",
+      "kind": "moving",
+      "raw": {
+        "doa_err": 18.48,
+        "omni_mrstft": 2.926482548640738,
+        "omni_logmel": 4.136680094355178,
+        "dir3_mrstft": 3.2329448622601835,
+        "full4_mrstft": 3.1563292838553223
+      },
+      "pred": {
+        "doa_err": 9.96,
+        "omni_mrstft": 2.92645156169936,
+        "omni_logmel": 4.136579944992474,
+        "dir3_mrstft": 3.7237060884589614,
+        "full4_mrstft": 3.524392456769061
+      },
+      "orac": {
+        "doa_err": 0.3,
+        "omni_mrstft": 2.92645156169936,
+        "omni_logmel": 4.136579944992474,
+        "dir3_mrstft": 3.639428286663175,
+        "full4_mrstft": 3.461184105422221
+      },
+      "ast_emb_l2": {
+        "raw": 12.397695780176225,
+        "pred": 12.396966855509584,
+        "orac": 12.396966855509584
+      }
+    },
+    {
+      "model": "visage",
+      "tag": "fold3_room21_mix020_480",
+      "clip": "fold3_room21_mix020",
+      "kind": "moving",
+      "raw": {
+        "doa_err": 113.11,
+        "omni_mrstft": 1.7955468250911362,
+        "omni_logmel": 1.7211356390346102,
+        "dir3_mrstft": 2.3949471555177886,
+        "full4_mrstft": 2.2450970729111255
+      },
+      "pred": {
+        "doa_err": 20.38,
+        "omni_mrstft": 1.7955036644022873,
+        "omni_logmel": 1.721151816233483,
+        "dir3_mrstft": 4.070472528670066,
+        "full4_mrstft": 3.5017303126031214
+      },
+      "orac": {
+        "doa_err": 0.23,
+        "omni_mrstft": 1.7955036644022873,
+        "omni_logmel": 1.721151816233483,
+        "dir3_mrstft": 4.583016852781152,
+        "full4_mrstft": 3.8861385556864354
+      },
+      "ast_emb_l2": {
+        "raw": 13.959112102723042,
+        "pred": 13.958961516360946,
+        "orac": 13.958961516360946
+      }
+    },
+    {
+      "model": "visage",
+      "tag": "fold4_room15_mix010_1306",
+      "clip": "fold4_room15_mix010",
+      "kind": "moving",
+      "raw": {
+        "doa_err": 7.96,
+        "omni_mrstft": 3.3003532824217774,
+        "omni_logmel": 3.9121009737844665,
+        "dir3_mrstft": 3.485085447465957,
+        "full4_mrstft": 3.438902406204912
+      },
+      "pred": {
+        "doa_err": 6.31,
+        "omni_mrstft": 3.3000689763136064,
+        "omni_logmel": 3.9116366339851054,
+        "dir3_mrstft": 3.9648537232598398,
+        "full4_mrstft": 3.7986575365232813
+      },
+      "orac": {
+        "doa_err": 0.7,
+        "omni_mrstft": 3.3000689763136064,
+        "omni_logmel": 3.9116366339851054,
+        "dir3_mrstft": 4.004552531298573,
+        "full4_mrstft": 3.828431642552331
+      },
+      "ast_emb_l2": {
+        "raw": 12.513271836350958,
+        "pred": 12.519133502070746,
+        "orac": 12.519133502070746
+      }
+    },
+    {
+      "model": "visage",
+      "tag": "fold4_room23_mix011_452",
+      "clip": "fold4_room23_mix011",
+      "kind": "moving",
+      "raw": {
+        "doa_err": 29.23,
+        "omni_mrstft": 3.3231136400160413,
+        "omni_logmel": 4.384927461551295,
+        "dir3_mrstft": 3.853526093479214,
+        "full4_mrstft": 3.7209229801134205
+      },
+      "pred": {
+        "doa_err": 22.06,
+        "omni_mrstft": 3.322283634303756,
+        "omni_logmel": 4.382057610309081,
+        "dir3_mrstft": 4.012597358537049,
+        "full4_mrstft": 3.8400189274787255
+      },
+      "orac": {
+        "doa_err": 0.4,
+        "omni_mrstft": 3.322283634303756,
+        "omni_logmel": 4.382057610309081,
+        "dir3_mrstft": 4.081624747858444,
+        "full4_mrstft": 3.891789469469772
+      },
+      "ast_emb_l2": {
+        "raw": 13.68438826563874,
+        "pred": 13.692937687426241,
+        "orac": 13.692937687426241
+      }
+    },
+    {
+      "model": "visage",
+      "tag": "fold3_room22_mix008_383",
+      "clip": "fold3_room22_mix008",
+      "kind": "moving",
+      "raw": {
+        "doa_err": 23.12,
+        "omni_mrstft": 2.704431994103736,
+        "omni_logmel": 4.57977861775725,
+        "dir3_mrstft": 3.5036181978204843,
+        "full4_mrstft": 3.303821646891297
+      },
+      "pred": {
+        "doa_err": 26.58,
+        "omni_mrstft": 2.7044116289495213,
+        "omni_logmel": 4.57971174156008,
+        "dir3_mrstft": 3.383642474766477,
+        "full4_mrstft": 3.2138347633122377
+      },
+      "orac": {
+        "doa_err": 0.39,
+        "omni_mrstft": 2.704419788783408,
+        "omni_logmel": 4.579760418553393,
+        "dir3_mrstft": 3.4103907464996794,
+        "full4_mrstft": 3.2338980070706116
+      },
+      "ast_emb_l2": {
+        "raw": 13.138572925751845,
+        "pred": 13.138456073211149,
+        "orac": 13.141584334143841
+      }
+    },
+    {
+      "model": "visage",
+      "tag": "fold4_room15_mix001_17",
+      "clip": "fold4_room15_mix001",
+      "kind": "static",
+      "raw": {
+        "doa_err": 19.99,
+        "omni_mrstft": 1.6683666082073332,
+        "omni_logmel": 1.9012355059830235,
+        "dir3_mrstft": 3.477036481279136,
+        "full4_mrstft": 3.0248690130111853
+      },
+      "pred": {
+        "doa_err": 13.44,
+        "omni_mrstft": 1.6683775856900966,
+        "omni_logmel": 1.9012199906734217,
+        "dir3_mrstft": 3.615440260951269,
+        "full4_mrstft": 3.128674592135976
+      },
+      "orac": {
+        "doa_err": 0.01,
+        "omni_mrstft": 1.6683775856900966,
+        "omni_logmel": 1.9012199906734217,
+        "dir3_mrstft": 3.6830889844679553,
+        "full4_mrstft": 3.17941113477349
+      },
+      "ast_emb_l2": {
+        "raw": 11.642230847521493,
+        "pred": 11.633811861006802,
+        "orac": 11.633811861006802
+      }
+    },
+    {
+      "model": "visage",
+      "tag": "fold4_room15_mix003_1872",
+      "clip": "fold4_room15_mix003",
+      "kind": "static",
+      "raw": {
+        "doa_err": 30.68,
+        "omni_mrstft": 1.9412079564115934,
+        "omni_logmel": 2.4447346818088227,
+        "dir3_mrstft": 1.4646320860055215,
+        "full4_mrstft": 1.5837760536070395
+      },
+      "pred": {
+        "doa_err": 2.47,
+        "omni_mrstft": 1.9410948007352418,
+        "omni_logmel": 2.444565753900078,
+        "dir3_mrstft": 2.231802055335003,
+        "full4_mrstft": 2.1591252416850626
+      },
+      "orac": {
+        "doa_err": 0.05,
+        "omni_mrstft": 1.9410948007352418,
+        "omni_logmel": 2.444565753900078,
+        "dir3_mrstft": 2.230111313962238,
+        "full4_mrstft": 2.1578571856554887
+      },
+      "ast_emb_l2": {
+        "raw": 12.775602767583809,
+        "pred": 12.774156960972551,
+        "orac": 12.774156960972551
+      }
+    },
+    {
+      "model": "visage",
+      "tag": "fold4_room23_mix010_73",
+      "clip": "fold4_room23_mix010",
+      "kind": "static",
+      "raw": {
+        "doa_err": 48.51,
+        "omni_mrstft": 1.828983996911162,
+        "omni_logmel": 2.306829883717462,
+        "dir3_mrstft": 2.4133916790639844,
+        "full4_mrstft": 2.2672897585257785
+      },
+      "pred": {
+        "doa_err": 9.68,
+        "omni_mrstft": 1.828159501000039,
+        "omni_logmel": 2.305666007489506,
+        "dir3_mrstft": 3.11202978508071,
+        "full4_mrstft": 2.7910622140605423
+      },
+      "orac": {
+        "doa_err": 0.0,
+        "omni_mrstft": 1.828159501000039,
+        "omni_logmel": 2.305666007489506,
+        "dir3_mrstft": 3.159417673734922,
+        "full4_mrstft": 2.8266031305512014
+      },
+      "ast_emb_l2": {
+        "raw": 11.433994189037636,
+        "pred": 11.42853896425949,
+        "orac": 11.42853896425949
+      }
+    },
+    {
+      "model": "visage",
+      "tag": "fold3_room22_mix007_738",
+      "clip": "fold3_room22_mix007",
+      "kind": "static",
+      "raw": {
+        "doa_err": 47.17,
+        "omni_mrstft": 2.003003303002847,
+        "omni_logmel": 2.455425744019564,
+        "dir3_mrstft": 2.6705486356564214,
+        "full4_mrstft": 2.503662302493028
+      },
+      "pred": {
+        "doa_err": 10.34,
+        "omni_mrstft": 2.002959026542867,
+        "omni_logmel": 2.4553566614554425,
+        "dir3_mrstft": 5.5584834854009015,
+        "full4_mrstft": 4.669602370686392
+      },
+      "orac": {
+        "doa_err": 0.0,
+        "omni_mrstft": 2.002959026542867,
+        "omni_logmel": 2.4553566614554425,
+        "dir3_mrstft": 5.322418843764795,
+        "full4_mrstft": 4.492553889459312
+      },
+      "ast_emb_l2": {
+        "raw": 12.749945999501104,
+        "pred": 12.75074743685804,
+        "orac": 12.75074743685804
+      }
+    },
+    {
+      "model": "omni",
+      "tag": "fold3_room12_mix003_574",
+      "clip": "fold3_room12_mix003",
+      "kind": "moving",
+      "raw": {
+        "doa_err": 37.98,
+        "omni_mrstft": 2.6924377324994966,
+        "omni_logmel": 3.572293454744049,
+        "dir3_mrstft": 3.819855513993349,
+        "full4_mrstft": 3.538001068619886
+      },
+      "pred": {
+        "doa_err": 7.06,
+        "omni_mrstft": 2.692478289878895,
+        "omni_logmel": 3.5723247896478907,
+        "dir3_mrstft": 3.5451917278554395,
+        "full4_mrstft": 3.3320133683613036
+      },
+      "orac": {
+        "doa_err": 0.29,
+        "omni_mrstft": 2.692478289878895,
+        "omni_logmel": 3.5723247896478907,
+        "dir3_mrstft": 3.4778818475406177,
+        "full4_mrstft": 3.2815309581251872
+      },
+      "ast_emb_l2": {
+        "raw": 11.893586691273777,
+        "pred": 11.89543378032318,
+        "orac": 11.89543378032318
+      }
+    },
+    {
+      "model": "omni",
+      "tag": "fold4_room24_mix012_445",
+      "clip": "fold4_room24_mix012",
+      "kind": "moving",
+      "raw": {
+        "doa_err": 50.86,
+        "omni_mrstft": 2.5946986111853976,
+        "omni_logmel": 2.560658534842442,
+        "dir3_mrstft": 2.6774457162226195,
+        "full4_mrstft": 2.656758939963314
+      },
+      "pred": {
+        "doa_err": 7.72,
+        "omni_mrstft": 2.5946696570531262,
+        "omni_logmel": 2.5605369987295594,
+        "dir3_mrstft": 3.0023178457896136,
+        "full4_mrstft": 2.9004057986054916
+      },
+      "orac": {
+        "doa_err": 0.4,
+        "omni_mrstft": 2.5946696570531262,
+        "omni_logmel": 2.5605369987295594,
+        "dir3_mrstft": 3.0041618210244905,
+        "full4_mrstft": 2.9017887800316493
+      },
+      "ast_emb_l2": {
+        "raw": 12.935166455144799,
+        "pred": 12.936003204060325,
+        "orac": 12.936003204060325
+      }
+    },
+    {
+      "model": "omni",
+      "tag": "fold4_room15_mix004_1205",
+      "clip": "fold4_room15_mix004",
+      "kind": "moving",
+      "raw": {
+        "doa_err": 50.99,
+        "omni_mrstft": 2.830476833924287,
+        "omni_logmel": 3.4252941414050886,
+        "dir3_mrstft": 3.601176383981913,
+        "full4_mrstft": 3.4085014964675064
+      },
+      "pred": {
+        "doa_err": 5.37,
+        "omni_mrstft": 2.830490961852087,
+        "omni_logmel": 3.425303707073283,
+        "dir3_mrstft": 4.309662855440997,
+        "full4_mrstft": 3.9398698820437694
+      },
+      "orac": {
+        "doa_err": 0.49,
+        "omni_mrstft": 2.830490961852087,
+        "omni_logmel": 3.425303707073283,
+        "dir3_mrstft": 4.384131544009826,
+        "full4_mrstft": 3.9957213984703905
+      },
+      "ast_emb_l2": {
+        "raw": 12.486712861112633,
+        "pred": 12.486606201895558,
+        "orac": 12.486606201895558
+      }
+    },
+    {
+      "model": "omni",
+      "tag": "fold4_room24_mix012_725",
+      "clip": "fold4_room24_mix012",
+      "kind": "moving",
+      "raw": {
+        "doa_err": 116.37,
+        "omni_mrstft": 2.3744903577707808,
+        "omni_logmel": 2.33804273157584,
+        "dir3_mrstft": 2.503904841068765,
+        "full4_mrstft": 2.471551220244269
+      },
+      "pred": {
+        "doa_err": 9.08,
+        "omni_mrstft": 2.3744520049417215,
+        "omni_logmel": 2.3378572422110038,
+        "dir3_mrstft": 3.0181800625169806,
+        "full4_mrstft": 2.8572480481231652
+      },
+      "orac": {
+        "doa_err": 0.39,
+        "omni_mrstft": 2.374453378587274,
+        "omni_logmel": 2.337876830296067,
+        "dir3_mrstft": 2.9415409451396024,
+        "full4_mrstft": 2.7997690535015205
+      },
+      "ast_emb_l2": {
+        "raw": 12.94502970470332,
+        "pred": 12.94558328199889,
+        "orac": 12.945177836101434
+      }
+    },
+    {
+      "model": "omni",
+      "tag": "fold3_room21_mix020_480",
+      "clip": "fold3_room21_mix020",
+      "kind": "moving",
+      "raw": {
+        "doa_err": 39.12,
+        "omni_mrstft": 1.9292834296618055,
+        "omni_logmel": 2.4393398862525317,
+        "dir3_mrstft": 4.318268070646621,
+        "full4_mrstft": 3.7210219104004167
+      },
+      "pred": {
+        "doa_err": 15.66,
+        "omni_mrstft": 1.929167826390611,
+        "omni_logmel": 2.4392257179169117,
+        "dir3_mrstft": 4.334412652443091,
+        "full4_mrstft": 3.7331014459299707
+      },
+      "orac": {
+        "doa_err": 0.22,
+        "omni_mrstft": 1.9291722576398913,
+        "omni_logmel": 2.4392554413811083,
+        "dir3_mrstft": 4.723579675957886,
+        "full4_mrstft": 4.024977821378387
+      },
+      "ast_emb_l2": {
+        "raw": 13.366190671918826,
+        "pred": 13.365996453986687,
+        "orac": 13.366075403424393
+      }
+    },
+    {
+      "model": "omni",
+      "tag": "fold4_room15_mix010_1306",
+      "clip": "fold4_room15_mix010",
+      "kind": "moving",
+      "raw": {
+        "doa_err": 89.51,
+        "omni_mrstft": 3.301806618252697,
+        "omni_logmel": 3.591207511906309,
+        "dir3_mrstft": 3.534259114422357,
+        "full4_mrstft": 3.476145990379942
+      },
+      "pred": {
+        "doa_err": 5.48,
+        "omni_mrstft": 3.3017235372582814,
+        "omni_logmel": 3.59098631100138,
+        "dir3_mrstft": 3.9041148252566464,
+        "full4_mrstft": 3.7535170032570555
+      },
+      "orac": {
+        "doa_err": 0.77,
+        "omni_mrstft": 3.3017216440579977,
+        "omni_logmel": 3.5909873441685756,
+        "dir3_mrstft": 3.8415914205067665,
+        "full4_mrstft": 3.706623976394574
+      },
+      "ast_emb_l2": {
+        "raw": 12.22758192342176,
+        "pred": 12.2266197519421,
+        "orac": 12.227401233667747
+      }
+    },
+    {
+      "model": "omni",
+      "tag": "fold4_room23_mix011_452",
+      "clip": "fold4_room23_mix011",
+      "kind": "moving",
+      "raw": {
+        "doa_err": 108.35,
+        "omni_mrstft": 2.866309596092375,
+        "omni_logmel": 3.3875613176657957,
+        "dir3_mrstft": 3.1423512279508494,
+        "full4_mrstft": 3.0733408199862304
+      },
+      "pred": {
+        "doa_err": 21.02,
+        "omni_mrstft": 2.866215134918434,
+        "omni_logmel": 3.3873588395464584,
+        "dir3_mrstft": 3.511996493841391,
+        "full4_mrstft": 3.3505511541106516
+      },
+      "orac": {
+        "doa_err": 0.41,
+        "omni_mrstft": 2.866215134918434,
+        "omni_logmel": 3.3873588395464584,
+        "dir3_mrstft": 3.528771807437058,
+        "full4_mrstft": 3.363132639307402
+      },
+      "ast_emb_l2": {
+        "raw": 13.78027552061017,
+        "pred": 13.780004682192361,
+        "orac": 13.780004682192361
+      }
+    },
+    {
+      "model": "omni",
+      "tag": "fold3_room22_mix008_383",
+      "clip": "fold3_room22_mix008",
+      "kind": "moving",
+      "raw": {
+        "doa_err": 96.89,
+        "omni_mrstft": 2.3446524966722126,
+        "omni_logmel": 2.923346228609469,
+        "dir3_mrstft": 3.5566129093336976,
+        "full4_mrstft": 3.2536228061683263
+      },
+      "pred": {
+        "doa_err": 33.86,
+        "omni_mrstft": 2.344687958305581,
+        "omni_logmel": 2.9233492287180995,
+        "dir3_mrstft": 2.936748200224241,
+        "full4_mrstft": 2.7887331397445756
+      },
+      "orac": {
+        "doa_err": 0.46,
+        "omni_mrstft": 2.344687958305581,
+        "omni_logmel": 2.9233492287180995,
+        "dir3_mrstft": 2.9346638079367984,
+        "full4_mrstft": 2.787169845528994
+      },
+      "ast_emb_l2": {
+        "raw": 12.223404516318762,
+        "pred": 12.222524856991907,
+        "orac": 12.222524856991907
+      }
+    },
+    {
+      "model": "omni",
+      "tag": "fold4_room15_mix001_17",
+      "clip": "fold4_room15_mix001",
+      "kind": "static",
+      "raw": {
+        "doa_err": 47.86,
+        "omni_mrstft": 1.87423047388492,
+        "omni_logmel": 2.2914653915839023,
+        "dir3_mrstft": 2.3258044414347387,
+        "full4_mrstft": 2.212910949547284
+      },
+      "pred": {
+        "doa_err": 13.54,
+        "omni_mrstft": 1.8742417308286767,
+        "omni_logmel": 2.2914718340834264,
+        "dir3_mrstft": 3.7649375465401285,
+        "full4_mrstft": 3.2922635926122656
+      },
+      "orac": {
+        "doa_err": 0.0,
+        "omni_mrstft": 1.8742417308286767,
+        "omni_logmel": 2.2914718340834264,
+        "dir3_mrstft": 3.8364296498814396,
+        "full4_mrstft": 3.3458826701182485
+      },
+      "ast_emb_l2": {
+        "raw": 10.568558610927626,
+        "pred": 10.569288754558634,
+        "orac": 10.569288754558634
+      }
+    },
+    {
+      "model": "omni",
+      "tag": "fold4_room15_mix003_1872",
+      "clip": "fold4_room15_mix003",
+      "kind": "static",
+      "raw": {
+        "doa_err": 68.35,
+        "omni_mrstft": 1.8749899705336799,
+        "omni_logmel": 2.4552484672432167,
+        "dir3_mrstft": 1.4684684976355706,
+        "full4_mrstft": 1.570098865860098
+      },
+      "pred": {
+        "doa_err": 2.36,
+        "omni_mrstft": 1.8748974590611516,
+        "omni_logmel": 2.4550638508547014,
+        "dir3_mrstft": 2.151406343146194,
+        "full4_mrstft": 2.082279122124933
+      },
+      "orac": {
+        "doa_err": 0.05,
+        "omni_mrstft": 1.8748980951978165,
+        "omni_logmel": 2.4550395692703275,
+        "dir3_mrstft": 2.15072280555604,
+        "full4_mrstft": 2.081766627966484
+      },
+      "ast_emb_l2": {
+        "raw": 11.756046139687465,
+        "pred": 11.755476099069535,
+        "orac": 11.756313974311276
+      }
+    },
+    {
+      "model": "omni",
+      "tag": "fold4_room23_mix010_73",
+      "clip": "fold4_room23_mix010",
+      "kind": "static",
+      "raw": {
+        "doa_err": 105.56,
+        "omni_mrstft": 1.933465245694324,
+        "omni_logmel": 2.5412923432419436,
+        "dir3_mrstft": 2.7171871900572238,
+        "full4_mrstft": 2.5212567039664986
+      },
+      "pred": {
+        "doa_err": 9.62,
+        "omni_mrstft": 1.9333183956573758,
+        "omni_logmel": 2.5410213519986597,
+        "dir3_mrstft": 3.293606975361523,
+        "full4_mrstft": 2.9535348304354865
+      },
+      "orac": {
+        "doa_err": 0.0,
+        "omni_mrstft": 1.9333183956573758,
+        "omni_logmel": 2.5410213519986597,
+        "dir3_mrstft": 3.3604632795528975,
+        "full4_mrstft": 3.0036770585790173
+      },
+      "ast_emb_l2": {
+        "raw": 10.273902864630676,
+        "pred": 10.277809049004698,
+        "orac": 10.277809049004698
+      }
+    },
+    {
+      "model": "omni",
+      "tag": "fold3_room22_mix007_738",
+      "clip": "fold3_room22_mix007",
+      "kind": "static",
+      "raw": {
+        "doa_err": 87.0,
+        "omni_mrstft": 1.7406474939961876,
+        "omni_logmel": 2.296214988170189,
+        "dir3_mrstft": 5.097886988288265,
+        "full4_mrstft": 4.258577114715246
+      },
+      "pred": {
+        "doa_err": 10.33,
+        "omni_mrstft": 1.7407821642310697,
+        "omni_logmel": 2.2962983874596117,
+        "dir3_mrstft": 5.203297612072476,
+        "full4_mrstft": 4.337668750112124
+      },
+      "orac": {
+        "doa_err": 0.0,
+        "omni_mrstft": 1.7407821642310697,
+        "omni_logmel": 2.2962983874596117,
+        "dir3_mrstft": 4.998477921081123,
+        "full4_mrstft": 4.184053981868609
+      },
+      "ast_emb_l2": {
+        "raw": 11.483750588575635,
+        "pred": 11.484080915041291,
+        "orac": 11.484080915041291
+      }
+    }
+  ],
+  "notes": {
+    "fad": "FAD over the 12 GT-available clips (omni/W AST embeddings), OmniAudio; raw vs pred vs orac all use the same shared W."
+  },
+  "fad_omni": {
+    "raw": 143.36684121224613,
+    "pred": 143.37445943537006,
+    "orac": 143.3742931389463
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "vggish": {
+    "visage": {
+      "pair_raw_orac_L2": 0.04398872625169091,
+      "pair_raw_orac_relpct": 1.7286155823890321,
+      "pair_raw_orac_cos": 0.9992990782369865,
+      "fad_raw_orac": 0.0026695686684545814,
+      "fad_raw_gt": 4.922077272336605,
+      "fad_orac_gt": 4.899359847933158,
+      "fad_movement_pct": -0.4615414010487956
+    },
+    "omni": {
+      "pair_raw_orac_L2": 0.0061802258140144515,
+      "pair_raw_orac_relpct": 0.23171581541900052,
+      "pair_raw_orac_cos": 0.9999889011213406,
+      "fad_raw_orac": 6.336026972433152e-05,
+      "fad_raw_gt": 5.728406831666032,
+      "fad_orac_gt": 5.727262147554377,
+      "fad_movement_pct": -0.01998259106400713
+    }
+  },
+  "pann": {
+    "visage": {
+      "pair_raw_orac_L2": 0.132524824055057,
+      "pair_raw_orac_relpct": 1.2432726582033653,
+      "pair_raw_orac_cos": 0.9997018813144556,
+      "fad_raw_orac": 0.03993296118959684,
+      "fad_raw_gt": 59.19517689750299,
+      "fad_orac_gt": 59.206789771524186,
+      "fad_movement_pct": 0.019617939551568642
+    },
+    "omni": {
+      "pair_raw_orac_L2": 0.019062985904537637,
+      "pair_raw_orac_relpct": 0.15664441900405315,
+      "pair_raw_orac_cos": 0.9999952084036432,
+      "fad_raw_orac": 0.0012380813233361146,
+      "fad_raw_gt": 74.77240948059924,
+      "fad_orac_gt": 74.75928077242601,
+      "fad_movement_pct": -0.017558225372733487
+    }
+  },
+  "clap": {
+    "visage": {
+      "pair_raw_orac_L2": 0.02960639415437856,
+      "pair_raw_orac_relpct": 2.960639420626162,
+      "pair_raw_orac_cos": 0.9991757546576562,
+      "fad_raw_orac": 0.0006263155976323554,
+      "fad_raw_gt": 0.7103539873955704,
+      "fad_orac_gt": 0.7099465117711994,
+      "fad_movement_pct": -0.057362333653536164
+    },
+    "omni": {
+      "pair_raw_orac_L2": 0.02513241654688282,
+      "pair_raw_orac_relpct": 2.513241656160902,
+      "pair_raw_orac_cos": 0.9996160483773127,
+      "fad_raw_orac": 0.0002905843757606073,
+      "fad_raw_gt": 0.9787916786906277,
+      "fad_orac_gt": 0.9787213577271651,
+      "fad_movement_pct": -0.007184466827167095
+    }
+  },
+  "ast": {
+    "visage": {
+      "pair_raw_orac_L2": 0.14089860945033805,
+      "pair_raw_orac_relpct": 0.6018091315501874,
+      "pair_raw_orac_cos": 0.9999243465926622,
+      "fad_raw_orac": 0.057009111655921034,
+      "fad_raw_gt": 93.1017348997687,
+      "fad_orac_gt": 93.0575201547764,
+      "fad_movement_pct": -0.04749078525755008
+    },
+    "omni": {
+      "pair_raw_orac_L2": 0.014536924258724576,
+      "pair_raw_orac_relpct": 0.06070118288975458,
+      "pair_raw_orac_cos": 0.9999994771500881,
+      "fad_raw_orac": 0.00048330315599778926,
+      "fad_raw_gt": 98.36173987584556,
+      "fad_orac_gt": 98.36021572292033,
+      "fad_movement_pct": -0.0015495383948593384
+    }
+  }
+}

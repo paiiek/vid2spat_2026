@@ -1,0 +1,105 @@
+{
+ "fov_mult": 2.8,
+ "statistic": "per-segment frame median",
+ "note": "rectilinear re-projection of each candidate; detections/tracks/audio identical to E5-B, only the pixel path changes",
+ "summary": {
+  "top1": {
+   "n": 8,
+   "median": 41.8,
+   "mean": 74.1
+  },
+  "asd_reproj": {
+   "n": 8,
+   "median": 93.3,
+   "mean": 92.7
+  },
+  "ib_reproj": {
+   "n": 8,
+   "median": 45.0,
+   "mean": 66.9
+  },
+  "oracle": {
+   "n": 8,
+   "median": 3.8,
+   "mean": 5.5
+  }
+ },
+ "asd_win": 2,
+ "asd_loss": 5,
+ "ib_win": 3,
+ "ib_loss": 5,
+ "rows": [
+  {
+   "tag": "fold3_room6_mix003_2428",
+   "n": 127,
+   "top1": 4.14,
+   "asd_reproj": 110.65,
+   "ib_reproj": 94.8,
+   "oracle": 3.74,
+   "n_tracks": 4
+  },
+  {
+   "tag": "fold3_room4_mix001_645",
+   "n": 127,
+   "top1": 163.43,
+   "asd_reproj": 163.65,
+   "ib_reproj": 162.92,
+   "oracle": 2.74,
+   "n_tracks": 2
+  },
+  {
+   "tag": "fold4_room23_mix007_1022",
+   "n": 127,
+   "top1": 7.88,
+   "asd_reproj": 7.86,
+   "ib_reproj": 3.71,
+   "oracle": 1.44,
+   "n_tracks": 3
+  },
+  {
+   "tag": "fold3_room6_mix004_995",
+   "n": 127,
+   "top1": 161.48,
+   "asd_reproj": 161.48,
+   "ib_reproj": 13.72,
+   "oracle": 12.04,
+   "n_tracks": 2
+  },
+  {
+   "tag": "fold3_room21_mix017_147",
+   "n": 127,
+   "top1": 75.78,
+   "asd_reproj": 75.92,
+   "ib_reproj": 76.29,
+   "oracle": 10.23,
+   "n_tracks": 3
+  },
+  {
+   "tag": "fold3_room4_mix001_540",
+   "n": 126,
+   "top1": 166.66,
+   "asd_reproj": 166.87,
+   "ib_reproj": 167.82,
+   "oracle": 3.83,
+   "n_tracks": 2
+  },
+  {
+   "tag": "fold3_room6_mix006_295",
+   "n": 127,
+   "top1": 6.01,
+   "asd_reproj": 5.09,
+   "ib_reproj": 7.24,
+   "oracle": 3.4,
+   "n_tracks": 4
+  },
+  {
+   "tag": "fold3_room6_mix006_450",
+   "n": 127,
+   "top1": 7.18,
+   "asd_reproj": 50.07,
+   "ib_reproj": 9.02,
+   "oracle": 6.62,
+   "n_tracks": 6
+  }
+ ]
+}

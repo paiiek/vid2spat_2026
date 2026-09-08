@@ -1,0 +1,52 @@
+{
+  "n_perm": 200,
+  "null": "each frame's detected candidate set paired with a mocap azimuth sampled from the same set's pooled frames (segment identity destroyed)",
+  "nonspeech": {
+    "n": 13,
+    "oracle_median": 6.3,
+    "oracle_mean": 5.8,
+    "null_median": 13.2,
+    "null_median_ci": [
+      11.0,
+      16.2
+    ],
+    "null_mean": 23.5,
+    "null_mean_ci": [
+      18.8,
+      27.1
+    ],
+    "p_null_leq_oracle_median": 0.0
+  },
+  "speech": {
+    "n": 8,
+    "oracle_median": 6.5,
+    "oracle_mean": 7.1,
+    "null_median": 31.0,
+    "null_median_ci": [
+      23.2,
+      40.7
+    ],
+    "null_mean": 39.1,
+    "null_mean_ci": [
+      32.2,
+      46.9
+    ],
+    "p_null_leq_oracle_median": 0.0
+  },
+  "pooled": {
+    "n": 21,
+    "oracle_median": 6.3,
+    "oracle_mean": 6.3,
+    "null_median": 21.2,
+    "null_median_ci": [
+      15.7,
+      26.6
+    ],
+    "null_mean": 29.0,
+    "null_mean_ci": [
+      24.9,
+      33.4
+    ],
+    "p_null_leq_oracle_median": 0.0
+  }
+}

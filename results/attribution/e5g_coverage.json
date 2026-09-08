@@ -1,0 +1,66 @@
+[
+ {
+  "tag": "fold3_room6_mix003_2428",
+  "cover": 0.32,
+  "asd_covered": 4.2,
+  "fallback": 4.0,
+  "top1_all": 4.1,
+  "oracle": 3.7
+ },
+ {
+  "tag": "fold3_room4_mix001_645",
+  "cover": 0.1,
+  "asd_covered": 3.0,
+  "fallback": 163.3,
+  "top1_all": 163.4,
+  "oracle": 2.7
+ },
+ {
+  "tag": "fold4_room23_mix007_1022",
+  "cover": 0.12,
+  "asd_covered": 4.7,
+  "fallback": 8.2,
+  "top1_all": 7.9,
+  "oracle": 1.4
+ },
+ {
+  "tag": "fold3_room6_mix004_995",
+  "cover": 0.2,
+  "asd_covered": 7.9,
+  "fallback": 162.4,
+  "top1_all": 161.5,
+  "oracle": 12.0
+ },
+ {
+  "tag": "fold3_room21_mix017_147",
+  "cover": 0.19,
+  "asd_covered": 9.7,
+  "fallback": 75.7,
+  "top1_all": 75.8,
+  "oracle": 10.2
+ },
+ {
+  "tag": "fold3_room4_mix001_540",
+  "cover": 0.08,
+  "asd_covered": 2.4,
+  "fallback": 166.6,
+  "top1_all": 166.7,
+  "oracle": 3.8
+ },
+ {
+  "tag": "fold3_room6_mix006_295",
+  "cover": 0.08,
+  "asd_covered": 2.4,
+  "fallback": 5.8,
+  "top1_all": 6.0,
+  "oracle": 3.4
+ },
+ {
+  "tag": "fold3_room6_mix006_450",
+  "cover": 0.13,
+  "asd_covered": 5.6,
+  "fallback": 7.0,
+  "top1_all": 7.2,
+  "oracle": 6.6
+ }
+]

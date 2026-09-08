@@ -1,0 +1,47 @@
+{
+ "tag": "fold4_room23_mix013_6",
+ "kind": "static",
+ "class_names": [
+  "music"
+ ],
+ "gt_span": 0.0,
+ "scores": {
+  "visage_raw": {
+   "azmae_ew": 29.61,
+   "azmae_hi": 26.31,
+   "dAz_point": 10.32,
+   "r": 0.0,
+   "est_span": 110.56,
+   "gt_span": 0.0,
+   "span_comp": 110561135.864
+  },
+  "omni_wxyz": {
+   "azmae_ew": 54.52,
+   "azmae_hi": 60.76,
+   "dAz_point": 44.66,
+   "r": 0.0,
+   "est_span": 142.35,
+   "gt_span": 0.0,
+   "span_comp": 142348952.103
+  },
+  "omni_acn": {
+   "azmae_ew": 44.47,
+   "azmae_hi": 35.58,
+   "dAz_point": 33.5,
+   "r": 0.0,
+   "est_span": 181.21,
+   "gt_span": 0.0,
+   "span_comp": 181209187.317
+  },
+  "omni_best": {
+   "azmae_ew": 44.47,
+   "azmae_hi": 35.58,
+   "dAz_point": 33.5,
+   "r": 0.0,
+   "est_span": 181.21,
+   "gt_span": 0.0,
+   "span_comp": 181209187.317
+  }
+ },
+ "best_hyp": "acn"
+}

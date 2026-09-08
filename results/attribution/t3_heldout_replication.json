@@ -1,0 +1,75 @@
+{
+ "prereg": "planning/T3_DETECTOR_ARM_PREREG_2026-08-16.md",
+ "linker": "strict",
+ "az_gate": 30.0,
+ "patience5": 2,
+ "min_track": 0.05,
+ "n": 4,
+ "primary": {
+  "median_e5i": 6.2,
+  "bar": 8.0,
+  "broke_windows": [
+   "fold3_room9_mix005_535"
+  ],
+  "verdict": "FAIL"
+ },
+ "secondary": {
+  "win": 1,
+  "loss": 3,
+  "cover_ident": 0.96
+ },
+ "rows": [
+  {
+   "tag": "fold3_room4_mix007_1034",
+   "set": "t3",
+   "n": 27,
+   "n_anchor": 4,
+   "votes": 2,
+   "cover_face": 0.13,
+   "cover_ident": 0.96,
+   "top1": 5.2,
+   "e5i": 6.2,
+   "oracle": 5.2,
+   "published_top1": 5.1
+  },
+  {
+   "tag": "fold3_room9_mix002_1540",
+   "set": "t3",
+   "n": 27,
+   "n_anchor": 3,
+   "votes": 1,
+   "cover_face": 0.11,
+   "cover_ident": 1.0,
+   "top1": 3.1,
+   "e5i": 3.2,
+   "oracle": 2.0,
+   "published_top1": 2.9
+  },
+  {
+   "tag": "fold4_room10_mix005_843",
+   "set": "t3",
+   "n": 27,
+   "n_anchor": 5,
+   "votes": 3,
+   "cover_face": 0.19,
+   "cover_ident": 0.96,
+   "top1": 8.0,
+   "e5i": 6.1,
+   "oracle": 6.1,
+   "published_top1": 8.0
+  },
+  {
+   "tag": "fold3_room9_mix005_535",
+   "set": "t3",
+   "n": 27,
+   "n_anchor": 26,
+   "votes": 7,
+   "cover_face": 1.0,
+   "cover_ident": 0.93,
+   "top1": 4.6,
+   "e5i": 59.3,
+   "oracle": 3.6,
+   "published_top1": 4.5
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "patience": 12,
+ "min_track": 0.05,
+ "gate_px": 120,
+ "note": "post-hoc relative to the Arm B pre-registration; PATIENCE fixed a priori at 0.5s and not swept; non-speech set never used by Arm B",
+ "speech": {
+  "n": 8,
+  "win": 3,
+  "loss": 3,
+  "cover": 0.24,
+  "top1": {
+   "median": 41.9,
+   "mean": 74.1
+  },
+  "asd": {
+   "median": 41.9,
+   "mean": 74.0
+  },
+  "oracle": {
+   "median": 3.8,
+   "mean": 5.5
+  }
+ },
+ "nonspeech": {
+  "n": 15,
+  "win": 6,
+  "loss": 4,
+  "cover": 0.34,
+  "top1": {
+   "median": 56.8,
+   "mean": 67.9
+  },
+  "asd": {
+   "median": 56.8,
+   "mean": 66.5
+  },
+  "oracle": {
+   "median": 8.9,
+   "mean": 18.8
+  }
+ },
+ "rows": [
+  {
+   "tag": "fold3_room6_mix003_2428",
+   "set": "speech",
+   "n": 127,
+   "n_tracks": 9,
+   "cover": 0.09,
+   "top1": 4.1,
+   "asd": 4.2,
+   "oracle": 3.7
+  },
+  {
+   "tag": "fold3_room4_mix001_645",
+   "set": "speech",
+   "n": 127,
+   "n_tracks": 7,
+   "cover": 1.0,
+   "top1": 163.4,
+   "asd": 163.6,
+   "oracle": 2.7
+  },
+  {
+   "tag": "fold4_room23_mix007_1022",
+   "set": "speech",
+   "n": 127,
+   "n_tracks": 8,
+   "cover": 0.09,
+   "top1": 7.9,
+   "asd": 8.1,
+   "oracle": 1.4
+  },
+  {
+   "tag": "fold3_room6_mix004_995",
+   "set": "speech",
+   "n": 127,
+   "n_tracks": 8,
+   "cover": 0.11,
+   "top1": 161.5,
+   "asd": 161.5,
+   "oracle": 12.0
+  },
+  {
+   "tag": "fold3_room21_mix017_147",
+   "set": "speech",
+   "n": 127,
+   "n_tracks": 8,
+   "cover": 0.08,
+   "top1": 75.8,
+   "asd": 75.8,
+   "oracle": 10.2
+  },
+  {
+   "tag": "fold3_room4_mix001_540",
+   "set": "speech",
+   "n": 126,
+   "n_tracks": 8,
+   "cover": 0.17,
+   "top1": 166.7,
+   "asd": 166.6,
+   "oracle": 3.8
+  },
+  {
+   "tag": "fold3_room6_mix006_295",
+   "set": "speech",
+   "n": 127,
+   "n_tracks": 10,
+   "cover": 0.09,
+   "top1": 6.0,
+   "asd": 5.8,
+   "oracle": 3.4
+  },
+  {
+   "tag": "fold3_room6_mix006_450",
+   "set": "speech",
+   "n": 127,
+   "n_tracks": 9,
+   "cover": 0.27,
+   "top1": 7.2,
+   "asd": 6.6,
+   "oracle": 6.6
+  },
+  {
+   "tag": "fold3_room12_mix003_574",
+   "set": "nonspeech",
+   "n": 126,
+   "n_tracks": 9,
+   "cover": 0.4,
+   "top1": 8.2,
+   "asd": 9.0,
+   "oracle": 4.0
+  },
+  {
+   "tag": "fold3_room21_mix020_102",
+   "set": "nonspeech",
+   "n": 127,
+   "n_tracks": 6,
+   "cover": 0.11,
+   "top1": 56.8,
+   "asd": 56.8,
+   "oracle": 52.8
+  },
+  {
+   "tag": "fold3_room21_mix020_480",
+   "set": "nonspeech",
+   "n": 127,
+   "n_tracks": 6,
+   "cover": 1.0,
+   "top1": 128.9,
+   "asd": 128.9,
+   "oracle": 22.8
+  },
+  {
+   "tag": "fold3_room22_mix008_383",
+   "set": "nonspeech",
+   "n": 127,
+   "n_tracks": 6,
+   "cover": 0.13,
+   "top1": 55.0,
+   "asd": 44.4,
+   "oracle": 8.9
+  },
+  {
+   "tag": "fold4_room15_mix004_1205",
+   "set": "nonspeech",
+   "n": 126,
+   "n_tracks": 3,
+   "cover": 0.08,
+   "top1": 9.2,
+   "asd": 9.2,
+   "oracle": 6.8
+  },
+  {
+   "tag": "fold4_room15_mix010_1306",
+   "set": "nonspeech",
+   "n": 127,
+   "n_tracks": 6,
+   "cover": 0.08,
+   "top1": 4.1,
+   "asd": 4.2,
+   "oracle": 1.1
+  },
+  {
+   "tag": "fold4_room15_mix010_1369",
+   "set": "nonspeech",
+   "n": 127,
+   "n_tracks": 4,
+   "cover": 0.93,
+   "top1": 5.7,
+   "asd": 3.0,
+   "oracle": 3.6
+  },
+  {
+   "tag": "fold4_room23_mix011_257",
+   "set": "nonspeech",
+   "n": 127,
+   "n_tracks": 6,
+   "cover": 1.0,
+   "top1": 94.1,
+   "asd": 115.0,
+   "oracle": 4.2
+  },
+  {
+   "tag": "fold4_room23_mix011_452",
+   "set": "nonspeech",
+   "n": 127,
+   "n_tracks": 10,
+   "cover": 0.28,
+   "top1": 167.5,
+   "asd": 167.5,
+   "oracle": 23.2
+  },
+  {
+   "tag": "fold4_room23_mix011_644",
+   "set": "nonspeech",
+   "n": 127,
+   "n_tracks": 8,
+   "cover": 0.31,
+   "top1": 111.4,
+   "asd": 105.8,
+   "oracle": 5.6
+  },
+  {
+   "tag": "fold4_room23_mix012_150",
+   "set": "nonspeech",
+   "n": 127,
+   "n_tracks": 6,
+   "cover": 0.13,
+   "top1": 10.4,
+   "asd": 9.8,
+   "oracle": 9.1
+  },
+  {
+   "tag": "fold4_room23_mix012_333",
+   "set": "nonspeech",
+   "n": 127,
+   "n_tracks": 8,
+   "cover": 0.19,
+   "top1": 11.3,
+   "asd": 12.2,
+   "oracle": 8.9
+  },
+  {
+   "tag": "fold4_room24_mix012_1513",
+   "set": "nonspeech",
+   "n": 127,
+   "n_tracks": 5,
+   "cover": 0.08,
+   "top1": 102.4,
+   "asd": 102.4,
+   "oracle": 101.2
+  },
+  {
+   "tag": "fold4_room24_mix012_445",
+   "set": "nonspeech",
+   "n": 127,
+   "n_tracks": 8,
+   "cover": 0.18,
+   "top1": 120.9,
+   "asd": 119.6,
+   "oracle": 12.6
+  },
+  {
+   "tag": "fold4_room24_mix012_725",
+   "set": "nonspeech",
+   "n": 127,
+   "n_tracks": 11,
+   "cover": 0.2,
+   "top1": 132.2,
+   "asd": 110.2,
+   "oracle": 16.7
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "all": {
+  "err_mean": {
+   "n": 12,
+   "mean": 25.3,
+   "median": 20.4
+  },
+  "err_mid": {
+   "n": 12,
+   "mean": 21.4,
+   "median": 10.3
+  },
+  "err_pt": {
+   "n": 12,
+   "mean": 21.3,
+   "median": 10.9
+  }
+ },
+ "moving": {
+  "err_mean": {
+   "n": 8,
+   "mean": 32.3,
+   "median": 23.0
+  },
+  "err_mid": {
+   "n": 8,
+   "mean": 26.6,
+   "median": 12.0
+  },
+  "err_pt": {
+   "n": 8,
+   "mean": 26.5,
+   "median": 13.2
+  }
+ },
+ "static": {
+  "err_mean": {
+   "n": 4,
+   "mean": 11.3,
+   "median": 8.4
+  },
+  "err_mid": {
+   "n": 4,
+   "mean": 10.9,
+   "median": 7.9
+  },
+  "err_pt": {
+   "n": 4,
+   "mean": 10.9,
+   "median": 8.4
+  }
+ }
+}

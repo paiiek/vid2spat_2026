@@ -1,0 +1,737 @@
+{
+ "correct_tol": 30.0,
+ "loose_min_track": 0.05,
+ "strict_min_track": 0.3,
+ "rows": [
+  {
+   "tag": "fold3_room6_mix003_2428",
+   "n_tracks": 16,
+   "n_correct": 4,
+   "n_scored_strict": 4,
+   "n_scored_loose": 14,
+   "correct_in_strict": 3,
+   "rank_of_correct": 1,
+   "med_face_px": 215.6,
+   "best_correct_px": 311.1,
+   "verdict": "correct track scored, TalkNet rank 1/14",
+   "tracks": [
+    {
+     "cov": 1.0,
+     "err": 5.2,
+     "px": 264.2,
+     "score": -2.384
+    },
+    {
+     "cov": 0.43,
+     "err": 7.0,
+     "px": 311.1,
+     "score": -2.554
+    },
+    {
+     "cov": 0.59,
+     "err": 125.5,
+     "px": 24.5,
+     "score": -1.555
+    },
+    {
+     "cov": 0.13,
+     "err": 166.7,
+     "px": 42.9,
+     "score": -1.542
+    },
+    {
+     "cov": 0.06,
+     "err": 168.6,
+     "px": 215.5,
+     "score": null
+    },
+    {
+     "cov": 0.09,
+     "err": 59.1,
+     "px": 945.9,
+     "score": -2.498
+    },
+    {
+     "cov": 0.32,
+     "err": 4.2,
+     "px": 39.6,
+     "score": -1.281
+    },
+    {
+     "cov": 0.12,
+     "err": 51.1,
+     "px": 946.1,
+     "score": -2.665
+    },
+    {
+     "cov": 0.13,
+     "err": 155.5,
+     "px": 215.5,
+     "score": -3.102
+    },
+    {
+     "cov": 0.13,
+     "err": 42.1,
+     "px": 945.7,
+     "score": -2.713
+    },
+    {
+     "cov": 0.08,
+     "err": 147.5,
+     "px": 215.6,
+     "score": -2.742
+    },
+    {
+     "cov": 0.12,
+     "err": 140.6,
+     "px": 215.4,
+     "score": -3.057
+    },
+    {
+     "cov": 0.08,
+     "err": 34.1,
+     "px": 946.0,
+     "score": -2.151
+    },
+    {
+     "cov": 0.24,
+     "err": 3.7,
+     "px": 36.6,
+     "score": -1.695
+    },
+    {
+     "cov": 0.08,
+     "err": 137.5,
+     "px": 215.7,
+     "score": -2.713
+    },
+    {
+     "cov": 0.06,
+     "err": 135.7,
+     "px": 38.7,
+     "score": null
+    }
+   ]
+  },
+  {
+   "tag": "fold3_room4_mix001_645",
+   "n_tracks": 11,
+   "n_correct": 5,
+   "n_scored_strict": 2,
+   "n_scored_loose": 11,
+   "correct_in_strict": 0,
+   "rank_of_correct": 1,
+   "med_face_px": 32.0,
+   "best_correct_px": 35.9,
+   "verdict": "correct track FILTERED OUT at 0.30",
+   "tracks": [
+    {
+     "cov": 0.1,
+     "err": 3.0,
+     "px": 28.9,
+     "score": -1.151
+    },
+    {
+     "cov": 1.0,
+     "err": 163.6,
+     "px": 31.9,
+     "score": -1.672
+    },
+    {
+     "cov": 0.1,
+     "err": 169.9,
+     "px": 230.0,
+     "score": -2.838
+    },
+    {
+     "cov": 0.09,
+     "err": 3.0,
+     "px": 29.0,
+     "score": -1.598
+    },
+    {
+     "cov": 0.57,
+     "err": 162.4,
+     "px": 230.5,
+     "score": -3.089
+    },
+    {
+     "cov": 0.17,
+     "err": 2.9,
+     "px": 35.9,
+     "score": -1.65
+    },
+    {
+     "cov": 0.1,
+     "err": 179.3,
+     "px": 948.3,
+     "score": -2.522
+    },
+    {
+     "cov": 0.08,
+     "err": 161.9,
+     "px": 25.7,
+     "score": -1.384
+    },
+    {
+     "cov": 0.08,
+     "err": 165.0,
+     "px": 28.5,
+     "score": -1.152
+    },
+    {
+     "cov": 0.12,
+     "err": 2.1,
+     "px": 32.5,
+     "score": -1.526
+    },
+    {
+     "cov": 0.23,
+     "err": 2.4,
+     "px": 32.0,
+     "score": -1.733
+    }
+   ]
+  },
+  {
+   "tag": "fold4_room23_mix007_1022",
+   "n_tracks": 9,
+   "n_correct": 8,
+   "n_scored_strict": 3,
+   "n_scored_loose": 7,
+   "correct_in_strict": 3,
+   "rank_of_correct": 1,
+   "med_face_px": 65.5,
+   "best_correct_px": 448.6,
+   "verdict": "correct track scored, TalkNet rank 1/7",
+   "tracks": [
+    {
+     "cov": 0.57,
+     "err": 8.6,
+     "px": 65.5,
+     "score": -1.737
+    },
+    {
+     "cov": 0.06,
+     "err": 49.2,
+     "px": 27.0,
+     "score": null
+    },
+    {
+     "cov": 1.0,
+     "err": 1.5,
+     "px": 448.6,
+     "score": -2.595
+    },
+    {
+     "cov": 0.12,
+     "err": 13.0,
+     "px": 45.4,
+     "score": -1.471
+    },
+    {
+     "cov": 0.06,
+     "err": 27.8,
+     "px": 24.2,
+     "score": null
+    },
+    {
+     "cov": 0.09,
+     "err": 10.4,
+     "px": 65.7,
+     "score": -1.588
+    },
+    {
+     "cov": 0.41,
+     "err": 4.9,
+     "px": 74.3,
+     "score": -1.885
+    },
+    {
+     "cov": 0.17,
+     "err": 8.1,
+     "px": 58.9,
+     "score": -1.604
+    },
+    {
+     "cov": 0.12,
+     "err": 4.7,
+     "px": 117.5,
+     "score": -1.398
+    }
+   ]
+  },
+  {
+   "tag": "fold3_room6_mix004_995",
+   "n_tracks": 8,
+   "n_correct": 5,
+   "n_scored_strict": 2,
+   "n_scored_loose": 6,
+   "correct_in_strict": 0,
+   "rank_of_correct": 1,
+   "med_face_px": 254.6,
+   "best_correct_px": 310.3,
+   "verdict": "correct track FILTERED OUT at 0.30",
+   "tracks": [
+    {
+     "cov": 1.0,
+     "err": 161.5,
+     "px": 41.0,
+     "score": -2.231
+    },
+    {
+     "cov": 0.2,
+     "err": 7.9,
+     "px": 39.0,
+     "score": -1.194
+    },
+    {
+     "cov": 0.2,
+     "err": 12.7,
+     "px": 310.3,
+     "score": -2.569
+    },
+    {
+     "cov": 0.84,
+     "err": 161.0,
+     "px": 943.4,
+     "score": -3.344
+    },
+    {
+     "cov": 0.07,
+     "err": 141.4,
+     "px": 193.2,
+     "score": null
+    },
+    {
+     "cov": 0.08,
+     "err": 11.4,
+     "px": 258.0,
+     "score": -2.695
+    },
+    {
+     "cov": 0.16,
+     "err": 14.3,
+     "px": 254.2,
+     "score": -3.004
+    },
+    {
+     "cov": 0.07,
+     "err": 14.1,
+     "px": 254.9,
+     "score": null
+    }
+   ]
+  },
+  {
+   "tag": "fold3_room21_mix017_147",
+   "n_tracks": 17,
+   "n_correct": 5,
+   "n_scored_strict": 3,
+   "n_scored_loose": 13,
+   "correct_in_strict": 0,
+   "rank_of_correct": 1,
+   "med_face_px": 143.2,
+   "best_correct_px": 63.7,
+   "verdict": "correct track FILTERED OUT at 0.30",
+   "tracks": [
+    {
+     "cov": 1.0,
+     "err": 75.9,
+     "px": 37.4,
+     "score": -1.712
+    },
+    {
+     "cov": 0.46,
+     "err": 75.6,
+     "px": 142.1,
+     "score": -2.622
+    },
+    {
+     "cov": 0.07,
+     "err": 10.9,
+     "px": 63.7,
+     "score": null
+    },
+    {
+     "cov": 0.14,
+     "err": 179.1,
+     "px": 945.3,
+     "score": -2.94
+    },
+    {
+     "cov": 0.08,
+     "err": 10.3,
+     "px": 46.8,
+     "score": -1.29
+    },
+    {
+     "cov": 0.19,
+     "err": 9.7,
+     "px": 58.6,
+     "score": -1.061
+    },
+    {
+     "cov": 0.09,
+     "err": 179.9,
+     "px": 944.3,
+     "score": -2.484
+    },
+    {
+     "cov": 0.07,
+     "err": 178.9,
+     "px": 944.9,
+     "score": null
+    },
+    {
+     "cov": 0.22,
+     "err": 10.2,
+     "px": 56.0,
+     "score": -1.843
+    },
+    {
+     "cov": 0.53,
+     "err": 76.3,
+     "px": 143.2,
+     "score": -2.539
+    },
+    {
+     "cov": 0.06,
+     "err": 139.7,
+     "px": 226.5,
+     "score": null
+    },
+    {
+     "cov": 0.22,
+     "err": 179.9,
+     "px": 944.9,
+     "score": -3.106
+    },
+    {
+     "cov": 0.13,
+     "err": 139.7,
+     "px": 227.3,
+     "score": -2.919
+    },
+    {
+     "cov": 0.13,
+     "err": 10.0,
+     "px": 58.5,
+     "score": -1.624
+    },
+    {
+     "cov": 0.09,
+     "err": 77.5,
+     "px": 31.7,
+     "score": -1.186
+    },
+    {
+     "cov": 0.06,
+     "err": 179.9,
+     "px": 944.4,
+     "score": null
+    },
+    {
+     "cov": 0.09,
+     "err": 179.1,
+     "px": 945.0,
+     "score": -2.613
+    }
+   ]
+  },
+  {
+   "tag": "fold3_room4_mix001_540",
+   "n_tracks": 8,
+   "n_correct": 2,
+   "n_scored_strict": 2,
+   "n_scored_loose": 5,
+   "correct_in_strict": 0,
+   "rank_of_correct": 1,
+   "med_face_px": 129.1,
+   "best_correct_px": 31.2,
+   "verdict": "correct track FILTERED OUT at 0.30",
+   "tracks": [
+    {
+     "cov": 1.0,
+     "err": 166.9,
+     "px": 32.3,
+     "score": -1.664
+    },
+    {
+     "cov": 0.07,
+     "err": 2.8,
+     "px": 26.6,
+     "score": null
+    },
+    {
+     "cov": 0.35,
+     "err": 165.9,
+     "px": 227.2,
+     "score": -2.681
+    },
+    {
+     "cov": 0.15,
+     "err": 58.7,
+     "px": 30.6,
+     "score": -1.937
+    },
+    {
+     "cov": 0.25,
+     "err": 169.9,
+     "px": 225.9,
+     "score": -2.875
+    },
+    {
+     "cov": 0.06,
+     "err": 179.3,
+     "px": 948.8,
+     "score": null
+    },
+    {
+     "cov": 0.06,
+     "err": 179.3,
+     "px": 948.4,
+     "score": null
+    },
+    {
+     "cov": 0.08,
+     "err": 2.4,
+     "px": 31.2,
+     "score": -1.302
+    }
+   ]
+  },
+  {
+   "tag": "fold3_room6_mix006_295",
+   "n_tracks": 17,
+   "n_correct": 9,
+   "n_scored_strict": 4,
+   "n_scored_loose": 13,
+   "correct_in_strict": 2,
+   "rank_of_correct": 1,
+   "med_face_px": 87.2,
+   "best_correct_px": 423.1,
+   "verdict": "correct track scored, TalkNet rank 1/13",
+   "tracks": [
+    {
+     "cov": 0.42,
+     "err": 30.4,
+     "px": 29.9,
+     "score": -1.986
+    },
+    {
+     "cov": 1.0,
+     "err": 6.8,
+     "px": 423.1,
+     "score": -2.686
+    },
+    {
+     "cov": 0.24,
+     "err": 130.0,
+     "px": 946.8,
+     "score": -3.119
+    },
+    {
+     "cov": 0.2,
+     "err": 27.9,
+     "px": 160.9,
+     "score": -3.312
+    },
+    {
+     "cov": 0.34,
+     "err": 3.6,
+     "px": 46.2,
+     "score": -1.892
+    },
+    {
+     "cov": 0.13,
+     "err": 132.0,
+     "px": 946.8,
+     "score": -3.132
+    },
+    {
+     "cov": 0.22,
+     "err": 97.0,
+     "px": 946.1,
+     "score": -3.209
+    },
+    {
+     "cov": 0.39,
+     "err": 112.2,
+     "px": 26.2,
+     "score": -1.159
+    },
+    {
+     "cov": 0.07,
+     "err": 3.3,
+     "px": 65.8,
+     "score": null
+    },
+    {
+     "cov": 0.06,
+     "err": 1.7,
+     "px": 105.1,
+     "score": null
+    },
+    {
+     "cov": 0.23,
+     "err": 49.5,
+     "px": 21.0,
+     "score": -1.613
+    },
+    {
+     "cov": 0.08,
+     "err": 2.4,
+     "px": 137.7,
+     "score": -0.785
+    },
+    {
+     "cov": 0.09,
+     "err": 67.2,
+     "px": 32.2,
+     "score": -1.542
+    },
+    {
+     "cov": 0.06,
+     "err": 72.6,
+     "px": 182.3,
+     "score": null
+    },
+    {
+     "cov": 0.12,
+     "err": 4.4,
+     "px": 57.3,
+     "score": -1.536
+    },
+    {
+     "cov": 0.09,
+     "err": 5.6,
+     "px": 67.6,
+     "score": -1.377
+    },
+    {
+     "cov": 0.06,
+     "err": 5.1,
+     "px": 87.2,
+     "score": null
+    }
+   ]
+  },
+  {
+   "tag": "fold3_room6_mix006_450",
+   "n_tracks": 17,
+   "n_correct": 7,
+   "n_scored_strict": 6,
+   "n_scored_loose": 13,
+   "correct_in_strict": 2,
+   "rank_of_correct": 1,
+   "med_face_px": 57.8,
+   "best_correct_px": 429.5,
+   "verdict": "correct track scored, TalkNet rank 1/13",
+   "tracks": [
+    {
+     "cov": 0.06,
+     "err": 59.2,
+     "px": 25.9,
+     "score": null
+    },
+    {
+     "cov": 1.0,
+     "err": 30.3,
+     "px": 21.1,
+     "score": -1.987
+    },
+    {
+     "cov": 0.77,
+     "err": 8.3,
+     "px": 429.5,
+     "score": -3.139
+    },
+    {
+     "cov": 0.08,
+     "err": 7.8,
+     "px": 429.1,
+     "score": -2.15
+    },
+    {
+     "cov": 0.06,
+     "err": 27.3,
+     "px": 159.2,
+     "score": null
+    },
+    {
+     "cov": 0.54,
+     "err": 56.6,
+     "px": 23.5,
+     "score": -1.427
+    },
+    {
+     "cov": 0.57,
+     "err": 134.0,
+     "px": 947.0,
+     "score": -3.323
+    },
+    {
+     "cov": 0.32,
+     "err": 30.1,
+     "px": 33.8,
+     "score": -2.904
+    },
+    {
+     "cov": 0.15,
+     "err": 30.2,
+     "px": 162.8,
+     "score": -3.307
+    },
+    {
+     "cov": 0.13,
+     "err": 5.6,
+     "px": 34.1,
+     "score": -1.127
+    },
+    {
+     "cov": 0.06,
+     "err": 37.1,
+     "px": 33.2,
+     "score": null
+    },
+    {
+     "cov": 0.06,
+     "err": 4.8,
+     "px": 32.1,
+     "score": null
+    },
+    {
+     "cov": 0.31,
+     "err": 2.4,
+     "px": 94.0,
+     "score": -1.636
+    },
+    {
+     "cov": 0.1,
+     "err": 111.0,
+     "px": 947.3,
+     "score": -2.872
+    },
+    {
+     "cov": 0.11,
+     "err": 1.1,
+     "px": 57.8,
+     "score": -1.679
+    },
+    {
+     "cov": 0.16,
+     "err": 99.0,
+     "px": 23.7,
+     "score": -1.422
+    },
+    {
+     "cov": 0.12,
+     "err": 88.0,
+     "px": 946.7,
+     "score": -2.734
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+  "models": [
+    "omni",
+    "visage"
+  ],
+  "n_paired": 10,
+  "n_clips": 9,
+  "tags": [
+    "fold3_room21_mix020_480",
+    "fold3_room22_mix007_738",
+    "fold3_room22_mix008_383",
+    "fold4_room15_mix001_17",
+    "fold4_room15_mix003_1872",
+    "fold4_room15_mix004_1205",
+    "fold4_room15_mix010_1306",
+    "fold4_room23_mix011_452",
+    "fold4_room24_mix012_445",
+    "fold4_room24_mix012_725"
+  ],
+  "metrics": {
+    "doa_err": {
+      "mean_model0": 75.53,
+      "mean_model1": 96.197,
+      "paired_diff_mean": -20.667,
+      "clustered_diff_mean": -18.79,
+      "ci95_clustered": [
+        -45.2426,
+        5.6458
+      ],
+      "separates": false,
+      "n_seg_model0_better": 5,
+      "rel_diff_pct": -21.48,
+      "per_tag_diff": {
+        "fold3_room21_mix020_480": -33.51,
+        "fold3_room22_mix007_738": 46.93,
+        "fold3_room22_mix008_383": 19.73,
+        "fold4_room15_mix001_17": -15.13,
+        "fold4_room15_mix003_1872": -97.17,
+        "fold4_room15_mix004_1205": 0.85,
+        "fold4_room15_mix010_1306": -61.36,
+        "fold4_room23_mix011_452": 8.11,
+        "fold4_room24_mix012_445": -76.87,
+        "fold4_room24_mix012_725": 1.75
+      }
+    },
+    "dir3_mrstft": {
+      "mean_model0": 3.2226,
+      "mean_model1": 3.099,
+      "paired_diff_mean": 0.1236,
+      "clustered_diff_mean": 0.2499,
+      "ci95_clustered": [
+        -0.5436,
+        1.0094
+      ],
+      "separates": false,
+      "n_seg_model0_better": 5,
+      "rel_diff_pct": 3.99,
+      "per_tag_diff": {
+        "fold3_room21_mix020_480": 1.8315,
+        "fold3_room22_mix007_738": 2.6585,
+        "fold3_room22_mix008_383": -0.5008,
+        "fold4_room15_mix001_17": -0.0531,
+        "fold4_room15_mix003_1872": 0.0457,
+        "fold4_room15_mix004_1205": 0.1512,
+        "fold4_room15_mix010_1306": 0.1466,
+        "fold4_room23_mix011_452": -1.018,
+        "fold4_room24_mix012_445": -1.1967,
+        "fold4_room24_mix012_725": -0.8288
+      }
+    },
+    "full4_mrstft": {
+      "mean_model0": 3.0103,
+      "mean_model1": 2.9536,
+      "paired_diff_mean": 0.0567,
+      "clustered_diff_mean": 0.1698,
+      "ci95_clustered": [
+        -0.5014,
+        0.7685
+      ],
+      "separates": false,
+      "n_seg_model0_better": 5,
+      "rel_diff_pct": 1.92,
+      "per_tag_diff": {
+        "fold3_room21_mix020_480": 1.42,
+        "fold3_room22_mix007_738": 1.9846,
+        "fold3_room22_mix008_383": -0.4345,
+        "fold4_room15_mix001_17": -0.0096,
+        "fold4_room15_mix003_1872": 0.0629,
+        "fold4_room15_mix004_1205": 0.1467,
+        "fold4_room15_mix010_1306": 0.1689,
+        "fold4_room23_mix011_452": -0.8492,
+        "fold4_room24_mix012_445": -1.1188,
+        "fold4_room24_mix012_725": -0.8044
+      }
+    },
+    "omni_mrstft": {
+      "mean_model0": 2.3732,
+      "mean_model1": 2.5173,
+      "paired_diff_mean": -0.1442,
+      "clustered_diff_mean": -0.0704,
+      "ci95_clustered": [
+        -0.425,
+        0.1122
+      ],
+      "separates": false,
+      "n_seg_model0_better": 5,
+      "rel_diff_pct": -5.73,
+      "per_tag_diff": {
+        "fold3_room21_mix020_480": 0.1855,
+        "fold3_room22_mix007_738": -0.0372,
+        "fold3_room22_mix008_383": -0.2356,
+        "fold4_room15_mix001_17": 0.1211,
+        "fold4_room15_mix003_1872": 0.1143,
+        "fold4_room15_mix004_1205": 0.1333,
+        "fold4_room15_mix010_1306": 0.2359,
+        "fold4_room23_mix011_452": -0.3429,
+        "fold4_room24_mix012_445": -0.8853,
+        "fold4_room24_mix012_725": -0.7309
+      }
+    },
+    "omni_logmel": {
+      "mean_model0": 2.7708,
+      "mean_model1": 3.2867,
+      "paired_diff_mean": -0.5159,
+      "clustered_diff_mean": -0.318,
+      "ci95_clustered": [
+        -1.2836,
+        0.22
+      ],
+      "separates": false,
+      "n_seg_model0_better": 5,
+      "rel_diff_pct": -15.7,
+      "per_tag_diff": {
+        "fold3_room21_mix020_480": 0.7929,
+        "fold3_room22_mix007_738": 0.1566,
+        "fold3_room22_mix008_383": -1.0821,
+        "fold4_room15_mix001_17": 0.1624,
+        "fold4_room15_mix003_1872": -0.0408,
+        "fold4_room15_mix004_1205": 0.0146,
+        "fold4_room15_mix010_1306": 0.46,
+        "fold4_room23_mix011_452": -1.0292,
+        "fold4_room24_mix012_445": -2.408,
+        "fold4_room24_mix012_725": -2.1854
+      }
+    }
+  }
+}

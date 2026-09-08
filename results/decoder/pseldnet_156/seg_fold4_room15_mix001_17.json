@@ -1,0 +1,47 @@
+{
+ "tag": "fold4_room15_mix001_17",
+ "kind": "static",
+ "class_names": [
+  "instrument"
+ ],
+ "gt_span": 1.0,
+ "scores": {
+  "visage_raw": {
+   "azmae_ew": 14.79,
+   "azmae_hi": 15.17,
+   "dAz_point": 14.71,
+   "r": -0.1851,
+   "est_span": 10.44,
+   "gt_span": 1.0,
+   "span_comp": 10.436
+  },
+  "omni_wxyz": {
+   "azmae_ew": 68.0,
+   "azmae_hi": 58.5,
+   "dAz_point": 69.09,
+   "r": -0.9004,
+   "est_span": 72.35,
+   "gt_span": 1.0,
+   "span_comp": 72.347
+  },
+  "omni_acn": {
+   "azmae_ew": 38.11,
+   "azmae_hi": 28.7,
+   "dAz_point": 38.48,
+   "r": -0.9242,
+   "est_span": 41.86,
+   "gt_span": 1.0,
+   "span_comp": 41.856
+  },
+  "omni_best": {
+   "azmae_ew": 38.11,
+   "azmae_hi": 28.7,
+   "dAz_point": 38.48,
+   "r": -0.9242,
+   "est_span": 41.86,
+   "gt_span": 1.0,
+   "span_comp": 41.856
+  }
+ },
+ "best_hyp": "acn"
+}

@@ -1,0 +1,349 @@
+{
+ "note": "deployable re-ranking rules over the SAME candidate sets; no mocap, no audio direction, no training, no new model.",
+ "sign": 1.0,
+ "thr": 0.2,
+ "fps": 5.0,
+ "nonspeech": {
+  "top1": {
+   "n": 13,
+   "median": 10.0,
+   "mean": 37.7,
+   "n_clips": 7,
+   "clip_median": 17.1,
+   "clip_mean": 30.4
+  },
+  "median": {
+   "n": 13,
+   "median": 81.9,
+   "mean": 75.3,
+   "n_clips": 7,
+   "clip_median": 74.3,
+   "clip_mean": 71.6
+  },
+  "mode": {
+   "n": 13,
+   "median": 88.7,
+   "mean": 80.1,
+   "n_clips": 7,
+   "clip_median": 88.7,
+   "clip_mean": 80.9
+  },
+  "viterbi": {
+   "n": 13,
+   "median": 95.7,
+   "mean": 94.9,
+   "n_clips": 7,
+   "clip_median": 90.4,
+   "clip_mean": 91.8
+  },
+  "mode_vit": {
+   "n": 13,
+   "median": 91.0,
+   "mean": 87.2,
+   "n_clips": 7,
+   "clip_median": 69.8,
+   "clip_mean": 84.7
+  },
+  "oracle": {
+   "n": 13,
+   "median": 6.3,
+   "mean": 5.8,
+   "n_clips": 7,
+   "clip_median": 5.2,
+   "clip_mean": 5.3
+  }
+ },
+ "nonspeech_per_segment": [
+  {
+   "tag": "fold3_room12_mix003_574",
+   "median": 50.59,
+   "mode": 14.11,
+   "viterbi": 74.6,
+   "mode_vit": 13.09,
+   "oracle": 2.7,
+   "top1": 17.1
+  },
+  {
+   "tag": "fold3_room21_mix020_102",
+   "median": 114.07,
+   "mode": 113.93,
+   "viterbi": 114.17,
+   "mode_vit": 114.17,
+   "oracle": 0.9,
+   "top1": 1.0
+  },
+  {
+   "tag": "fold3_room21_mix020_480",
+   "median": 92.78,
+   "mode": 91.22,
+   "viterbi": 90.99,
+   "mode_vit": 90.99,
+   "oracle": 9.6,
+   "top1": 34.3
+  },
+  {
+   "tag": "fold3_room22_mix008_383",
+   "median": 34.7,
+   "mode": 88.7,
+   "viterbi": 132.92,
+   "mode_vit": 69.84,
+   "oracle": 3.1,
+   "top1": 38.2
+  },
+  {
+   "tag": "fold4_room15_mix004_1205",
+   "median": 105.56,
+   "mode": 163.85,
+   "viterbi": 68.17,
+   "mode_vit": 167.93,
+   "oracle": 7.1,
+   "top1": 7.1
+  },
+  {
+   "tag": "fold4_room15_mix010_1306",
+   "median": 39.11,
+   "mode": 20.11,
+   "viterbi": 39.15,
+   "mode_vit": 39.15,
+   "oracle": 5.5,
+   "top1": 5.5
+  },
+  {
+   "tag": "fold4_room15_mix010_1369",
+   "median": 40.33,
+   "mode": 21.33,
+   "viterbi": 40.34,
+   "mode_vit": 40.34,
+   "oracle": 6.3,
+   "top1": 6.3
+  },
+  {
+   "tag": "fold4_room23_mix011_257",
+   "median": 88.56,
+   "mode": 134.89,
+   "viterbi": 115.16,
+   "mode_vit": 115.16,
+   "oracle": 7.1,
+   "top1": 10.0
+  },
+  {
+   "tag": "fold4_room23_mix011_452",
+   "median": 108.81,
+   "mode": 150.48,
+   "viterbi": 166.49,
+   "mode_vit": 166.49,
+   "oracle": 2.9,
+   "top1": 9.7
+  },
+  {
+   "tag": "fold4_room23_mix011_644",
+   "median": 81.89,
+   "mode": 102.78,
+   "viterbi": 120.35,
+   "mode_vit": 120.35,
+   "oracle": 1.4,
+   "top1": 2.3
+  },
+  {
+   "tag": "fold4_room24_mix012_1513",
+   "median": 63.81,
+   "mode": 39.74,
+   "viterbi": 95.65,
+   "mode_vit": 45.76,
+   "oracle": 10.2,
+   "top1": 101.9
+  },
+  {
+   "tag": "fold4_room24_mix012_445",
+   "median": 68.33,
+   "mode": 14.3,
+   "viterbi": 45.6,
+   "mode_vit": 45.6,
+   "oracle": 11.2,
+   "top1": 120.9
+  },
+  {
+   "tag": "fold4_room24_mix012_725",
+   "median": 90.89,
+   "mode": 86.48,
+   "viterbi": 130.01,
+   "mode_vit": 105.37,
+   "oracle": 7.3,
+   "top1": 135.5
+  }
+ ],
+ "speech": {
+  "top1": {
+   "n": 8,
+   "median": 42.4,
+   "mean": 73.0,
+   "n_clips": 6,
+   "clip_median": 42.4,
+   "clip_mean": 68.8
+  },
+  "median": {
+   "n": 8,
+   "median": 64.2,
+   "mean": 69.8,
+   "n_clips": 6,
+   "clip_median": 64.2,
+   "clip_mean": 65.3
+  },
+  "mode": {
+   "n": 8,
+   "median": 114.6,
+   "mean": 94.9,
+   "n_clips": 6,
+   "clip_median": 114.6,
+   "clip_mean": 96.7
+  },
+  "viterbi": {
+   "n": 8,
+   "median": 112.8,
+   "mean": 99.1,
+   "n_clips": 6,
+   "clip_median": 112.8,
+   "clip_mean": 100.3
+  },
+  "mode_vit": {
+   "n": 8,
+   "median": 112.8,
+   "mean": 99.1,
+   "n_clips": 6,
+   "clip_median": 112.8,
+   "clip_mean": 100.3
+  },
+  "oracle": {
+   "n": 8,
+   "median": 6.5,
+   "mean": 7.0,
+   "n_clips": 6,
+   "clip_median": 6.5,
+   "clip_mean": 7.4
+  }
+ },
+ "speech_per_segment": [
+  {
+   "tag": "fold3_room6_mix003_2428",
+   "median": 61.74,
+   "mode": 162.44,
+   "viterbi": 156.69,
+   "mode_vit": 156.69,
+   "oracle": 5.3,
+   "top1": 9.3
+  },
+  {
+   "tag": "fold3_room4_mix001_645",
+   "median": 156.63,
+   "mode": 151.04,
+   "viterbi": 163.8,
+   "mode_vit": 163.8,
+   "oracle": 4.3,
+   "top1": 163.6
+  },
+  {
+   "tag": "fold4_room23_mix007_1022",
+   "median": 5.0,
+   "mode": 10.15,
+   "viterbi": 28.36,
+   "mode_vit": 28.36,
+   "oracle": 0.7,
+   "top1": 2.0
+  },
+  {
+   "tag": "fold3_room6_mix004_995",
+   "median": 91.3,
+   "mode": 133.56,
+   "viterbi": 149.61,
+   "mode_vit": 149.61,
+   "oracle": 14.0,
+   "top1": 154.2
+  },
+  {
+   "tag": "fold3_room21_mix017_147",
+   "median": 66.59,
+   "mode": 95.56,
+   "viterbi": 75.9,
+   "mode_vit": 75.9,
+   "oracle": 12.4,
+   "top1": 75.5
+  },
+  {
+   "tag": "fold3_room4_mix001_540",
+   "median": 153.48,
+   "mode": 150.85,
+   "viterbi": 164.01,
+   "mode_vit": 164.01,
+   "oracle": 4.1,
+   "top1": 163.5
+  },
+  {
+   "tag": "fold3_room6_mix006_295",
+   "median": 15.22,
+   "mode": 36.52,
+   "viterbi": 28.26,
+   "mode_vit": 28.26,
+   "oracle": 7.7,
+   "top1": 7.9
+  },
+  {
+   "tag": "fold3_room6_mix006_450",
+   "median": 8.74,
+   "mode": 18.89,
+   "viterbi": 26.3,
+   "mode_vit": 26.3,
+   "oracle": 7.8,
+   "top1": 8.3
+  }
+ ],
+ "pooled": {
+  "top1": {
+   "n": 21,
+   "median": 10.0,
+   "mean": 51.1,
+   "n_clips": 13,
+   "clip_median": 17.1,
+   "clip_mean": 48.1
+  },
+  "median": {
+   "n": 21,
+   "median": 68.3,
+   "mean": 73.2,
+   "n_clips": 13,
+   "clip_median": 66.6,
+   "clip_mean": 68.7
+  },
+  "mode": {
+   "n": 21,
+   "median": 91.2,
+   "mean": 85.8,
+   "n_clips": 13,
+   "clip_median": 95.6,
+   "clip_mean": 88.2
+  },
+  "viterbi": {
+   "n": 21,
+   "median": 95.7,
+   "mean": 96.5,
+   "n_clips": 13,
+   "clip_median": 90.4,
+   "clip_mean": 95.7
+  },
+  "mode_vit": {
+   "n": 21,
+   "median": 91.0,
+   "mean": 91.8,
+   "n_clips": 13,
+   "clip_median": 75.9,
+   "clip_mean": 91.9
+  },
+  "oracle": {
+   "n": 21,
+   "median": 6.3,
+   "mean": 6.3,
+   "n_clips": 13,
+   "clip_median": 5.3,
+   "clip_mean": 6.3
+  }
+ }
+}

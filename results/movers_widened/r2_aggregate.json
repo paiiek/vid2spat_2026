@@ -1,0 +1,128 @@
+{
+ "PRIMARY(<=60)|ViSAGe raw|cont": {
+  "n": 15,
+  "mean": 88.59,
+  "median": 79.46,
+  "chance_mean": 66.56,
+  "floor_med": 17.6
+ },
+ "PRIMARY(<=60)|ViSAGe pred|cont": {
+  "n": 15,
+  "mean": 16.31,
+  "median": 13.19,
+  "chance_mean": 66.56,
+  "floor_med": 17.6
+ },
+ "PRIMARY(<=60)|ViSAGe oracle|cont": {
+  "n": 15,
+  "mean": 0.42,
+  "median": 0.41,
+  "chance_mean": 66.56,
+  "floor_med": 17.6
+ },
+ "PRIMARY(<=60)|Omni raw|cont": {
+  "n": 15,
+  "mean": 76.44,
+  "median": 78.65,
+  "chance_mean": 66.56,
+  "floor_med": 17.6
+ },
+ "PRIMARY(<=60)|Omni pred|cont": {
+  "n": 15,
+  "mean": 12.97,
+  "median": 9.9,
+  "chance_mean": 66.56,
+  "floor_med": 17.6
+ },
+ "PRIMARY(<=60)|Omni oracle|cont": {
+  "n": 15,
+  "mean": 0.38,
+  "median": 0.32,
+  "chance_mean": 66.56,
+  "floor_med": 17.6
+ },
+ "PRIMARY(<=60)|ViSAGe raw|intermittent": {
+  "n": 13,
+  "mean": 80.16,
+  "median": 42.9,
+  "chance_mean": 69.32,
+  "floor_med": 36.79
+ },
+ "PRIMARY(<=60)|ViSAGe pred|intermittent": {
+  "n": 13,
+  "mean": 21.98,
+  "median": 17.58,
+  "chance_mean": 69.32,
+  "floor_med": 36.79
+ },
+ "PRIMARY(<=60)|ViSAGe oracle|intermittent": {
+  "n": 13,
+  "mean": 0.35,
+  "median": 0.35,
+  "chance_mean": 69.32,
+  "floor_med": 36.79
+ },
+ "PRIMARY(<=60)|Omni raw|intermittent": {
+  "n": 13,
+  "mean": 67.61,
+  "median": 69.09,
+  "chance_mean": 69.32,
+  "floor_med": 36.79
+ },
+ "PRIMARY(<=60)|Omni pred|intermittent": {
+  "n": 13,
+  "mean": 21.01,
+  "median": 15.84,
+  "chance_mean": 69.32,
+  "floor_med": 36.79
+ },
+ "PRIMARY(<=60)|Omni oracle|intermittent": {
+  "n": 13,
+  "mean": 0.32,
+  "median": 0.34,
+  "chance_mean": 69.32,
+  "floor_med": 36.79
+ },
+ "SECONDARY(>60)|ViSAGe raw|intermittent": {
+  "n": 13,
+  "mean": 67.3,
+  "median": 66.06,
+  "chance_mean": 79.78,
+  "floor_med": 36.18
+ },
+ "SECONDARY(>60)|ViSAGe pred|intermittent": {
+  "n": 13,
+  "mean": 27.45,
+  "median": 20.52,
+  "chance_mean": 79.78,
+  "floor_med": 36.18
+ },
+ "SECONDARY(>60)|ViSAGe oracle|intermittent": {
+  "n": 13,
+  "mean": 0.7,
+  "median": 0.67,
+  "chance_mean": 79.78,
+  "floor_med": 36.18
+ },
+ "SECONDARY(>60)|Omni raw|intermittent": {
+  "n": 14,
+  "mean": 66.6,
+  "median": 60.38,
+  "chance_mean": 79.78,
+  "floor_med": 36.18
+ },
+ "SECONDARY(>60)|Omni pred|intermittent": {
+  "n": 14,
+  "mean": 25.97,
+  "median": 21.3,
+  "chance_mean": 79.78,
+  "floor_med": 36.18
+ },
+ "SECONDARY(>60)|Omni oracle|intermittent": {
+  "n": 14,
+  "mean": 0.7,
+  "median": 0.62,
+  "chance_mean": 79.78,
+  "floor_med": 36.18
+ }
+}

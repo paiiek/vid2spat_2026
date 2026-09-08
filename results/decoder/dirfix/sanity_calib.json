@@ -1,0 +1,127 @@
+{
+ "sign": 1.0,
+ "offset": -0.9224172389942447,
+ "pooled_hi_azmae": 23.69515584309896,
+ "per_window": {
+  "fold3_room12_mix003_574": {
+   "kind": "moving",
+   "azmae_ew": 21.48,
+   "azmae_hi": 21.59,
+   "dAz_point": 18.8,
+   "r": 0.9204,
+   "est_span": 4.05,
+   "gt_span": 41.55,
+   "span_comp": 0.098
+  },
+  "fold4_room24_mix012_445": {
+   "kind": "moving",
+   "azmae_ew": 19.17,
+   "azmae_hi": 12.14,
+   "dAz_point": 19.21,
+   "r": 0.7559,
+   "est_span": 18.9,
+   "gt_span": 46.65,
+   "span_comp": 0.405
+  },
+  "fold4_room15_mix004_1205": {
+   "kind": "moving",
+   "azmae_ew": 18.98,
+   "azmae_hi": 14.96,
+   "dAz_point": 20.66,
+   "r": -0.0107,
+   "est_span": 9.33,
+   "gt_span": 39.3,
+   "span_comp": 0.237
+  },
+  "fold4_room24_mix012_725": {
+   "kind": "moving",
+   "azmae_ew": 17.68,
+   "azmae_hi": 15.97,
+   "dAz_point": 6.11,
+   "r": 0.8767,
+   "est_span": 4.89,
+   "gt_span": 55.1,
+   "span_comp": 0.089
+  },
+  "fold3_room21_mix020_480": {
+   "kind": "moving",
+   "azmae_ew": 18.5,
+   "azmae_hi": 23.76,
+   "dAz_point": 17.05,
+   "r": -0.5244,
+   "est_span": 3.18,
+   "gt_span": 35.55,
+   "span_comp": 0.089
+  },
+  "fold4_room15_mix010_1306": {
+   "kind": "moving",
+   "azmae_ew": 15.08,
+   "azmae_hi": 11.14,
+   "dAz_point": 14.73,
+   "r": -0.6411,
+   "est_span": 17.77,
+   "gt_span": 16.2,
+   "span_comp": 1.097
+  },
+  "fold4_room23_mix011_452": {
+   "kind": "moving",
+   "azmae_ew": 35.7,
+   "azmae_hi": 31.14,
+   "dAz_point": 36.41,
+   "r": 0.2538,
+   "est_span": 1.18,
+   "gt_span": 31.1,
+   "span_comp": 0.038
+  },
+  "fold3_room22_mix008_383": {
+   "kind": "moving",
+   "azmae_ew": 113.01,
+   "azmae_hi": 103.26,
+   "dAz_point": 113.45,
+   "r": 0.834,
+   "est_span": 6.4,
+   "gt_span": 55.65,
+   "span_comp": 0.115
+  },
+  "fold4_room15_mix001_17": {
+   "kind": "static",
+   "azmae_ew": 17.66,
+   "azmae_hi": 17.09,
+   "dAz_point": 17.66,
+   "r": -0.0085,
+   "est_span": 3.5,
+   "gt_span": 1.0,
+   "span_comp": 3.505
+  },
+  "fold4_room15_mix003_1872": {
+   "kind": "static",
+   "azmae_ew": 7.11,
+   "azmae_hi": 7.77,
+   "dAz_point": 7.1,
+   "r": -0.4918,
+   "est_span": 2.93,
+   "gt_span": 1.55,
+   "span_comp": 1.891
+  },
+  "fold4_room23_mix010_73": {
+   "kind": "static",
+   "azmae_ew": 11.24,
+   "azmae_hi": 10.65,
+   "dAz_point": 11.24,
+   "r": 0.0,
+   "est_span": 4.1,
+   "gt_span": 0.0,
+   "span_comp": 4102373.505
+  },
+  "fold3_room22_mix007_738": {
+   "kind": "static",
+   "azmae_ew": 13.53,
+   "azmae_hi": 14.86,
+   "dAz_point": 13.53,
+   "r": 0.0,
+   "est_span": 14.0,
+   "gt_span": 0.0,
+   "span_comp": 14004959.869
+  }
+ }
+}

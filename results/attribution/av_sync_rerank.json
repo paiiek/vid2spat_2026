@@ -1,0 +1,631 @@
+{
+ "rows": [
+  {
+   "tag": "fold3_room12_mix003_574",
+   "clip": "fold3_room12_mix003",
+   "cls": "domestic",
+   "group": "object",
+   "source_id": "fold3_room12_mix003_s2",
+   "n_frames": 27,
+   "av_corr": 0.307,
+   "top1": 60.2,
+   "av": 139.7,
+   "oracle": 3.85
+  },
+  {
+   "tag": "fold4_room24_mix012_445",
+   "clip": "fold4_room24_mix012",
+   "cls": "domestic",
+   "group": "object",
+   "source_id": "fold4_room24_mix012_s0",
+   "n_frames": 27,
+   "av_corr": 0.205,
+   "top1": 106.82,
+   "av": 25.64,
+   "oracle": 9.46
+  },
+  {
+   "tag": "fold4_room15_mix004_1205",
+   "clip": "fold4_room15_mix004",
+   "cls": "instrument",
+   "group": "object",
+   "source_id": "fold4_room15_mix004_s1",
+   "n_frames": 27,
+   "av_corr": 0.427,
+   "top1": 12.87,
+   "av": 90.28,
+   "oracle": 8.92
+  },
+  {
+   "tag": "fold4_room24_mix012_725",
+   "clip": "fold4_room24_mix012",
+   "cls": "domestic",
+   "group": "object",
+   "source_id": "fold4_room24_mix012_s0",
+   "n_frames": 27,
+   "av_corr": 0.121,
+   "top1": 131.13,
+   "av": 88.9,
+   "oracle": 8.47
+  },
+  {
+   "tag": "fold3_room21_mix020_480",
+   "clip": "fold3_room21_mix020",
+   "cls": "domestic",
+   "group": "object",
+   "source_id": "fold3_room21_mix020_s0",
+   "n_frames": 27,
+   "av_corr": 0.185,
+   "top1": 39.91,
+   "av": 100.26,
+   "oracle": 13.96
+  },
+  {
+   "tag": "fold4_room15_mix010_1306",
+   "clip": "fold4_room15_mix010",
+   "cls": "instrument",
+   "group": "object",
+   "source_id": "fold4_room15_mix010_s1",
+   "n_frames": 27,
+   "av_corr": 0.194,
+   "top1": 8.41,
+   "av": 39.16,
+   "oracle": 5.81
+  },
+  {
+   "tag": "fold4_room23_mix011_452",
+   "clip": "fold4_room23_mix011",
+   "cls": "domestic",
+   "group": "object",
+   "source_id": "fold4_room23_mix011_s0",
+   "n_frames": 27,
+   "av_corr": -0.162,
+   "top1": 113.09,
+   "av": 46.13,
+   "oracle": 4.2
+  },
+  {
+   "tag": "fold3_room22_mix008_383",
+   "clip": "fold3_room22_mix008",
+   "cls": "domestic",
+   "group": "object",
+   "source_id": "fold3_room22_mix008_s0",
+   "n_frames": 27,
+   "av_corr": 0.274,
+   "top1": 44.42,
+   "av": 77.9,
+   "oracle": 6.58
+  },
+  {
+   "tag": "fold4_room23_mix011_644",
+   "clip": "fold4_room23_mix011",
+   "cls": "domestic",
+   "group": "object",
+   "source_id": "fold4_room23_mix011_s0",
+   "n_frames": 27,
+   "av_corr": 0.544,
+   "top1": 83.42,
+   "av": 2.45,
+   "oracle": 2.13
+  },
+  {
+   "tag": "fold4_room23_mix012_150",
+   "clip": "fold4_room23_mix012",
+   "cls": "domestic",
+   "group": "object",
+   "source_id": "fold4_room23_mix012_s0",
+   "n_frames": 27,
+   "av_corr": 0.822,
+   "top1": 34.63,
+   "av": 165.1,
+   "oracle": 5.73
+  },
+  {
+   "tag": "fold4_room23_mix012_333",
+   "clip": "fold4_room23_mix012",
+   "cls": "domestic",
+   "group": "object",
+   "source_id": "fold4_room23_mix012_s0",
+   "n_frames": 27,
+   "av_corr": 0.54,
+   "top1": 40.98,
+   "av": 55.69,
+   "oracle": 8.41
+  },
+  {
+   "tag": "fold3_room21_mix020_102",
+   "clip": "fold3_room21_mix020",
+   "cls": "domestic",
+   "group": "object",
+   "source_id": "fold3_room21_mix020_s0",
+   "n_frames": 27,
+   "av_corr": 0.407,
+   "top1": 6.03,
+   "av": 18.69,
+   "oracle": 3.92
+  },
+  {
+   "tag": "fold4_room23_mix011_257",
+   "clip": "fold4_room23_mix011",
+   "cls": "domestic",
+   "group": "object",
+   "source_id": "fold4_room23_mix011_s0",
+   "n_frames": 27,
+   "av_corr": 0.902,
+   "top1": 77.57,
+   "av": 69.87,
+   "oracle": 7.74
+  },
+  {
+   "tag": "fold4_room15_mix010_5522",
+   "clip": "fold4_room15_mix010",
+   "cls": "footsteps",
+   "group": "footsteps",
+   "source_id": "fold4_room15_mix010_s1",
+   "n_frames": 27,
+   "av_corr": -0.249,
+   "top1": 4.23,
+   "av": 3.65,
+   "oracle": 2.44
+  },
+  {
+   "tag": "fold3_room6_mix003_2428",
+   "clip": "fold3_room6_mix003",
+   "cls": "Fspeech",
+   "group": "speech",
+   "source_id": "fold3_room6_mix003_s1",
+   "n_frames": 27,
+   "av_corr": 0.198,
+   "top1": 90.58,
+   "av": 156.7,
+   "oracle": 4.97
+  },
+  {
+   "tag": "fold4_room15_mix010_1369",
+   "clip": "fold4_room15_mix010",
+   "cls": "instrument",
+   "group": "object",
+   "source_id": "fold4_room15_mix010_s1",
+   "n_frames": 27,
+   "av_corr": -0.119,
+   "top1": 9.81,
+   "av": 40.34,
+   "oracle": 8.93
+  },
+  {
+   "tag": "fold4_room10_mix003_1258",
+   "clip": "fold4_room10_mix003",
+   "cls": "footsteps",
+   "group": "footsteps",
+   "source_id": "fold4_room10_mix003_s1",
+   "n_frames": 27,
+   "av_corr": -0.282,
+   "top1": 5.1,
+   "av": 3.19,
+   "oracle": 2.72
+  },
+  {
+   "tag": "fold4_room24_mix012_1513",
+   "clip": "fold4_room24_mix012",
+   "cls": "domestic",
+   "group": "object",
+   "source_id": "fold4_room24_mix012_s0",
+   "n_frames": 27,
+   "av_corr": 0.804,
+   "top1": 71.68,
+   "av": 161.19,
+   "oracle": 9.61
+  },
+  {
+   "tag": "fold3_room7_mix005_2461",
+   "clip": "fold3_room7_mix005",
+   "cls": "footsteps",
+   "group": "footsteps",
+   "source_id": "fold3_room7_mix005_s1",
+   "n_frames": 27,
+   "av_corr": -0.234,
+   "top1": 5.25,
+   "av": 5.23,
+   "oracle": 4.25
+  },
+  {
+   "tag": "fold4_room16_mix008_371",
+   "clip": "fold4_room16_mix008",
+   "cls": "footsteps",
+   "group": "footsteps",
+   "source_id": "fold4_room16_mix008_s1",
+   "n_frames": 27,
+   "av_corr": 0.085,
+   "top1": 10.72,
+   "av": 12.62,
+   "oracle": 7.24
+  },
+  {
+   "tag": "fold3_room4_mix007_1034",
+   "clip": "fold3_room4_mix007",
+   "cls": "Mspeech",
+   "group": "speech",
+   "source_id": "fold3_room4_mix007_s2",
+   "n_frames": 27,
+   "av_corr": 0.072,
+   "top1": 5.19,
+   "av": 40.32,
+   "oracle": 4.2
+  },
+  {
+   "tag": "fold3_room9_mix002_1540",
+   "clip": "fold3_room9_mix002",
+   "cls": "Fspeech",
+   "group": "speech",
+   "source_id": "fold3_room9_mix002_s1",
+   "n_frames": 27,
+   "av_corr": -0.037,
+   "top1": 2.91,
+   "av": 158.14,
+   "oracle": 2.05
+  },
+  {
+   "tag": "fold4_room16_mix008_229",
+   "clip": "fold4_room16_mix008",
+   "cls": "footsteps",
+   "group": "footsteps",
+   "source_id": "fold4_room16_mix008_s1",
+   "n_frames": 27,
+   "av_corr": 0.367,
+   "top1": 7.58,
+   "av": 52.34,
+   "oracle": 4.08
+  },
+  {
+   "tag": "fold4_room15_mix010_75",
+   "clip": "fold4_room15_mix010",
+   "cls": "footsteps",
+   "group": "footsteps",
+   "source_id": "fold4_room15_mix010_s1",
+   "n_frames": 27,
+   "av_corr": 0.034,
+   "top1": 5.26,
+   "av": 5.61,
+   "oracle": 4.35
+  },
+  {
+   "tag": "fold3_room22_mix001_219",
+   "clip": "fold3_room22_mix001",
+   "cls": "footsteps",
+   "group": "footsteps",
+   "source_id": "fold3_room22_mix001_s1",
+   "n_frames": 27,
+   "av_corr": 0.319,
+   "top1": 43.04,
+   "av": 84.13,
+   "oracle": 17.77
+  },
+  {
+   "tag": "fold4_room10_mix005_843",
+   "clip": "fold4_room10_mix005",
+   "cls": "Mspeech",
+   "group": "speech",
+   "source_id": "fold4_room10_mix005_s1",
+   "n_frames": 27,
+   "av_corr": -0.116,
+   "top1": 10.41,
+   "av": 10.09,
+   "oracle": 9.06
+  },
+  {
+   "tag": "fold4_room15_mix005_587",
+   "clip": "fold4_room15_mix005",
+   "cls": "footsteps",
+   "group": "footsteps",
+   "source_id": "fold4_room15_mix005_s1",
+   "n_frames": 27,
+   "av_corr": 0.402,
+   "top1": 11.7,
+   "av": 16.58,
+   "oracle": 5.9
+  },
+  {
+   "tag": "fold3_room12_mix007_72",
+   "clip": "fold3_room12_mix007",
+   "cls": "footsteps",
+   "group": "footsteps",
+   "source_id": "fold3_room12_mix007_s1",
+   "n_frames": 27,
+   "av_corr": -0.276,
+   "top1": 14.7,
+   "av": 127.95,
+   "oracle": 2.72
+  },
+  {
+   "tag": "fold4_room23_mix007_1022",
+   "clip": "fold4_room23_mix007",
+   "cls": "Mspeech",
+   "group": "speech",
+   "source_id": "fold4_room23_mix007_s1",
+   "n_frames": 27,
+   "av_corr": -0.022,
+   "top1": 2.39,
+   "av": 2.94,
+   "oracle": 1.73
+  },
+  {
+   "tag": "fold4_room15_mix005_1119",
+   "clip": "fold4_room15_mix005",
+   "cls": "footsteps",
+   "group": "footsteps",
+   "source_id": "fold4_room15_mix005_s1",
+   "n_frames": 27,
+   "av_corr": 0.197,
+   "top1": 9.23,
+   "av": 11.38,
+   "oracle": 6.57
+  },
+  {
+   "tag": "fold3_room6_mix004_995",
+   "clip": "fold3_room6_mix004",
+   "cls": "Fspeech",
+   "group": "speech",
+   "source_id": "fold3_room6_mix004_s1",
+   "n_frames": 27,
+   "av_corr": 0.48,
+   "top1": 41.61,
+   "av": 36.34,
+   "oracle": 12.85
+  },
+  {
+   "tag": "fold3_room7_mix004_3129",
+   "clip": "fold3_room7_mix004",
+   "cls": "footsteps",
+   "group": "footsteps",
+   "source_id": "fold3_room7_mix004_s2",
+   "n_frames": 27,
+   "av_corr": 0.085,
+   "top1": 6.99,
+   "av": 6.85,
+   "oracle": 4.78
+  },
+  {
+   "tag": "fold4_room15_mix003_1521",
+   "clip": "fold4_room15_mix003",
+   "cls": "footsteps",
+   "group": "footsteps",
+   "source_id": "fold4_room15_mix003_s1",
+   "n_frames": 27,
+   "av_corr": 0.295,
+   "top1": 14.82,
+   "av": 91.23,
+   "oracle": 11.42
+  },
+  {
+   "tag": "fold4_room15_mix010_1623",
+   "clip": "fold4_room15_mix010",
+   "cls": "footsteps",
+   "group": "footsteps",
+   "source_id": "fold4_room15_mix010_s1",
+   "n_frames": 27,
+   "av_corr": 0.075,
+   "top1": 13.14,
+   "av": 19.24,
+   "oracle": 7.38
+  },
+  {
+   "tag": "fold4_room16_mix014_859",
+   "clip": "fold4_room16_mix014",
+   "cls": "footsteps",
+   "group": "footsteps",
+   "source_id": "fold4_room16_mix014_s1",
+   "n_frames": 27,
+   "av_corr": -0.133,
+   "top1": 11.85,
+   "av": 14.7,
+   "oracle": 8.45
+  },
+  {
+   "tag": "fold3_room22_mix002_112",
+   "clip": "fold3_room22_mix002",
+   "cls": "footsteps",
+   "group": "footsteps",
+   "source_id": "fold3_room22_mix002_s1",
+   "n_frames": 27,
+   "av_corr": 0.168,
+   "top1": 62.69,
+   "av": 107.74,
+   "oracle": 27.84
+  },
+  {
+   "tag": "fold4_room15_mix010_3945",
+   "clip": "fold4_room15_mix010",
+   "cls": "footsteps",
+   "group": "footsteps",
+   "source_id": "fold4_room15_mix010_s1",
+   "n_frames": 27,
+   "av_corr": 0.074,
+   "top1": 11.1,
+   "av": 12.68,
+   "oracle": 8.77
+  },
+  {
+   "tag": "fold4_room10_mix008_1295",
+   "clip": "fold4_room10_mix008",
+   "cls": "footsteps",
+   "group": "footsteps",
+   "source_id": "fold4_room10_mix008_s1",
+   "n_frames": 27,
+   "av_corr": 0.292,
+   "top1": 9.39,
+   "av": 46.5,
+   "oracle": 5.7
+  },
+  {
+   "tag": "fold3_room4_mix008_115",
+   "clip": "fold3_room4_mix008",
+   "cls": "footsteps",
+   "group": "footsteps",
+   "source_id": "fold3_room4_mix008_s1",
+   "n_frames": 27,
+   "av_corr": 0.356,
+   "top1": 7.52,
+   "av": 6.99,
+   "oracle": 5.44
+  },
+  {
+   "tag": "fold3_room6_mix006_295",
+   "clip": "fold3_room6_mix006",
+   "cls": "Fspeech",
+   "group": "speech",
+   "source_id": "fold3_room6_mix006_s1",
+   "n_frames": 27,
+   "av_corr": 0.554,
+   "top1": 13.02,
+   "av": 10.35,
+   "oracle": 9.06
+  },
+  {
+   "tag": "fold3_room6_mix006_450",
+   "clip": "fold3_room6_mix006",
+   "cls": "Fspeech",
+   "group": "speech",
+   "source_id": "fold3_room6_mix006_s1",
+   "n_frames": 27,
+   "av_corr": -0.004,
+   "top1": 8.34,
+   "av": 24.61,
+   "oracle": 7.8
+  },
+  {
+   "tag": "fold3_room9_mix003_250",
+   "clip": "fold3_room9_mix003",
+   "cls": "footsteps",
+   "group": "footsteps",
+   "source_id": "fold3_room9_mix003_s1",
+   "n_frames": 27,
+   "av_corr": 0.328,
+   "top1": 8.01,
+   "av": 116.73,
+   "oracle": 5.29
+  },
+  {
+   "tag": "fold3_room9_mix005_535",
+   "clip": "fold3_room9_mix005",
+   "cls": "Fspeech",
+   "group": "speech",
+   "source_id": "fold3_room9_mix005_s2",
+   "n_frames": 27,
+   "av_corr": 0.611,
+   "top1": 4.54,
+   "av": 7.89,
+   "oracle": 3.49
+  }
+ ],
+ "summary": {
+  "pooled": {
+   "top1": {
+    "n": 43,
+    "median": 11.7,
+    "mean": 29.8,
+    "n_clips": 29,
+    "clip_median": 10.7,
+    "clip_mean": 26.2
+   },
+   "av": {
+    "n": 43,
+    "median": 39.2,
+    "mean": 53.8,
+    "n_clips": 29,
+    "clip_median": 40.3,
+    "clip_mean": 59.2
+   },
+   "oracle": {
+    "n": 43,
+    "median": 5.9,
+    "mean": 7.1,
+    "n_clips": 29,
+    "clip_median": 5.7,
+    "clip_mean": 7.3
+   }
+  },
+  "footsteps": {
+   "top1": {
+    "n": 19,
+    "median": 9.4,
+    "mean": 13.8,
+    "n_clips": 14,
+    "clip_median": 9.3,
+    "clip_mean": 15.5
+   },
+   "av": {
+    "n": 19,
+    "median": 14.7,
+    "mean": 39.2,
+    "n_clips": 14,
+    "clip_median": 23.6,
+    "clip_mean": 47.7
+   },
+   "oracle": {
+    "n": 19,
+    "median": 5.7,
+    "mean": 7.5,
+    "n_clips": 14,
+    "clip_median": 5.7,
+    "clip_mean": 8.1
+   }
+  },
+  "object": {
+   "top1": {
+    "n": 15,
+    "median": 44.4,
+    "mean": 56.1,
+    "n_clips": 8,
+    "clip_median": 41.1,
+    "clip_mean": 47.7
+   },
+   "av": {
+    "n": 15,
+    "median": 69.9,
+    "mean": 74.8,
+    "n_clips": 8,
+    "clip_median": 84.1,
+    "clip_mean": 81.1
+   },
+   "oracle": {
+    "n": 15,
+    "median": 7.7,
+    "mean": 7.2,
+    "n_clips": 8,
+    "clip_median": 7.2,
+    "clip_mean": 7.1
+   }
+  },
+  "speech": {
+   "top1": {
+    "n": 9,
+    "median": 8.3,
+    "mean": 19.9,
+    "n_clips": 8,
+    "clip_median": 7.8,
+    "clip_mean": 21.0
+   },
+   "av": {
+    "n": 9,
+    "median": 24.6,
+    "mean": 49.7,
+    "n_clips": 8,
+    "clip_median": 26.9,
+    "clip_mean": 53.7
+   },
+   "oracle": {
+    "n": 9,
+    "median": 5.0,
+    "mean": 6.1,
+    "n_clips": 8,
+    "clip_median": 4.6,
+    "clip_mean": 5.8
+   }
+  }
+ },
+ "link_gate": 0.12,
+ "min_track": 0.6,
+ "sign": 1.0,
+ "thr": 0.2,
+ "fps": 5.0
+}

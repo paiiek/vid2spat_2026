@@ -1,0 +1,35 @@
+{
+  "A_proxies_raw_vs_oracle_pct": {
+    "omni multi-res STFT": -0.002,
+    "omni log-mel": -0.008,
+    "full-4ch STFT": 14.237,
+    "AST emb (FAD basis)": -0.003,
+    "FAD (set-level)": 0.001
+  },
+  "real_losses": {
+    "visage": {
+      "recon_mel_pct": 3.9433513980074935,
+      "recon_wav_pct": 2.0378439836239495,
+      "ce_token_target_move_WYZX": [
+        0.03157150205761317,
+        0.9869470164609054,
+        0.9781592935528121,
+        0.982638888888889
+      ],
+      "synth_azimuth_recon_cv": 0.1191456679507692,
+      "synth_doa_azmae": 5.635536302795953
+    },
+    "omniaudio": {
+      "diffusion_loss_mean_pct": 3.1137120235719675,
+      "diffusion_loss_median_pct": -17.45418901925388,
+      "n_oracle_lower": 7,
+      "n": 12,
+      "per_seg_absdelta_median_pct": 49.8012967780963,
+      "latent_target_move_pct": 125.57467014939097
+    }
+  },
+  "doa_fix_deg": {
+    "raw": 85.8635,
+    "oracle": 0.311
+  }
+}

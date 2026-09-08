@@ -1,0 +1,619 @@
+{
+ "space": "deployed equirect_decomposition candidate azimuths",
+ "fallback": "last identity azimuth (deployed file does not persist top-1)",
+ "az_gate": 30.0,
+ "patience5": 2,
+ "strict": {
+  "speech": {
+   "n": 8,
+   "win": 4,
+   "loss": 4,
+   "cover_ident": 0.89,
+   "deployed_top1": {
+    "median": 42.4,
+    "mean": 73.0
+   },
+   "e5i2": {
+    "median": 12.4,
+    "mean": 29.6
+   },
+   "deployed_oracle": {
+    "median": 6.5,
+    "mean": 7.0
+   }
+  },
+  "nonspeech": {
+   "n": 13,
+   "win": 5,
+   "loss": 5,
+   "cover_ident": 0.91,
+   "deployed_top1": {
+    "median": 10.0,
+    "mean": 37.7
+   },
+   "e5i2": {
+    "median": 12.9,
+    "mean": 36.9
+   },
+   "deployed_oracle": {
+    "median": 6.3,
+    "mean": 5.8
+   }
+  },
+  "rows": [
+   {
+    "tag": "fold3_room6_mix003_2428",
+    "set": "speech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 1,
+    "n_anchor": 3,
+    "cover_ident": 1.0,
+    "cover_face": 0.11,
+    "e5i2": 6.9,
+    "deployed_top1": 9.3,
+    "deployed_oracle": 5.3
+   },
+   {
+    "tag": "fold3_room4_mix001_645",
+    "set": "speech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 1,
+    "n_anchor": 2,
+    "cover_ident": 1.0,
+    "cover_face": 0.08,
+    "e5i2": 163.7,
+    "deployed_top1": 163.6,
+    "deployed_oracle": 4.3
+   },
+   {
+    "tag": "fold4_room23_mix007_1022",
+    "set": "speech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 2,
+    "n_anchor": 4,
+    "cover_ident": 1.0,
+    "cover_face": 0.16,
+    "e5i2": 3.0,
+    "deployed_top1": 2.0,
+    "deployed_oracle": 0.7
+   },
+   {
+    "tag": "fold3_room6_mix004_995",
+    "set": "speech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 2,
+    "n_anchor": 5,
+    "cover_ident": 0.96,
+    "cover_face": 0.2,
+    "e5i2": 14.2,
+    "deployed_top1": 154.2,
+    "deployed_oracle": 14.0
+   },
+   {
+    "tag": "fold3_room21_mix017_147",
+    "set": "speech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 1,
+    "n_anchor": 2,
+    "cover_ident": 0.96,
+    "cover_face": 0.08,
+    "e5i2": 12.9,
+    "deployed_top1": 75.5,
+    "deployed_oracle": 12.4
+   },
+   {
+    "tag": "fold3_room4_mix001_540",
+    "set": "speech",
+    "n": 10,
+    "scored_of": 27,
+    "votes": 2,
+    "n_anchor": 2,
+    "cover_ident": 0.37,
+    "cover_face": 0.08,
+    "e5i2": 4.1,
+    "deployed_top1": 163.5,
+    "deployed_oracle": 4.1
+   },
+   {
+    "tag": "fold3_room6_mix006_295",
+    "set": "speech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 1,
+    "n_anchor": 2,
+    "cover_ident": 1.0,
+    "cover_face": 0.08,
+    "e5i2": 19.8,
+    "deployed_top1": 7.9,
+    "deployed_oracle": 7.7
+   },
+   {
+    "tag": "fold3_room6_mix006_450",
+    "set": "speech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 3,
+    "n_anchor": 4,
+    "cover_ident": 0.85,
+    "cover_face": 0.14,
+    "e5i2": 12.0,
+    "deployed_top1": 8.3,
+    "deployed_oracle": 7.8
+   },
+   {
+    "tag": "fold3_room12_mix003_574",
+    "set": "nonspeech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 2,
+    "n_anchor": 5,
+    "cover_ident": 1.0,
+    "cover_face": 0.22,
+    "e5i2": 4.1,
+    "deployed_top1": 17.1,
+    "deployed_oracle": 2.7
+   },
+   {
+    "tag": "fold3_room21_mix020_102",
+    "set": "nonspeech",
+    "n": 6,
+    "scored_of": 27,
+    "votes": 3,
+    "n_anchor": 6,
+    "cover_ident": 0.15,
+    "cover_face": 0.22,
+    "e5i2": 12.9,
+    "deployed_top1": 1.0,
+    "deployed_oracle": 0.9
+   },
+   {
+    "tag": "fold3_room21_mix020_480",
+    "set": "nonspeech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 3,
+    "n_anchor": 3,
+    "cover_ident": 1.0,
+    "cover_face": 0.12,
+    "e5i2": 31.5,
+    "deployed_top1": 34.3,
+    "deployed_oracle": 9.6
+   },
+   {
+    "tag": "fold3_room22_mix008_383",
+    "set": "nonspeech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 5,
+    "n_anchor": 5,
+    "cover_ident": 1.0,
+    "cover_face": 0.2,
+    "e5i2": 36.0,
+    "deployed_top1": 38.2,
+    "deployed_oracle": 3.1
+   },
+   {
+    "tag": "fold4_room15_mix004_1205",
+    "set": "nonspeech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 23,
+    "n_anchor": 26,
+    "cover_ident": 1.0,
+    "cover_face": 1.0,
+    "e5i2": 7.1,
+    "deployed_top1": 7.1,
+    "deployed_oracle": 7.1
+   },
+   {
+    "tag": "fold4_room15_mix010_1306",
+    "set": "nonspeech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 2,
+    "n_anchor": 2,
+    "cover_ident": 1.0,
+    "cover_face": 0.08,
+    "e5i2": 5.5,
+    "deployed_top1": 5.5,
+    "deployed_oracle": 5.5
+   },
+   {
+    "tag": "fold4_room15_mix010_1369",
+    "set": "nonspeech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 2,
+    "n_anchor": 2,
+    "cover_ident": 1.0,
+    "cover_face": 0.09,
+    "e5i2": 6.3,
+    "deployed_top1": 6.3,
+    "deployed_oracle": 6.3
+   },
+   {
+    "tag": "fold4_room23_mix011_257",
+    "set": "nonspeech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 4,
+    "n_anchor": 13,
+    "cover_ident": 0.85,
+    "cover_face": 0.5,
+    "e5i2": 98.1,
+    "deployed_top1": 10.0,
+    "deployed_oracle": 7.1
+   },
+   {
+    "tag": "fold4_room23_mix011_452",
+    "set": "nonspeech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 4,
+    "n_anchor": 5,
+    "cover_ident": 1.0,
+    "cover_face": 0.2,
+    "e5i2": 43.0,
+    "deployed_top1": 9.7,
+    "deployed_oracle": 2.9
+   },
+   {
+    "tag": "fold4_room23_mix011_644",
+    "set": "nonspeech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 3,
+    "n_anchor": 4,
+    "cover_ident": 1.0,
+    "cover_face": 0.18,
+    "e5i2": 5.4,
+    "deployed_top1": 2.3,
+    "deployed_oracle": 1.4
+   },
+   {
+    "tag": "fold4_room24_mix012_1513",
+    "set": "nonspeech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 2,
+    "n_anchor": 3,
+    "cover_ident": 0.96,
+    "cover_face": 0.12,
+    "e5i2": 98.8,
+    "deployed_top1": 101.9,
+    "deployed_oracle": 10.2
+   },
+   {
+    "tag": "fold4_room24_mix012_445",
+    "set": "nonspeech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 4,
+    "n_anchor": 4,
+    "cover_ident": 1.0,
+    "cover_face": 0.14,
+    "e5i2": 122.0,
+    "deployed_top1": 120.9,
+    "deployed_oracle": 11.2
+   },
+   {
+    "tag": "fold4_room24_mix012_725",
+    "set": "nonspeech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 2,
+    "n_anchor": 3,
+    "cover_ident": 0.85,
+    "cover_face": 0.12,
+    "e5i2": 8.7,
+    "deployed_top1": 135.5,
+    "deployed_oracle": 7.3
+   }
+  ]
+ },
+ "gap": {
+  "speech": {
+   "n": 7,
+   "win": 2,
+   "loss": 5,
+   "cover_ident": 0.99,
+   "deployed_top1": {
+    "median": 9.3,
+    "mean": 60.1
+   },
+   "e5i2": {
+    "median": 14.2,
+    "mean": 55.6
+   },
+   "deployed_oracle": {
+    "median": 7.7,
+    "mean": 7.5
+   }
+  },
+  "nonspeech": {
+   "n": 13,
+   "win": 5,
+   "loss": 5,
+   "cover_ident": 0.98,
+   "deployed_top1": {
+    "median": 10.0,
+    "mean": 37.7
+   },
+   "e5i2": {
+    "median": 25.9,
+    "mean": 46.2
+   },
+   "deployed_oracle": {
+    "median": 6.3,
+    "mean": 5.8
+   }
+  },
+  "rows": [
+   {
+    "tag": "fold3_room6_mix003_2428",
+    "set": "speech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 1,
+    "n_anchor": 2,
+    "cover_ident": 1.0,
+    "cover_face": 0.09,
+    "e5i2": 158.1,
+    "deployed_top1": 9.3,
+    "deployed_oracle": 5.3
+   },
+   {
+    "tag": "fold3_room4_mix001_645",
+    "set": "speech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 7,
+    "n_anchor": 16,
+    "cover_ident": 1.0,
+    "cover_face": 0.7,
+    "e5i2": 163.7,
+    "deployed_top1": 163.6,
+    "deployed_oracle": 4.3
+   },
+   {
+    "tag": "fold4_room23_mix007_1022",
+    "set": "speech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 5,
+    "n_anchor": 25,
+    "cover_ident": 1.0,
+    "cover_face": 0.97,
+    "e5i2": 3.0,
+    "deployed_top1": 2.0,
+    "deployed_oracle": 0.7
+   },
+   {
+    "tag": "fold3_room6_mix004_995",
+    "set": "speech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 2,
+    "n_anchor": 4,
+    "cover_ident": 0.96,
+    "cover_face": 0.13,
+    "e5i2": 14.2,
+    "deployed_top1": 154.2,
+    "deployed_oracle": 14.0
+   },
+   {
+    "tag": "fold3_room21_mix017_147",
+    "set": "speech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 20,
+    "n_anchor": 25,
+    "cover_ident": 0.96,
+    "cover_face": 1.0,
+    "e5i2": 12.9,
+    "deployed_top1": 75.5,
+    "deployed_oracle": 12.4
+   },
+   {
+    "tag": "fold3_room6_mix006_295",
+    "set": "speech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 2,
+    "n_anchor": 3,
+    "cover_ident": 1.0,
+    "cover_face": 0.11,
+    "e5i2": 8.6,
+    "deployed_top1": 7.9,
+    "deployed_oracle": 7.7
+   },
+   {
+    "tag": "fold3_room6_mix006_450",
+    "set": "speech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 2,
+    "n_anchor": 6,
+    "cover_ident": 1.0,
+    "cover_face": 0.24,
+    "e5i2": 28.5,
+    "deployed_top1": 8.3,
+    "deployed_oracle": 7.8
+   },
+   {
+    "tag": "fold3_room12_mix003_574",
+    "set": "nonspeech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 3,
+    "n_anchor": 7,
+    "cover_ident": 1.0,
+    "cover_face": 0.27,
+    "e5i2": 4.1,
+    "deployed_top1": 17.1,
+    "deployed_oracle": 2.7
+   },
+   {
+    "tag": "fold3_room21_mix020_102",
+    "set": "nonspeech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 3,
+    "n_anchor": 3,
+    "cover_ident": 1.0,
+    "cover_face": 0.11,
+    "e5i2": 0.9,
+    "deployed_top1": 1.0,
+    "deployed_oracle": 0.9
+   },
+   {
+    "tag": "fold3_room21_mix020_480",
+    "set": "nonspeech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 3,
+    "n_anchor": 14,
+    "cover_ident": 1.0,
+    "cover_face": 0.57,
+    "e5i2": 129.9,
+    "deployed_top1": 34.3,
+    "deployed_oracle": 9.6
+   },
+   {
+    "tag": "fold3_room22_mix008_383",
+    "set": "nonspeech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 6,
+    "n_anchor": 14,
+    "cover_ident": 1.0,
+    "cover_face": 0.54,
+    "e5i2": 36.0,
+    "deployed_top1": 38.2,
+    "deployed_oracle": 3.1
+   },
+   {
+    "tag": "fold4_room15_mix004_1205",
+    "set": "nonspeech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 2,
+    "n_anchor": 2,
+    "cover_ident": 1.0,
+    "cover_face": 0.08,
+    "e5i2": 7.1,
+    "deployed_top1": 7.1,
+    "deployed_oracle": 7.1
+   },
+   {
+    "tag": "fold4_room15_mix010_1306",
+    "set": "nonspeech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 3,
+    "n_anchor": 4,
+    "cover_ident": 1.0,
+    "cover_face": 0.13,
+    "e5i2": 5.5,
+    "deployed_top1": 5.5,
+    "deployed_oracle": 5.5
+   },
+   {
+    "tag": "fold4_room15_mix010_1369",
+    "set": "nonspeech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 19,
+    "n_anchor": 20,
+    "cover_ident": 1.0,
+    "cover_face": 0.93,
+    "e5i2": 6.3,
+    "deployed_top1": 6.3,
+    "deployed_oracle": 6.3
+   },
+   {
+    "tag": "fold4_room23_mix011_257",
+    "set": "nonspeech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 2,
+    "n_anchor": 3,
+    "cover_ident": 0.81,
+    "cover_face": 0.11,
+    "e5i2": 60.7,
+    "deployed_top1": 10.0,
+    "deployed_oracle": 7.1
+   },
+   {
+    "tag": "fold4_room23_mix011_452",
+    "set": "nonspeech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 1,
+    "n_anchor": 2,
+    "cover_ident": 1.0,
+    "cover_face": 0.09,
+    "e5i2": 43.0,
+    "deployed_top1": 9.7,
+    "deployed_oracle": 2.9
+   },
+   {
+    "tag": "fold4_room23_mix011_644",
+    "set": "nonspeech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 4,
+    "n_anchor": 4,
+    "cover_ident": 1.0,
+    "cover_face": 0.13,
+    "e5i2": 114.9,
+    "deployed_top1": 2.3,
+    "deployed_oracle": 1.4
+   },
+   {
+    "tag": "fold4_room24_mix012_1513",
+    "set": "nonspeech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 2,
+    "n_anchor": 3,
+    "cover_ident": 0.93,
+    "cover_face": 0.11,
+    "e5i2": 153.7,
+    "deployed_top1": 101.9,
+    "deployed_oracle": 10.2
+   },
+   {
+    "tag": "fold4_room24_mix012_445",
+    "set": "nonspeech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 1,
+    "n_anchor": 2,
+    "cover_ident": 1.0,
+    "cover_face": 0.09,
+    "e5i2": 12.3,
+    "deployed_top1": 120.9,
+    "deployed_oracle": 11.2
+   },
+   {
+    "tag": "fold4_room24_mix012_725",
+    "set": "nonspeech",
+    "n": 27,
+    "scored_of": 27,
+    "votes": 2,
+    "n_anchor": 5,
+    "cover_ident": 1.0,
+    "cover_face": 0.19,
+    "e5i2": 25.9,
+    "deployed_top1": 135.5,
+    "deployed_oracle": 7.3
+   }
+  ]
+ }
+}

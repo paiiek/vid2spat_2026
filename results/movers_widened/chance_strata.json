@@ -1,0 +1,47 @@
+{
+ "PRIMARY(<=60)|cont": {
+  "n": 15,
+  "const": -45.0,
+  "azmae": 66.56
+ },
+ "PRIMARY(<=60)|intermittent": {
+  "n": 13,
+  "const": -52.0,
+  "azmae": 69.32
+ },
+ "PRIMARY(<=60)|both": {
+  "n": 28,
+  "const": -51.0,
+  "azmae": 68.03
+ },
+ "SECONDARY(>60)|cont": {
+  "n": 0,
+  "const": NaN,
+  "azmae": null
+ },
+ "SECONDARY(>60)|intermittent": {
+  "n": 15,
+  "const": 114.0,
+  "azmae": 79.78
+ },
+ "SECONDARY(>60)|both": {
+  "n": 15,
+  "const": 114.0,
+  "azmae": 79.78
+ },
+ "ALL movers|cont": {
+  "n": 15,
+  "const": -45.0,
+  "azmae": 66.56
+ },
+ "ALL movers|intermittent": {
+  "n": 28,
+  "const": -52.0,
+  "azmae": 85.78
+ },
+ "ALL movers|both": {
+  "n": 43,
+  "const": -48.0,
+  "azmae": 79.17
+ }
+}

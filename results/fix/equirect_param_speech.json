@@ -1,0 +1,202 @@
+{
+  "sign": 1.0,
+  "prompt": "a person talking. a person speaking. a person.",
+  "rows": [
+    {
+      "tag": "fold3_room6_mix003_2428",
+      "clip": "fold3_room6_mix003",
+      "cls": "Fspeech",
+      "n": 27,
+      "azmae_geo": 9.3,
+      "gt_span": 60.0
+    },
+    {
+      "tag": "fold3_room4_mix001_645",
+      "clip": "fold3_room4_mix001",
+      "cls": "Mspeech",
+      "n": 27,
+      "azmae_geo": 163.6,
+      "gt_span": 4.0
+    },
+    {
+      "tag": "fold4_room23_mix007_1022",
+      "clip": "fold4_room23_mix007",
+      "cls": "Mspeech",
+      "n": 27,
+      "azmae_geo": 2.0,
+      "gt_span": 34.0
+    },
+    {
+      "tag": "fold3_room6_mix004_995",
+      "clip": "fold3_room6_mix004",
+      "cls": "Fspeech",
+      "n": 27,
+      "azmae_geo": 154.2,
+      "gt_span": 49.0
+    },
+    {
+      "tag": "fold3_room21_mix017_147",
+      "clip": "fold3_room21_mix017",
+      "cls": "Mspeech",
+      "n": 27,
+      "azmae_geo": 75.5,
+      "gt_span": 3.0
+    },
+    {
+      "tag": "fold3_room4_mix001_540",
+      "clip": "fold3_room4_mix001",
+      "cls": "Mspeech",
+      "n": 27,
+      "azmae_geo": 163.5,
+      "gt_span": 3.0
+    },
+    {
+      "tag": "fold3_room6_mix006_295",
+      "clip": "fold3_room6_mix006",
+      "cls": "Fspeech",
+      "n": 27,
+      "azmae_geo": 7.9,
+      "gt_span": 131.0
+    },
+    {
+      "tag": "fold3_room6_mix006_450",
+      "clip": "fold3_room6_mix006",
+      "cls": "Fspeech",
+      "n": 27,
+      "azmae_geo": 8.3,
+      "gt_span": 60.0
+    }
+  ],
+  "stats": {
+    "pooled": {
+      "n": 8,
+      "median": 42.4,
+      "mean": 73.0,
+      "n_clips": 6,
+      "clip_median": 42.4,
+      "clip_mean": 68.8
+    },
+    "Fspeech": {
+      "n": 4,
+      "median": 8.8,
+      "mean": 44.9,
+      "n_clips": 3,
+      "clip_median": 9.3,
+      "clip_mean": 57.2
+    },
+    "Mspeech": {
+      "n": 4,
+      "median": 119.5,
+      "mean": 101.2,
+      "n_clips": 3,
+      "clip_median": 75.5,
+      "clip_mean": 80.4
+    }
+  },
+  "sensitivity_gendered_prompt": {
+    "prompt": {
+      "Fspeech": "a woman talking. a woman. a person.",
+      "Mspeech": "a man talking. a man. a person."
+    },
+    "rows": [
+      {
+        "tag": "fold3_room6_mix003_2428",
+        "clip": "fold3_room6_mix003",
+        "cls": "Fspeech",
+        "n": 27,
+        "azmae_geo": 8.2,
+        "gt_span": 60.0
+      },
+      {
+        "tag": "fold3_room4_mix001_645",
+        "clip": "fold3_room4_mix001",
+        "cls": "Mspeech",
+        "n": 27,
+        "azmae_geo": 163.6,
+        "gt_span": 4.0
+      },
+      {
+        "tag": "fold4_room23_mix007_1022",
+        "clip": "fold4_room23_mix007",
+        "cls": "Mspeech",
+        "n": 27,
+        "azmae_geo": 2.1,
+        "gt_span": 34.0
+      },
+      {
+        "tag": "fold3_room6_mix004_995",
+        "clip": "fold3_room6_mix004",
+        "cls": "Fspeech",
+        "n": 27,
+        "azmae_geo": 137.0,
+        "gt_span": 49.0
+      },
+      {
+        "tag": "fold3_room21_mix017_147",
+        "clip": "fold3_room21_mix017",
+        "cls": "Mspeech",
+        "n": 27,
+        "azmae_geo": 76.2,
+        "gt_span": 3.0
+      },
+      {
+        "tag": "fold3_room4_mix001_540",
+        "clip": "fold3_room4_mix001",
+        "cls": "Mspeech",
+        "n": 27,
+        "azmae_geo": 163.5,
+        "gt_span": 3.0
+      },
+      {
+        "tag": "fold3_room6_mix006_295",
+        "clip": "fold3_room6_mix006",
+        "cls": "Fspeech",
+        "n": 27,
+        "azmae_geo": 7.9,
+        "gt_span": 131.0
+      },
+      {
+        "tag": "fold3_room6_mix006_450",
+        "clip": "fold3_room6_mix006",
+        "cls": "Fspeech",
+        "n": 27,
+        "azmae_geo": 8.3,
+        "gt_span": 60.0
+      }
+    ],
+    "stats": {
+      "pooled": {
+        "n": 8,
+        "median": 42.2,
+        "mean": 70.8,
+        "n_clips": 6,
+        "clip_median": 42.2,
+        "clip_mean": 65.9
+      },
+      "Fspeech": {
+        "n": 4,
+        "median": 8.2,
+        "mean": 40.4,
+        "n_clips": 3,
+        "clip_median": 8.2,
+        "clip_mean": 51.1
+      },
+      "Mspeech": {
+        "n": 4,
+        "median": 119.8,
+        "mean": 101.3,
+        "n_clips": 3,
+        "clip_median": 76.2,
+        "clip_mean": 80.6
+      }
+    }
+  },
+  "original_nonspeech_13": {
+    "n": 13,
+    "median": 10.0,
+    "mean": 37.7,
+    "n_clips": 7,
+    "clip_median": 17.1,
+    "clip_mean": 30.4
+  }
+}

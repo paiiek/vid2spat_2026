@@ -1,0 +1,111 @@
+{
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "decoder": {
+    "win_s": 0.1,
+    "hop_s": 0.05,
+    "fmin": 150.0,
+    "fmax": 6000.0
+  },
+  "guidance_scale": 2.5,
+  "top_k": 256,
+  "per_condition_aggregate": {
+    "moving": {
+      "mean_span": 152.31,
+      "sd_span": 73.14,
+      "mean_corr_fwd": -0.013,
+      "mean_abs_corr": 0.2843,
+      "mean_azmae": 61.48,
+      "n": 12
+    },
+    "reversed": {
+      "mean_span": 173.61,
+      "sd_span": 81.63,
+      "mean_corr_fwd": -0.079,
+      "mean_abs_corr": 0.1406,
+      "mean_azmae": 72.72,
+      "n": 12
+    },
+    "static": {
+      "mean_span": 166.71,
+      "sd_span": 78.25,
+      "mean_corr_fwd": -0.1917,
+      "mean_abs_corr": 0.2195,
+      "mean_azmae": 71.04,
+      "n": 12
+    }
+  },
+  "per_clip_seed_avg": {
+    "01_car10": {
+      "moving": {
+        "mean_span": 63.11,
+        "mean_corr_fwd": -0.1594,
+        "mean_azmae": 27.78
+      },
+      "reversed": {
+        "mean_span": 48.25,
+        "mean_corr_fwd": -0.0762,
+        "mean_azmae": 28.25
+      },
+      "static": {
+        "mean_span": 53.0,
+        "mean_corr_fwd": -0.0755,
+        "mean_azmae": 29.14
+      }
+    },
+    "02_skateboard8": {
+      "moving": {
+        "mean_span": 185.87,
+        "mean_corr_fwd": -0.1096,
+        "mean_azmae": 60.71
+      },
+      "reversed": {
+        "mean_span": 236.65,
+        "mean_corr_fwd": 0.0663,
+        "mean_azmae": 75.78
+      },
+      "static": {
+        "mean_span": 195.65,
+        "mean_corr_fwd": -0.2548,
+        "mean_azmae": 70.28
+      }
+    },
+    "03_drone13": {
+      "moving": {
+        "mean_span": 178.81,
+        "mean_corr_fwd": 0.2802,
+        "mean_azmae": 104.97
+      },
+      "reversed": {
+        "mean_span": 232.17,
+        "mean_corr_fwd": -0.2829,
+        "mean_azmae": 124.45
+      },
+      "static": {
+        "mean_span": 212.8,
+        "mean_corr_fwd": -0.3615,
+        "mean_azmae": 119.42
+      }
+    },
+    "04_dog1": {
+      "moving": {
+        "mean_span": 181.46,
+        "mean_corr_fwd": -0.0632,
+        "mean_azmae": 52.46
+      },
+      "reversed": {
+        "mean_span": 177.35,
+        "mean_corr_fwd": -0.023,
+        "mean_azmae": 62.4
+      },
+      "static": {
+        "mean_span": 205.39,
+        "mean_corr_fwd": -0.0751,
+        "mean_azmae": 65.33
+      }
+    }
+  }
+}

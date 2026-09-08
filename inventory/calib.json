@@ -1,0 +1,6 @@
+{
+  "az_sign": -1.0,
+  "lon0_deg": 0.0,
+  "el_sign": 1.0,
+  "_note": "Measured 2026-07-18 from static loudspeaker-music (fold3_room22_mix007 az=-19) and domestic (fold4_room23_mix010 az=48) equirect frames: the source object sits at the sign- offset0 marker. az_world = -lon (equirect center column = front; left in image = +az = left). el_world = +lat. Camera params to center a crop on (az,el): yaw=lon(az)=az_sign*(az-lon0), pitch=-lat(el)=-el_sign*el."
+}

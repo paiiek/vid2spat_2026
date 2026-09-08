@@ -1,0 +1,47 @@
+{
+  "clip": "02_skateboard8",
+  "window_t0": 0.0,
+  "per_condition": {
+    "correct": {
+      "est_span_deg": 130.88,
+      "azmae": 57.621,
+      "corr": -0.4869,
+      "sign_flip": false,
+      "gt_span": 34.19
+    },
+    "reversed": {
+      "est_span_deg": 189.82,
+      "azmae": 91.277,
+      "corr": -0.0721,
+      "sign_flip": false,
+      "gt_span": 34.19
+    },
+    "static": {
+      "est_span_deg": 116.4,
+      "azmae": 57.461,
+      "corr": -0.112,
+      "sign_flip": false,
+      "gt_span": 34.19
+    }
+  },
+  "between": {
+    "correct_vs_reversed": {
+      "rms_az_diff_deg": 89.41,
+      "median_abs_diff_deg": 49.02,
+      "between_corr": 0.4704,
+      "n": 99
+    },
+    "correct_vs_static": {
+      "rms_az_diff_deg": 60.92,
+      "median_abs_diff_deg": 32.26,
+      "between_corr": 0.1893,
+      "n": 99
+    },
+    "reversed_vs_static": {
+      "rms_az_diff_deg": 88.07,
+      "median_abs_diff_deg": 65.99,
+      "between_corr": 0.0079,
+      "n": 99
+    }
+  }
+}

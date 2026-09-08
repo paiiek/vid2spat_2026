@@ -1,0 +1,39 @@
+% COMPACT (single-column) master results table --- ICASSP 2027 B11 length cut.
+% Identical numbers to ../spike_week12/C4_scaleup/results/results_table_scaled.tex, which
+% remains the authoritative full-width version (per-window AND per-source 95% bootstrap CIs).
+% Here the per-source cluster-robust means are kept in the table and the CIs move to the
+% footnote, to fit the 4-page ICASSP body. Nothing is retracted.
+\begin{table}[t]
+\centering
+\caption{Trajectory fidelity on STARSS23 optical-mocap DoA (energy-weighted, native
+intensity-vector): 15 moving + 141 static windows, 67 sources / 13 rooms. Oracle = re-steer of the
+generator's own content along the mocap trajectory; predicted = along a SAM2 vision track (mocap-seeded on frame 0; the mocap-free arm is in Sec.~\ref{sec:fix}). Windows nest
+within sources, hence both means.}
+\label{tab:main_scaled}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llcccc}
+\toprule
+& & \multicolumn{2}{c}{per-window} & \multicolumn{2}{c}{per-source} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Model & Variant & mov. & stat. & mov. & stat. \\
+\midrule
+\multirow{3}{*}{\shortstack[l]{ViSAGe\\ \scriptsize AR-DAC}}
+ & raw$^{\dagger}$ & 42.3 & 46.0 & 39.8 & 50.0 \\
+ & predicted & 14.3 & 5.4 & 14.4 & 6.3 \\
+ & oracle    & \textbf{0.42} & \textbf{0.02} & \textbf{0.43} & \textbf{0.02} \\
+\midrule
+\multirow{3}{*}{\shortstack[l]{OmniAudio\\ \scriptsize diffusion}}
+ & raw$^{\S}$ & 70.2 & 61.4 & 67.5 & 65.1 \\
+ & predicted  & 13.4 & 5.4 & 13.9 & 6.2 \\
+ & oracle     & \textbf{0.39} & \textbf{0.02} & \textbf{0.39} & \textbf{0.02} \\
+\bottomrule
+\end{tabular}
+\vspace{2pt}
+\begin{flushleft}\scriptsize
+AzMAE $\downarrow$ in degrees. Raw per-source 95\% bootstrap CIs: ViSAGe [26.8,53.0] / [41.5,59.3],
+OmniAudio [54.0,80.7] / [57.2,72.9] (moving/static); oracle CIs $\pm$0.12 or tighter.
+Paired per window, raw exceeds predicted in 149/156 (ViSAGe) and 154/156 (OmniAudio), and oracle in 156/156 for both.
+$^{\dagger}$camera-direction vector set to the crop yaw (Sec.~\ref{sec:results}). $^{\S}$per-window best of two channel orderings (charitable; a fixed ordering gives 86.4\deg). Seed 0.
+\end{flushleft}
+\end{table}

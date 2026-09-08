@@ -1,0 +1,118 @@
+{
+ "tag": "fold3_room7_mix004_3129",
+ "clip": "fold3_room7_mix004",
+ "split": "dev-train-tau",
+ "kind": "moving",
+ "class_names": [
+  "footsteps"
+ ],
+ "win_f": [
+  3129,
+  3178
+ ],
+ "win_t": [
+  312.9,
+  317.9
+ ],
+ "win_az_span": 93.0,
+ "win_az": [
+  -27.0,
+  65.0
+ ],
+ "win_el_mean": -38.9,
+ "hfov": 110.0,
+ "sam2_n_hit": 50,
+ "sam2_n": 50,
+ "scores": {
+  "raw_visage_sam2": {
+   "label": "raw ViSAGe (SAM2 cond, direction=crop yaw)",
+   "foa": "<ROOT>/mmhoa/icassp2027/spike_week12/V1b_phase2/foa_dirfix/fold3_room7_mix004_3129.visage_sam2_dirfix.foa.wav",
+   "sr": 16000,
+   "n_frames": 99,
+   "azmae_ew": 25.64,
+   "azmae_hi": 32.96,
+   "elmae_hi": 13.91,
+   "az_ew_point": 24.1,
+   "gt_ew_point": 35.1,
+   "dAz_point": 11.0,
+   "r": 0.9178,
+   "r_rawframe": -0.9178,
+   "est_span": 205.07,
+   "gt_span": 86.2,
+   "span_comp": 2.379,
+   "sign_flipped": true
+  },
+  "raw_visage_mocap": {
+   "label": "raw ViSAGe (mocap cond)",
+   "foa": "<ROOT>/mmhoa/icassp2027/spike_week12/V1b_phase2/foa/fold3_room7_mix004_3129.visage_mocap.foa.wav",
+   "sr": 16000,
+   "n_frames": 99,
+   "azmae_ew": 26.86,
+   "azmae_hi": 24.47,
+   "elmae_hi": 19.95,
+   "az_ew_point": 28.0,
+   "gt_ew_point": 35.1,
+   "dAz_point": 7.18,
+   "r": 0.5209,
+   "r_rawframe": 0.5209,
+   "est_span": 152.09,
+   "gt_span": 86.2,
+   "span_comp": 1.764,
+   "sign_flipped": false
+  },
+  "resteer_pred": {
+   "label": "re-steer (predicted/SAM2)",
+   "foa": "<ROOT>/mmhoa-vid2spatial/mmhoa/icassp2027/spike_week12/V1b_phase2_dirfix/foa/fold3_room7_mix004_3129.resteer_pred.wav",
+   "sr": 16000,
+   "n_frames": 99,
+   "azmae_ew": 44.24,
+   "azmae_hi": 47.36,
+   "elmae_hi": 7.95,
+   "az_ew_point": -17.0,
+   "gt_ew_point": 35.1,
+   "dAz_point": 52.16,
+   "r": 0.4961,
+   "r_rawframe": 0.4961,
+   "est_span": 16.29,
+   "gt_span": 86.2,
+   "span_comp": 0.189,
+   "sign_flipped": false
+  },
+  "resteer_oracle": {
+   "label": "re-steer (oracle/mocap)",
+   "foa": "<ROOT>/mmhoa-vid2spatial/mmhoa/icassp2027/spike_week12/V1b_phase2_dirfix/foa/fold3_room7_mix004_3129.resteer_oracle.wav",
+   "sr": 16000,
+   "n_frames": 99,
+   "azmae_ew": 0.68,
+   "azmae_hi": 0.63,
+   "elmae_hi": 0.22,
+   "az_ew_point": 28.3,
+   "gt_ew_point": 35.1,
+   "dAz_point": 6.86,
+   "r": 0.9996,
+   "r_rawframe": 0.9996,
+   "est_span": 86.38,
+   "gt_span": 86.2,
+   "span_comp": 1.002,
+   "sign_flipped": false
+  },
+  "raw_visage_sam2_dirzero": {
+   "label": "raw ViSAGe (SAM2 cond)",
+   "foa": "<ROOT>/mmhoa/icassp2027/spike_week12/V1b_phase2/foa/fold3_room7_mix004_3129.visage_sam2.foa.wav",
+   "sr": 16000,
+   "n_frames": 99,
+   "azmae_ew": 33.82,
+   "azmae_hi": 46.22,
+   "elmae_hi": 20.62,
+   "az_ew_point": 6.6,
+   "gt_ew_point": 35.1,
+   "dAz_point": 28.49,
+   "r": 0.7476,
+   "r_rawframe": 0.7476,
+   "est_span": 77.46,
+   "gt_span": 86.2,
+   "span_comp": 0.899,
+   "sign_flipped": false
+  }
+ }
+}

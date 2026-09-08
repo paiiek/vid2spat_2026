@@ -1,0 +1,636 @@
+{
+  "sign": 1.0,
+  "prompts": {
+    "domestic": "a vacuum cleaner. an appliance. a machine. a person.",
+    "instrument": "a musical instrument. a guitar. a person playing music.",
+    "music": "a loudspeaker. a person singing. a musical instrument.",
+    "Fspeech": "a person talking. a person speaking. a person.",
+    "Mspeech": "a person talking. a person speaking. a person.",
+    "footsteps": "a person walking. a person. a pair of legs."
+  },
+  "thr": 0.2,
+  "fps": 5.0,
+  "n_windows": 43,
+  "rows": [
+    {
+      "tag": "fold3_room12_mix003_574",
+      "cls": "domestic",
+      "group": "object",
+      "source_id": "fold3_room12_mix003_s2",
+      "room": "room12",
+      "n_det": 27,
+      "n_cand_mean": 10.6,
+      "azmae": 17.1,
+      "azmae_oracle": 2.7,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold4_room24_mix012_445",
+      "cls": "domestic",
+      "group": "object",
+      "source_id": "fold4_room24_mix012_s0",
+      "room": "room24",
+      "n_det": 27,
+      "n_cand_mean": 15.9,
+      "azmae": 120.9,
+      "azmae_oracle": 11.2,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold4_room15_mix004_1205",
+      "cls": "instrument",
+      "group": "object",
+      "source_id": "fold4_room15_mix004_s1",
+      "room": "room15",
+      "n_det": 27,
+      "n_cand_mean": 7.1,
+      "azmae": 7.1,
+      "azmae_oracle": 7.1,
+      "frac_box_within_30": 0.963
+    },
+    {
+      "tag": "fold4_room24_mix012_725",
+      "cls": "domestic",
+      "group": "object",
+      "source_id": "fold4_room24_mix012_s0",
+      "room": "room24",
+      "n_det": 27,
+      "n_cand_mean": 15.6,
+      "azmae": 135.5,
+      "azmae_oracle": 7.3,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold3_room21_mix020_480",
+      "cls": "domestic",
+      "group": "object",
+      "source_id": "fold3_room21_mix020_s0",
+      "room": "room21",
+      "n_det": 27,
+      "n_cand_mean": 16.1,
+      "azmae": 34.3,
+      "azmae_oracle": 9.6,
+      "frac_box_within_30": 0.815
+    },
+    {
+      "tag": "fold4_room15_mix010_1306",
+      "cls": "instrument",
+      "group": "object",
+      "source_id": "fold4_room15_mix010_s1",
+      "room": "room15",
+      "n_det": 27,
+      "n_cand_mean": 4.7,
+      "azmae": 5.5,
+      "azmae_oracle": 5.5,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold4_room23_mix011_452",
+      "cls": "domestic",
+      "group": "object",
+      "source_id": "fold4_room23_mix011_s0",
+      "room": "room23",
+      "n_det": 27,
+      "n_cand_mean": 15.5,
+      "azmae": 9.7,
+      "azmae_oracle": 2.9,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold3_room22_mix008_383",
+      "cls": "domestic",
+      "group": "object",
+      "source_id": "fold3_room22_mix008_s0",
+      "room": "room22",
+      "n_det": 27,
+      "n_cand_mean": 14.3,
+      "azmae": 38.2,
+      "azmae_oracle": 3.1,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold4_room23_mix011_644",
+      "cls": "domestic",
+      "group": "object",
+      "source_id": "fold4_room23_mix011_s0",
+      "room": "room23",
+      "n_det": 27,
+      "n_cand_mean": 13.8,
+      "azmae": 2.3,
+      "azmae_oracle": 1.4,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold4_room23_mix012_150",
+      "cls": "domestic",
+      "group": "object",
+      "source_id": "fold4_room23_mix012_s0",
+      "room": "room23",
+      "n_det": 27,
+      "n_cand_mean": 15.5,
+      "azmae": 10.9,
+      "azmae_oracle": 3.7,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold4_room23_mix012_333",
+      "cls": "domestic",
+      "group": "object",
+      "source_id": "fold4_room23_mix012_s0",
+      "room": "room23",
+      "n_det": 27,
+      "n_cand_mean": 13.0,
+      "azmae": 10.8,
+      "azmae_oracle": 8.6,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold3_room21_mix020_102",
+      "cls": "domestic",
+      "group": "object",
+      "source_id": "fold3_room21_mix020_s0",
+      "room": "room21",
+      "n_det": 27,
+      "n_cand_mean": 12.9,
+      "azmae": 1.0,
+      "azmae_oracle": 0.9,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold4_room23_mix011_257",
+      "cls": "domestic",
+      "group": "object",
+      "source_id": "fold4_room23_mix011_s0",
+      "room": "room23",
+      "n_det": 27,
+      "n_cand_mean": 12.4,
+      "azmae": 10.0,
+      "azmae_oracle": 7.1,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold4_room15_mix010_5522",
+      "cls": "footsteps",
+      "group": "footsteps",
+      "source_id": "fold4_room15_mix010_s1",
+      "room": "room15",
+      "n_det": 27,
+      "n_cand_mean": 7.0,
+      "azmae": 7.6,
+      "azmae_oracle": 1.7,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold3_room6_mix003_2428",
+      "cls": "Fspeech",
+      "group": "speech",
+      "source_id": "fold3_room6_mix003_s1",
+      "room": "room6",
+      "n_det": 27,
+      "n_cand_mean": 7.8,
+      "azmae": 9.3,
+      "azmae_oracle": 5.3,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold4_room15_mix010_1369",
+      "cls": "instrument",
+      "group": "object",
+      "source_id": "fold4_room15_mix010_s1",
+      "room": "room15",
+      "n_det": 27,
+      "n_cand_mean": 4.3,
+      "azmae": 6.3,
+      "azmae_oracle": 6.3,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold4_room10_mix003_1258",
+      "cls": "footsteps",
+      "group": "footsteps",
+      "source_id": "fold4_room10_mix003_s1",
+      "room": "room10",
+      "n_det": 27,
+      "n_cand_mean": 7.5,
+      "azmae": 4.1,
+      "azmae_oracle": 1.8,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold4_room24_mix012_1513",
+      "cls": "domestic",
+      "group": "object",
+      "source_id": "fold4_room24_mix012_s0",
+      "room": "room24",
+      "n_det": 27,
+      "n_cand_mean": 15.9,
+      "azmae": 101.9,
+      "azmae_oracle": 10.2,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold3_room7_mix005_2461",
+      "cls": "footsteps",
+      "group": "footsteps",
+      "source_id": "fold3_room7_mix005_s1",
+      "room": "room7",
+      "n_det": 27,
+      "n_cand_mean": 8.4,
+      "azmae": 3.6,
+      "azmae_oracle": 3.5,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold4_room16_mix008_371",
+      "cls": "footsteps",
+      "group": "footsteps",
+      "source_id": "fold4_room16_mix008_s1",
+      "room": "room16",
+      "n_det": 27,
+      "n_cand_mean": 14.0,
+      "azmae": 12.1,
+      "azmae_oracle": 10.0,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold3_room4_mix007_1034",
+      "cls": "Mspeech",
+      "group": "speech",
+      "source_id": "fold3_room4_mix007_s2",
+      "room": "room4",
+      "n_det": 27,
+      "n_cand_mean": 7.4,
+      "azmae": 5.1,
+      "azmae_oracle": 5.1,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold3_room9_mix002_1540",
+      "cls": "Fspeech",
+      "group": "speech",
+      "source_id": "fold3_room9_mix002_s1",
+      "room": "room9",
+      "n_det": 27,
+      "n_cand_mean": 8.3,
+      "azmae": 2.9,
+      "azmae_oracle": 1.6,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold4_room16_mix008_229",
+      "cls": "footsteps",
+      "group": "footsteps",
+      "source_id": "fold4_room16_mix008_s1",
+      "room": "room16",
+      "n_det": 27,
+      "n_cand_mean": 13.4,
+      "azmae": 5.5,
+      "azmae_oracle": 2.3,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold4_room15_mix010_75",
+      "cls": "footsteps",
+      "group": "footsteps",
+      "source_id": "fold4_room15_mix010_s1",
+      "room": "room15",
+      "n_det": 27,
+      "n_cand_mean": 5.8,
+      "azmae": 5.1,
+      "azmae_oracle": 4.7,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold3_room22_mix001_219",
+      "cls": "footsteps",
+      "group": "footsteps",
+      "source_id": "fold3_room22_mix001_s1",
+      "room": "room22",
+      "n_det": 27,
+      "n_cand_mean": 15.2,
+      "azmae": 8.2,
+      "azmae_oracle": 7.6,
+      "frac_box_within_30": 0.852
+    },
+    {
+      "tag": "fold4_room10_mix005_843",
+      "cls": "Mspeech",
+      "group": "speech",
+      "source_id": "fold4_room10_mix005_s1",
+      "room": "room10",
+      "n_det": 27,
+      "n_cand_mean": 6.6,
+      "azmae": 8.0,
+      "azmae_oracle": 5.8,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold4_room15_mix005_587",
+      "cls": "footsteps",
+      "group": "footsteps",
+      "source_id": "fold4_room15_mix005_s1",
+      "room": "room15",
+      "n_det": 27,
+      "n_cand_mean": 7.6,
+      "azmae": 11.7,
+      "azmae_oracle": 4.9,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold3_room12_mix007_72",
+      "cls": "footsteps",
+      "group": "footsteps",
+      "source_id": "fold3_room12_mix007_s1",
+      "room": "room12",
+      "n_det": 27,
+      "n_cand_mean": 8.9,
+      "azmae": 5.0,
+      "azmae_oracle": 2.0,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold4_room23_mix007_1022",
+      "cls": "Mspeech",
+      "group": "speech",
+      "source_id": "fold4_room23_mix007_s1",
+      "room": "room23",
+      "n_det": 27,
+      "n_cand_mean": 7.1,
+      "azmae": 2.0,
+      "azmae_oracle": 0.7,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold4_room15_mix005_1119",
+      "cls": "footsteps",
+      "group": "footsteps",
+      "source_id": "fold4_room15_mix005_s1",
+      "room": "room15",
+      "n_det": 27,
+      "n_cand_mean": 8.1,
+      "azmae": 7.6,
+      "azmae_oracle": 4.9,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold3_room6_mix004_995",
+      "cls": "Fspeech",
+      "group": "speech",
+      "source_id": "fold3_room6_mix004_s1",
+      "room": "room6",
+      "n_det": 27,
+      "n_cand_mean": 9.7,
+      "azmae": 154.2,
+      "azmae_oracle": 14.0,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold3_room7_mix004_3129",
+      "cls": "footsteps",
+      "group": "footsteps",
+      "source_id": "fold3_room7_mix004_s2",
+      "room": "room7",
+      "n_det": 27,
+      "n_cand_mean": 10.4,
+      "azmae": 4.3,
+      "azmae_oracle": 2.5,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold4_room15_mix003_1521",
+      "cls": "footsteps",
+      "group": "footsteps",
+      "source_id": "fold4_room15_mix003_s1",
+      "room": "room15",
+      "n_det": 27,
+      "n_cand_mean": 7.6,
+      "azmae": 12.1,
+      "azmae_oracle": 9.6,
+      "frac_box_within_30": 0.963
+    },
+    {
+      "tag": "fold4_room15_mix010_1623",
+      "cls": "footsteps",
+      "group": "footsteps",
+      "source_id": "fold4_room15_mix010_s1",
+      "room": "room15",
+      "n_det": 27,
+      "n_cand_mean": 6.3,
+      "azmae": 11.2,
+      "azmae_oracle": 2.8,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold4_room16_mix014_859",
+      "cls": "footsteps",
+      "group": "footsteps",
+      "source_id": "fold4_room16_mix014_s1",
+      "room": "room16",
+      "n_det": 27,
+      "n_cand_mean": 6.6,
+      "azmae": 8.4,
+      "azmae_oracle": 5.6,
+      "frac_box_within_30": 0.963
+    },
+    {
+      "tag": "fold3_room22_mix002_112",
+      "cls": "footsteps",
+      "group": "footsteps",
+      "source_id": "fold3_room22_mix002_s1",
+      "room": "room22",
+      "n_det": 27,
+      "n_cand_mean": 11.5,
+      "azmae": 35.9,
+      "azmae_oracle": 3.0,
+      "frac_box_within_30": 0.778
+    },
+    {
+      "tag": "fold4_room15_mix010_3945",
+      "cls": "footsteps",
+      "group": "footsteps",
+      "source_id": "fold4_room15_mix010_s1",
+      "room": "room15",
+      "n_det": 27,
+      "n_cand_mean": 6.6,
+      "azmae": 12.9,
+      "azmae_oracle": 8.5,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold4_room10_mix008_1295",
+      "cls": "footsteps",
+      "group": "footsteps",
+      "source_id": "fold4_room10_mix008_s1",
+      "room": "room10",
+      "n_det": 27,
+      "n_cand_mean": 8.8,
+      "azmae": 8.7,
+      "azmae_oracle": 4.7,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold3_room4_mix008_115",
+      "cls": "footsteps",
+      "group": "footsteps",
+      "source_id": "fold3_room4_mix008_s1",
+      "room": "room4",
+      "n_det": 27,
+      "n_cand_mean": 8.8,
+      "azmae": 7.4,
+      "azmae_oracle": 5.8,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold3_room6_mix006_295",
+      "cls": "Fspeech",
+      "group": "speech",
+      "source_id": "fold3_room6_mix006_s1",
+      "room": "room6",
+      "n_det": 27,
+      "n_cand_mean": 7.4,
+      "azmae": 7.9,
+      "azmae_oracle": 7.7,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold3_room6_mix006_450",
+      "cls": "Fspeech",
+      "group": "speech",
+      "source_id": "fold3_room6_mix006_s1",
+      "room": "room6",
+      "n_det": 27,
+      "n_cand_mean": 7.4,
+      "azmae": 8.3,
+      "azmae_oracle": 7.8,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold3_room9_mix003_250",
+      "cls": "footsteps",
+      "group": "footsteps",
+      "source_id": "fold3_room9_mix003_s1",
+      "room": "room9",
+      "n_det": 27,
+      "n_cand_mean": 10.5,
+      "azmae": 8.9,
+      "azmae_oracle": 5.3,
+      "frac_box_within_30": 1.0
+    },
+    {
+      "tag": "fold3_room9_mix005_535",
+      "cls": "Fspeech",
+      "group": "speech",
+      "source_id": "fold3_room9_mix005_s2",
+      "room": "room9",
+      "n_det": 27,
+      "n_cand_mean": 9.6,
+      "azmae": 4.5,
+      "azmae_oracle": 3.6,
+      "frac_box_within_30": 1.0
+    }
+  ],
+  "n_sources": 29,
+  "n_rooms": 12,
+  "groups": {
+    "object": {
+      "per_window": {
+        "n": 15,
+        "mean": 34.1,
+        "median": 10.8
+      },
+      "clip_clustered": {
+        "n": 8,
+        "mean": 27.9,
+        "median": 14.0,
+        "n_clusters": 8
+      },
+      "oracle_per_window": {
+        "n": 15,
+        "mean": 5.8,
+        "median": 6.3
+      },
+      "oracle_clustered": {
+        "n": 8,
+        "mean": 5.4,
+        "median": 5.6,
+        "n_clusters": 8
+      },
+      "box_within_30": 0.985
+    },
+    "footsteps": {
+      "per_window": {
+        "n": 19,
+        "mean": 9.5,
+        "median": 8.2
+      },
+      "clip_clustered": {
+        "n": 14,
+        "mean": 9.6,
+        "median": 8.6,
+        "n_clusters": 14
+      },
+      "oracle_per_window": {
+        "n": 19,
+        "mean": 4.8,
+        "median": 4.7
+      },
+      "oracle_clustered": {
+        "n": 14,
+        "mean": 4.8,
+        "median": 4.8,
+        "n_clusters": 14
+      },
+      "box_within_30": 0.977
+    },
+    "speech": {
+      "per_window": {
+        "n": 9,
+        "mean": 22.5,
+        "median": 7.9
+      },
+      "clip_clustered": {
+        "n": 8,
+        "mean": 24.3,
+        "median": 6.5,
+        "n_clusters": 8
+      },
+      "oracle_per_window": {
+        "n": 9,
+        "mean": 5.7,
+        "median": 5.3
+      },
+      "oracle_clustered": {
+        "n": 8,
+        "mean": 5.5,
+        "median": 5.2,
+        "n_clusters": 8
+      },
+      "box_within_30": 1.0
+    }
+  },
+  "pooled": {
+    "per_window": {
+      "n": 43,
+      "mean": 20.8,
+      "median": 8.3
+    },
+    "clip_clustered": {
+      "n": 29,
+      "mean": 18.8,
+      "median": 8.2,
+      "n_clusters": 29
+    },
+    "oracle_per_window": {
+      "n": 43,
+      "mean": 5.4,
+      "median": 5.1
+    },
+    "oracle_clustered": {
+      "n": 29,
+      "mean": 5.1,
+      "median": 5.1,
+      "n_clusters": 29
+    },
+    "box_within_30": 0.985
+  }
+}

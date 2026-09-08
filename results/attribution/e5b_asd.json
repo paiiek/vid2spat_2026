@@ -1,0 +1,117 @@
+{
+ "fps": 25,
+ "thr": 0.2,
+ "sign": 1.0,
+ "prompt": "a human face.",
+ "statistic": "per-segment frame median; FACE candidate space",
+ "note": "NOT interchangeable with deployed person-box numbers; rule-vs-rule only",
+ "summary": {
+  "top1": {
+   "n": 8,
+   "median": 41.8,
+   "mean": 74.1
+  },
+  "asd": {
+   "n": 8,
+   "median": 63.0,
+   "mean": 80.2
+  },
+  "oracle": {
+   "n": 8,
+   "median": 3.8,
+   "mean": 5.5
+  }
+ },
+ "win": 2,
+ "loss": 5,
+ "rows": [
+  {
+   "tag": "fold3_room6_mix003_2428",
+   "n": 127,
+   "n_tracks": 4,
+   "top1": 4.14,
+   "asd": 4.12,
+   "oracle": 3.74,
+   "best_score": -1.281,
+   "med_face_px": 57.8,
+   "cover": 0.32
+  },
+  {
+   "tag": "fold3_room4_mix001_645",
+   "n": 127,
+   "n_tracks": 2,
+   "top1": 163.43,
+   "asd": 163.65,
+   "oracle": 2.74,
+   "best_score": -1.672,
+   "med_face_px": 33.2,
+   "cover": 1.0
+  },
+  {
+   "tag": "fold4_room23_mix007_1022",
+   "n": 127,
+   "n_tracks": 3,
+   "top1": 7.88,
+   "asd": 7.86,
+   "oracle": 1.44,
+   "best_score": -1.737,
+   "med_face_px": 76.7,
+   "cover": 0.57
+  },
+  {
+   "tag": "fold3_room6_mix004_995",
+   "n": 127,
+   "n_tracks": 2,
+   "top1": 161.48,
+   "asd": 161.48,
+   "oracle": 12.04,
+   "best_score": -2.231,
+   "med_face_px": 193.8,
+   "cover": 1.0
+  },
+  {
+   "tag": "fold3_room21_mix017_147",
+   "n": 127,
+   "n_tracks": 3,
+   "top1": 75.78,
+   "asd": 75.92,
+   "oracle": 10.23,
+   "best_score": -1.712,
+   "med_face_px": 67.0,
+   "cover": 1.0
+  },
+  {
+   "tag": "fold3_room4_mix001_540",
+   "n": 126,
+   "n_tracks": 2,
+   "top1": 166.66,
+   "asd": 166.87,
+   "oracle": 3.83,
+   "best_score": -1.664,
+   "med_face_px": 32.8,
+   "cover": 1.0
+  },
+  {
+   "tag": "fold3_room6_mix006_295",
+   "n": 127,
+   "n_tracks": 4,
+   "top1": 6.01,
+   "asd": 11.85,
+   "oracle": 3.4,
+   "best_score": -1.159,
+   "med_face_px": 83.3,
+   "cover": 0.39
+  },
+  {
+   "tag": "fold3_room6_mix006_450",
+   "n": 127,
+   "n_tracks": 6,
+   "top1": 7.18,
+   "asd": 50.07,
+   "oracle": 6.62,
+   "best_score": -1.427,
+   "med_face_px": 55.0,
+   "cover": 0.54
+  }
+ ]
+}

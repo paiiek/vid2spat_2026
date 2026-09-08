@@ -1,0 +1,268 @@
+{
+ "distribution": {
+  "n": 156,
+  "n_sources": 67,
+  "exact_zero": 93,
+  "gt0_lt20": 48,
+  "ge20": 15,
+  "percentiles": {
+   "0": 0.0,
+   "10": 0.0,
+   "25": 0.0,
+   "50": 0.0,
+   "60": 1.0,
+   "70": 1.0,
+   "75": 2.0,
+   "80": 4.0,
+   "90": 17.0,
+   "95": 43.2,
+   "100": 60.0
+  },
+  "nonzero_percentiles": {
+   "0": 1.0,
+   "10": 1.0,
+   "25": 1.0,
+   "50": 4.0,
+   "75": 17.0,
+   "90": 47.2,
+   "100": 60.0
+  },
+  "nonzero_sorted_first20": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   2.0
+  ],
+  "max_gap_in_nonzero": 8.0
+ },
+ "azmae_by_span_bin": {
+  "span=0": {
+   "n": 93,
+   "n_src": 50,
+   "visage": {
+    "point": 96.466,
+    "lo": 84.959,
+    "hi": 107.826,
+    "n_win": 93,
+    "n_clust": 50
+   },
+   "omni": {
+    "point": 62.827,
+    "lo": 55.052,
+    "hi": 71.487,
+    "n_win": 93,
+    "n_clust": 50
+   }
+  },
+  "0<s<5": {
+   "n": 33,
+   "n_src": 15,
+   "visage": {
+    "point": 97.653,
+    "lo": 56.054,
+    "hi": 122.945,
+    "n_win": 33,
+    "n_clust": 15
+   },
+   "omni": {
+    "point": 56.529,
+    "lo": 38.386,
+    "hi": 68.072,
+    "n_win": 33,
+    "n_clust": 15
+   }
+  },
+  "5<=s<20": {
+   "n": 15,
+   "n_src": 12,
+   "visage": {
+    "point": 86.949,
+    "lo": 63.097,
+    "hi": 113.507,
+    "n_win": 15,
+    "n_clust": 12
+   },
+   "omni": {
+    "point": 63.651,
+    "lo": 45.27,
+    "hi": 83.158,
+    "n_win": 15,
+    "n_clust": 12
+   }
+  },
+  "20<=s<45": {
+   "n": 8,
+   "n_src": 6,
+   "visage": {
+    "point": 89.297,
+    "lo": 72.622,
+    "hi": 115.107,
+    "n_win": 8,
+    "n_clust": 6
+   },
+   "omni": {
+    "point": 67.384,
+    "lo": 51.868,
+    "hi": 82.58,
+    "n_win": 8,
+    "n_clust": 6
+   }
+  },
+  "s>=45": {
+   "n": 7,
+   "n_src": 6,
+   "visage": {
+    "point": 92.189,
+    "lo": 57.734,
+    "hi": 121.933,
+    "n_win": 7,
+    "n_clust": 6
+   },
+   "omni": {
+    "point": 73.31,
+    "lo": 58.088,
+    "hi": 85.025,
+    "n_win": 7,
+    "n_clust": 6
+   }
+  }
+ },
+ "azmae_vs_span_corr": {
+  "visage_raw": {
+   "point": -0.031,
+   "lo": -0.197,
+   "hi": 0.11,
+   "n_win": 156,
+   "n_clust": 67
+  },
+  "omni_raw": {
+   "point": 0.102,
+   "lo": -0.057,
+   "hi": 0.219,
+   "n_win": 156,
+   "n_clust": 67
+  }
+ },
+ "span_expansion_slope": {
+  "all156": {
+   "visage_est_span": {
+    "point": 3.75,
+    "lo": 2.824,
+    "hi": 5.384,
+    "n_win": 156,
+    "n_clust": 67
+   },
+   "omni_est_span": {
+    "point": 4.953,
+    "lo": 3.68,
+    "hi": 7.07,
+    "n_win": 156,
+    "n_clust": 67
+   }
+  },
+  "nonzero_only": {
+   "visage_est_span": {
+    "point": 3.75,
+    "lo": 2.832,
+    "hi": 5.397,
+    "n_win": 63,
+    "n_clust": 25
+   },
+   "omni_est_span": {
+    "point": 4.953,
+    "lo": 3.744,
+    "hi": 6.921,
+    "n_win": 63,
+    "n_clust": 25
+   }
+  }
+ },
+ "est_span_at_zero_gt": {
+  "visage_est_span": {
+   "point": 130.248,
+   "lo": 109.489,
+   "hi": 150.232,
+   "n_win": 93,
+   "n_clust": 50
+  },
+  "omni_est_span": {
+   "point": 177.753,
+   "lo": 155.429,
+   "hi": 201.089,
+   "n_win": 93,
+   "n_clust": 50
+  }
+ },
+ "est_span_corr_with_gt": {
+  "visage_est_span": {
+   "point": 0.085,
+   "lo": -0.118,
+   "hi": 0.291,
+   "n_win": 156,
+   "n_clust": 67
+  },
+  "omni_est_span": {
+   "point": 0.062,
+   "lo": -0.118,
+   "hi": 0.215,
+   "n_win": 156,
+   "n_clust": 67
+  }
+ },
+ "slope_leverage_share": {
+  "ge20": 0.937,
+  "gt0_lt20": 0.063
+ },
+ "median_ratio_by_floor": {
+  "span>=1": {
+   "visage": 16.35,
+   "omni": 28.95
+  },
+  "span>=5": {
+   "visage": 4.71,
+   "omni": 6.26
+  },
+  "span>=20": {
+   "visage": 2.96,
+   "omni": 5.27
+  }
+ },
+ "legacy_span_comp_ratio": {
+  "span=0": {
+   "visage": 127600000.0,
+   "omni": 188460000.0
+  },
+  "0<s<5": {
+   "visage": 53.26,
+   "omni": 83.92
+  },
+  "5<=s<20": {
+   "visage": 12.9,
+   "omni": 11.96
+  },
+  "20<=s<45": {
+   "visage": 2.11,
+   "omni": 6.36
+  },
+  "s>=45": {
+   "visage": 2.99,
+   "omni": 3.35
+  }
+ }
+}

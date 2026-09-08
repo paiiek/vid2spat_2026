@@ -1,0 +1,5150 @@
+[
+ {
+  "clip": "fold3_room12_mix003",
+  "split": "dev-train-tau",
+  "source": 2,
+  "kind": "moving",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   27,
+   1053
+  ],
+  "seg_dur_s": 102.7,
+  "win_f": [
+   574,
+   623
+  ],
+  "win_t": [
+   57.4,
+   62.4
+  ],
+  "win_az_span": 44.0,
+  "win_az_start": -107.0,
+  "win_az_end": -63.0,
+  "win_az_mean": -99.1,
+  "win_el_mean": -49.5,
+  "source_id": "fold3_room12_mix003_s2",
+  "room": "room12",
+  "in_seed12": true
+ },
+ {
+  "clip": "fold4_room24_mix012",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "moving",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   47,
+   674
+  ],
+  "seg_dur_s": 62.8,
+  "win_f": [
+   445,
+   494
+  ],
+  "win_t": [
+   44.5,
+   49.5
+  ],
+  "win_az_span": 57.0,
+  "win_az_start": -120.0,
+  "win_az_end": -66.0,
+  "win_az_mean": -110.7,
+  "win_el_mean": -27.7,
+  "source_id": "fold4_room24_mix012_s0",
+  "room": "room24",
+  "in_seed12": true
+ },
+ {
+  "clip": "fold4_room15_mix004",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "moving",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   789,
+   1255
+  ],
+  "seg_dur_s": 46.7,
+  "win_f": [
+   1205,
+   1254
+  ],
+  "win_t": [
+   120.5,
+   125.5
+  ],
+  "win_az_span": 49.0,
+  "win_az_start": -49.0,
+  "win_az_end": -92.0,
+  "win_az_mean": -49.4,
+  "win_el_mean": -16.7,
+  "source_id": "fold4_room15_mix004_s1",
+  "room": "room15",
+  "in_seed12": true
+ },
+ {
+  "clip": "fold4_room24_mix012",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "moving",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   696,
+   1016
+  ],
+  "seg_dur_s": 32.1,
+  "win_f": [
+   725,
+   774
+  ],
+  "win_t": [
+   72.5,
+   77.5
+  ],
+  "win_az_span": 59.0,
+  "win_az_start": 101.0,
+  "win_az_end": 157.0,
+  "win_az_mean": 125.8,
+  "win_el_mean": -32.4,
+  "source_id": "fold4_room24_mix012_s0",
+  "room": "room24",
+  "in_seed12": true
+ },
+ {
+  "clip": "fold3_room21_mix020",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "moving",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   377,
+   693
+  ],
+  "seg_dur_s": 31.7,
+  "win_f": [
+   480,
+   529
+  ],
+  "win_t": [
+   48.0,
+   53.0
+  ],
+  "win_az_span": 37.0,
+  "win_az_start": -12.0,
+  "win_az_end": -49.0,
+  "win_az_mean": -27.9,
+  "win_el_mean": -64.1,
+  "source_id": "fold3_room21_mix020_s0",
+  "room": "room21",
+  "in_seed12": true
+ },
+ {
+  "clip": "fold4_room15_mix010",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "moving",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   1067,
+   1356
+  ],
+  "seg_dur_s": 29.0,
+  "win_f": [
+   1306,
+   1355
+  ],
+  "win_t": [
+   130.6,
+   135.6
+  ],
+  "win_az_span": 31.0,
+  "win_az_start": 167.0,
+  "win_az_end": 144.0,
+  "win_az_mean": 168.3,
+  "win_el_mean": -12.8,
+  "source_id": "fold4_room15_mix010_s1",
+  "room": "room15",
+  "in_seed12": true
+ },
+ {
+  "clip": "fold4_room23_mix011",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "moving",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   316,
+   570
+  ],
+  "seg_dur_s": 25.5,
+  "win_f": [
+   452,
+   501
+  ],
+  "win_t": [
+   45.2,
+   50.2
+  ],
+  "win_az_span": 36.0,
+  "win_az_start": 43.0,
+  "win_az_end": 9.0,
+  "win_az_mean": 25.4,
+  "win_el_mean": -44.0,
+  "source_id": "fold4_room23_mix011_s0",
+  "room": "room23",
+  "in_seed12": true
+ },
+ {
+  "clip": "fold3_room22_mix008",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "moving",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   250,
+   489
+  ],
+  "seg_dur_s": 24.0,
+  "win_f": [
+   383,
+   432
+  ],
+  "win_t": [
+   38.3,
+   43.3
+  ],
+  "win_az_span": 60.0,
+  "win_az_start": 57.0,
+  "win_az_end": 115.0,
+  "win_az_mean": 83.7,
+  "win_el_mean": -70.6,
+  "source_id": "fold3_room22_mix008_s0",
+  "room": "room22",
+  "in_seed12": true
+ },
+ {
+  "clip": "fold4_room15_mix001",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   17,
+   1623
+  ],
+  "seg_dur_s": 160.7,
+  "win_f": [
+   17,
+   66
+  ],
+  "win_t": [
+   1.7,
+   6.7
+  ],
+  "win_az_span": 1.0,
+  "win_az_start": 48.0,
+  "win_az_end": 47.0,
+  "win_az_mean": 47.7,
+  "win_el_mean": -20.0,
+  "source_id": "fold4_room15_mix001_s1",
+  "room": "room15",
+  "in_seed12": true
+ },
+ {
+  "clip": "fold4_room15_mix003",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   1872,
+   2709
+  ],
+  "seg_dur_s": 83.8,
+  "win_f": [
+   1872,
+   1921
+  ],
+  "win_t": [
+   187.2,
+   192.2
+  ],
+  "win_az_span": 2.0,
+  "win_az_start": 161.0,
+  "win_az_end": 161.0,
+  "win_az_mean": 160.8,
+  "win_el_mean": -21.0,
+  "source_id": "fold4_room15_mix003_s1",
+  "room": "room15",
+  "in_seed12": true
+ },
+ {
+  "clip": "fold4_room23_mix010",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   73,
+   709
+  ],
+  "seg_dur_s": 63.7,
+  "win_f": [
+   73,
+   122
+  ],
+  "win_t": [
+   7.3,
+   12.3
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 48.0,
+  "win_az_end": 48.0,
+  "win_az_mean": 48.0,
+  "win_el_mean": -27.0,
+  "source_id": "fold4_room23_mix010_s0",
+  "room": "room23",
+  "in_seed12": true
+ },
+ {
+  "clip": "fold3_room22_mix007",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   738,
+   1227
+  ],
+  "seg_dur_s": 49.0,
+  "win_f": [
+   738,
+   787
+  ],
+  "win_t": [
+   73.8,
+   78.8
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -19.0,
+  "win_az_end": -19.0,
+  "win_az_mean": -19.0,
+  "win_el_mean": -25.0,
+  "source_id": "fold3_room22_mix007_s0",
+  "room": "room22",
+  "in_seed12": true
+ },
+ {
+  "clip": "fold4_room15_mix010",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   1927,
+   2525
+  ],
+  "seg_dur_s": 59.9,
+  "win_f": [
+   2289,
+   2338
+  ],
+  "win_t": [
+   228.9,
+   233.9
+  ],
+  "win_az_span": 3.0,
+  "win_az_start": 177.0,
+  "win_az_end": 175.0,
+  "win_az_mean": 176.6,
+  "win_el_mean": -21.0,
+  "source_id": "fold4_room15_mix010_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix004",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   130,
+   710
+  ],
+  "seg_dur_s": 58.1,
+  "win_f": [
+   130,
+   179
+  ],
+  "win_t": [
+   13.0,
+   18.0
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 148.0,
+  "win_az_end": 148.0,
+  "win_az_mean": 148.0,
+  "win_el_mean": -17.0,
+  "source_id": "fold4_room15_mix004_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room10_mix006",
+  "split": "dev-test-tau",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   1215,
+   1664
+  ],
+  "seg_dur_s": 45.0,
+  "win_f": [
+   1215,
+   1264
+  ],
+  "win_t": [
+   121.5,
+   126.5
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -74.0,
+  "win_az_end": -74.0,
+  "win_az_mean": -74.0,
+  "win_el_mean": 15.0,
+  "source_id": "fold4_room10_mix006_s0",
+  "room": "room10",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room10_mix001",
+  "split": "dev-test-tau",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   910,
+   1339
+  ],
+  "seg_dur_s": 43.0,
+  "win_f": [
+   910,
+   959
+  ],
+  "win_t": [
+   91.0,
+   96.0
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 23.0,
+  "win_az_end": 23.0,
+  "win_az_mean": 23.0,
+  "win_el_mean": -20.0,
+  "source_id": "fold4_room10_mix001_s0",
+  "room": "room10",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room6_mix005",
+  "split": "dev-train-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   1675,
+   2079
+  ],
+  "seg_dur_s": 40.5,
+  "win_f": [
+   1675,
+   1724
+  ],
+  "win_t": [
+   167.5,
+   172.5
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -110.0,
+  "win_az_end": -110.0,
+  "win_az_mean": -110.0,
+  "win_el_mean": -20.0,
+  "source_id": "fold3_room6_mix005_s1",
+  "room": "room6",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room6_mix002",
+  "split": "dev-train-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   770,
+   1169
+  ],
+  "seg_dur_s": 40.0,
+  "win_f": [
+   770,
+   819
+  ],
+  "win_t": [
+   77.0,
+   82.0
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -27.0,
+  "win_az_end": -27.0,
+  "win_az_mean": -27.0,
+  "win_el_mean": -13.0,
+  "source_id": "fold3_room6_mix002_s1",
+  "room": "room6",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room21_mix024",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   6,
+   389
+  ],
+  "seg_dur_s": 38.4,
+  "win_f": [
+   284,
+   333
+  ],
+  "win_t": [
+   28.4,
+   33.4
+  ],
+  "win_az_span": 3.0,
+  "win_az_start": -105.0,
+  "win_az_end": -108.0,
+  "win_az_mean": -106.6,
+  "win_el_mean": -36.3,
+  "source_id": "fold3_room21_mix024_s0",
+  "room": "room21",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix004",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   1419,
+   1801
+  ],
+  "seg_dur_s": 38.3,
+  "win_f": [
+   1419,
+   1468
+  ],
+  "win_t": [
+   141.9,
+   146.9
+  ],
+  "win_az_span": 9.0,
+  "win_az_start": 38.0,
+  "win_az_end": 32.0,
+  "win_az_mean": 32.9,
+  "win_el_mean": -13.2,
+  "source_id": "fold4_room15_mix004_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room22_mix007",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   296,
+   661
+  ],
+  "seg_dur_s": 36.6,
+  "win_f": [
+   296,
+   345
+  ],
+  "win_t": [
+   29.6,
+   34.6
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -19.0,
+  "win_az_end": -19.0,
+  "win_az_mean": -19.0,
+  "win_el_mean": -25.0,
+  "source_id": "fold3_room22_mix007_s0",
+  "room": "room22",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room10_mix003",
+  "split": "dev-test-tau",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   75,
+   439
+  ],
+  "seg_dur_s": 36.5,
+  "win_f": [
+   75,
+   124
+  ],
+  "win_t": [
+   7.5,
+   12.5
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -111.0,
+  "win_az_end": -111.0,
+  "win_az_mean": -111.0,
+  "win_el_mean": -30.0,
+  "source_id": "fold4_room10_mix003_s0",
+  "room": "room10",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room21_mix021",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   27,
+   389
+  ],
+  "seg_dur_s": 36.3,
+  "win_f": [
+   27,
+   76
+  ],
+  "win_t": [
+   2.7,
+   7.7
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -126.0,
+  "win_az_end": -126.0,
+  "win_az_mean": -126.0,
+  "win_el_mean": -48.0,
+  "source_id": "fold3_room21_mix021_s0",
+  "room": "room21",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix002",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   1348,
+   1704
+  ],
+  "seg_dur_s": 35.7,
+  "win_f": [
+   1348,
+   1397
+  ],
+  "win_t": [
+   134.8,
+   139.8
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 40.0,
+  "win_az_end": 40.0,
+  "win_az_mean": 40.0,
+  "win_el_mean": -16.0,
+  "source_id": "fold4_room15_mix002_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix003",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   1009,
+   1362
+  ],
+  "seg_dur_s": 35.4,
+  "win_f": [
+   1009,
+   1058
+  ],
+  "win_t": [
+   100.9,
+   105.9
+  ],
+  "win_az_span": 1.0,
+  "win_az_start": 160.0,
+  "win_az_end": 161.0,
+  "win_az_mean": 160.1,
+  "win_el_mean": -21.0,
+  "source_id": "fold4_room15_mix003_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix002",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   227,
+   565
+  ],
+  "seg_dur_s": 33.9,
+  "win_f": [
+   354,
+   403
+  ],
+  "win_t": [
+   35.4,
+   40.4
+  ],
+  "win_az_span": 2.0,
+  "win_az_start": 37.0,
+  "win_az_end": 39.0,
+  "win_az_mean": 37.2,
+  "win_el_mean": -14.1,
+  "source_id": "fold4_room15_mix002_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room21_mix026",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   1881,
+   2217
+  ],
+  "seg_dur_s": 33.7,
+  "win_f": [
+   1881,
+   1930
+  ],
+  "win_t": [
+   188.1,
+   193.1
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 30.0,
+  "win_az_end": 30.0,
+  "win_az_mean": 30.0,
+  "win_el_mean": -14.0,
+  "source_id": "fold3_room21_mix026_s0",
+  "room": "room21",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix005",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   32,
+   358
+  ],
+  "seg_dur_s": 32.7,
+  "win_f": [
+   32,
+   81
+  ],
+  "win_t": [
+   3.2,
+   8.2
+  ],
+  "win_az_span": 1.0,
+  "win_az_start": 37.0,
+  "win_az_end": 36.0,
+  "win_az_mean": 36.2,
+  "win_el_mean": -14.2,
+  "source_id": "fold4_room15_mix005_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix010",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   218,
+   534
+  ],
+  "seg_dur_s": 31.7,
+  "win_f": [
+   218,
+   267
+  ],
+  "win_t": [
+   21.8,
+   26.8
+  ],
+  "win_az_span": 1.0,
+  "win_az_start": 175.0,
+  "win_az_end": 174.0,
+  "win_az_mean": 174.3,
+  "win_el_mean": -20.0,
+  "source_id": "fold4_room15_mix010_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix010",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   658,
+   961
+  ],
+  "seg_dur_s": 30.4,
+  "win_f": [
+   697,
+   746
+  ],
+  "win_t": [
+   69.7,
+   74.7
+  ],
+  "win_az_span": 1.0,
+  "win_az_start": 173.0,
+  "win_az_end": 174.0,
+  "win_az_mean": 173.0,
+  "win_el_mean": -20.0,
+  "source_id": "fold4_room15_mix010_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix003",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   130,
+   404
+  ],
+  "seg_dur_s": 27.5,
+  "win_f": [
+   130,
+   179
+  ],
+  "win_t": [
+   13.0,
+   18.0
+  ],
+  "win_az_span": 1.0,
+  "win_az_start": 160.0,
+  "win_az_end": 160.0,
+  "win_az_mean": 159.8,
+  "win_el_mean": -22.0,
+  "source_id": "fold4_room15_mix003_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix010",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   2660,
+   2921
+  ],
+  "seg_dur_s": 26.2,
+  "win_f": [
+   2816,
+   2865
+  ],
+  "win_t": [
+   281.6,
+   286.6
+  ],
+  "win_az_span": 2.0,
+  "win_az_start": 176.0,
+  "win_az_end": 175.0,
+  "win_az_mean": 176.0,
+  "win_el_mean": -21.0,
+  "source_id": "fold4_room15_mix010_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room21_mix026",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   178,
+   437
+  ],
+  "seg_dur_s": 26.0,
+  "win_f": [
+   178,
+   227
+  ],
+  "win_t": [
+   17.8,
+   22.8
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 30.0,
+  "win_az_end": 30.0,
+  "win_az_mean": 30.0,
+  "win_el_mean": -14.0,
+  "source_id": "fold3_room21_mix026_s0",
+  "room": "room21",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room6_mix002",
+  "split": "dev-train-tau",
+  "source": 2,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   1650,
+   1904
+  ],
+  "seg_dur_s": 25.5,
+  "win_f": [
+   1650,
+   1699
+  ],
+  "win_t": [
+   165.0,
+   170.0
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 15.0,
+  "win_az_end": 15.0,
+  "win_az_mean": 15.0,
+  "win_el_mean": -25.7,
+  "source_id": "fold3_room6_mix002_s2",
+  "room": "room6",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room6_mix007",
+  "split": "dev-train-tau",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   1335,
+   1589
+  ],
+  "seg_dur_s": 25.5,
+  "win_f": [
+   1335,
+   1384
+  ],
+  "win_t": [
+   133.5,
+   138.5
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -78.0,
+  "win_az_end": -78.0,
+  "win_az_mean": -78.0,
+  "win_el_mean": -15.0,
+  "source_id": "fold3_room6_mix007_s0",
+  "room": "room6",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix002",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   854,
+   1106
+  ],
+  "seg_dur_s": 25.3,
+  "win_f": [
+   854,
+   903
+  ],
+  "win_t": [
+   85.4,
+   90.4
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 40.0,
+  "win_az_end": 40.0,
+  "win_az_mean": 40.0,
+  "win_el_mean": -15.8,
+  "source_id": "fold4_room15_mix002_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room6_mix001",
+  "split": "dev-train-tau",
+  "source": 2,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   660,
+   909
+  ],
+  "seg_dur_s": 25.0,
+  "win_f": [
+   660,
+   709
+  ],
+  "win_t": [
+   66.0,
+   71.0
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -112.0,
+  "win_az_end": -112.0,
+  "win_az_mean": -112.0,
+  "win_el_mean": -15.0,
+  "source_id": "fold3_room6_mix001_s2",
+  "room": "room6",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room13_mix008",
+  "split": "dev-train-tau",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   1333,
+   1575
+  ],
+  "seg_dur_s": 24.3,
+  "win_f": [
+   1333,
+   1382
+  ],
+  "win_t": [
+   133.3,
+   138.3
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -162.0,
+  "win_az_end": -162.0,
+  "win_az_mean": -162.0,
+  "win_el_mean": -17.0,
+  "source_id": "fold3_room13_mix008_s0",
+  "room": "room13",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix002",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   605,
+   844
+  ],
+  "seg_dur_s": 24.0,
+  "win_f": [
+   605,
+   654
+  ],
+  "win_t": [
+   60.5,
+   65.5
+  ],
+  "win_az_span": 1.0,
+  "win_az_start": 40.0,
+  "win_az_end": 40.0,
+  "win_az_mean": 39.9,
+  "win_el_mean": -15.7,
+  "source_id": "fold4_room15_mix002_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix010",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   4597,
+   4832
+  ],
+  "seg_dur_s": 23.6,
+  "win_f": [
+   4673,
+   4722
+  ],
+  "win_t": [
+   467.3,
+   472.3
+  ],
+  "win_az_span": 1.0,
+  "win_az_start": 19.0,
+  "win_az_end": 20.0,
+  "win_az_mean": 19.0,
+  "win_el_mean": -27.0,
+  "source_id": "fold4_room15_mix010_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix003",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   771,
+   999
+  ],
+  "seg_dur_s": 22.9,
+  "win_f": [
+   793,
+   842
+  ],
+  "win_t": [
+   79.3,
+   84.3
+  ],
+  "win_az_span": 4.0,
+  "win_az_start": 158.0,
+  "win_az_end": 162.0,
+  "win_az_mean": 159.0,
+  "win_el_mean": -21.8,
+  "source_id": "fold4_room15_mix003_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room23_mix011",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "moving",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   580,
+   804
+  ],
+  "seg_dur_s": 22.5,
+  "win_f": [
+   644,
+   693
+  ],
+  "win_t": [
+   64.4,
+   69.4
+  ],
+  "win_az_span": 38.0,
+  "win_az_start": -38.0,
+  "win_az_end": 0.0,
+  "win_az_mean": -24.7,
+  "win_el_mean": -34.2,
+  "source_id": "fold4_room23_mix011_s0",
+  "room": "room23",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room12_mix004",
+  "split": "dev-train-tau",
+  "source": 2,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   25,
+   248
+  ],
+  "seg_dur_s": 22.4,
+  "win_f": [
+   25,
+   74
+  ],
+  "win_t": [
+   2.5,
+   7.5
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 2.0,
+  "win_az_end": 2.0,
+  "win_az_mean": 2.0,
+  "win_el_mean": -20.0,
+  "source_id": "fold3_room12_mix004_s2",
+  "room": "room12",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room16_mix011",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   31,
+   241
+  ],
+  "seg_dur_s": 21.1,
+  "win_f": [
+   31,
+   80
+  ],
+  "win_t": [
+   3.1,
+   8.1
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 141.0,
+  "win_az_end": 141.0,
+  "win_az_mean": 141.0,
+  "win_el_mean": -28.0,
+  "source_id": "fold4_room16_mix011_s1",
+  "room": "room16",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room22_mix008",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   740,
+   949
+  ],
+  "seg_dur_s": 21.0,
+  "win_f": [
+   865,
+   914
+  ],
+  "win_t": [
+   86.5,
+   91.5
+  ],
+  "win_az_span": 17.0,
+  "win_az_start": 12.0,
+  "win_az_end": -5.0,
+  "win_az_mean": 1.7,
+  "win_el_mean": -56.3,
+  "source_id": "fold3_room22_mix008_s0",
+  "room": "room22",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room24_mix011",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   426,
+   632
+  ],
+  "seg_dur_s": 20.7,
+  "win_f": [
+   426,
+   475
+  ],
+  "win_t": [
+   42.6,
+   47.6
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -132.0,
+  "win_az_end": -132.0,
+  "win_az_mean": -132.0,
+  "win_el_mean": -15.0,
+  "source_id": "fold4_room24_mix011_s0",
+  "room": "room24",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room23_mix012",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "moving",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   7,
+   212
+  ],
+  "seg_dur_s": 20.6,
+  "win_f": [
+   150,
+   199
+  ],
+  "win_t": [
+   15.0,
+   20.0
+  ],
+  "win_az_span": 30.0,
+  "win_az_start": 22.0,
+  "win_az_end": -2.0,
+  "win_az_mean": 21.7,
+  "win_el_mean": -23.5,
+  "source_id": "fold4_room23_mix012_s0",
+  "room": "room23",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix010",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   5095,
+   5300
+  ],
+  "seg_dur_s": 20.6,
+  "win_f": [
+   5250,
+   5299
+  ],
+  "win_t": [
+   525.0,
+   530.0
+  ],
+  "win_az_span": 17.0,
+  "win_az_start": 19.0,
+  "win_az_end": 36.0,
+  "win_az_mean": 21.1,
+  "win_el_mean": -24.8,
+  "source_id": "fold4_room15_mix010_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room4_mix005",
+  "split": "dev-train-tau",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   315,
+   514
+  ],
+  "seg_dur_s": 20.0,
+  "win_f": [
+   315,
+   364
+  ],
+  "win_t": [
+   31.5,
+   36.5
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -51.0,
+  "win_az_end": -51.0,
+  "win_az_mean": -51.0,
+  "win_el_mean": -6.0,
+  "source_id": "fold3_room4_mix005_s0",
+  "room": "room4",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room23_mix012",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   419,
+   614
+  ],
+  "seg_dur_s": 19.6,
+  "win_f": [
+   470,
+   519
+  ],
+  "win_t": [
+   47.0,
+   52.0
+  ],
+  "win_az_span": 16.0,
+  "win_az_start": -3.0,
+  "win_az_end": 10.0,
+  "win_az_mean": 4.9,
+  "win_el_mean": -18.0,
+  "source_id": "fold4_room23_mix012_s0",
+  "room": "room23",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room10_mix009",
+  "split": "dev-test-tau",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   44,
+   239
+  ],
+  "seg_dur_s": 19.6,
+  "win_f": [
+   44,
+   93
+  ],
+  "win_t": [
+   4.4,
+   9.4
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -142.0,
+  "win_az_end": -142.0,
+  "win_az_mean": -142.0,
+  "win_el_mean": -27.0,
+  "source_id": "fold4_room10_mix009_s0",
+  "room": "room10",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room23_mix008",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   142,
+   335
+  ],
+  "seg_dur_s": 19.4,
+  "win_f": [
+   142,
+   191
+  ],
+  "win_t": [
+   14.2,
+   19.2
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 162.0,
+  "win_az_end": 162.0,
+  "win_az_mean": 162.0,
+  "win_el_mean": -42.0,
+  "source_id": "fold4_room23_mix008_s0",
+  "room": "room23",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix002",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   1146,
+   1339
+  ],
+  "seg_dur_s": 19.4,
+  "win_f": [
+   1146,
+   1195
+  ],
+  "win_t": [
+   114.6,
+   119.6
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 40.0,
+  "win_az_end": 40.0,
+  "win_az_mean": 40.0,
+  "win_el_mean": -16.0,
+  "source_id": "fold4_room15_mix002_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room8_mix007",
+  "split": "dev-test-tau",
+  "source": 2,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   215,
+   404
+  ],
+  "seg_dur_s": 19.0,
+  "win_f": [
+   220,
+   269
+  ],
+  "win_t": [
+   22.0,
+   27.0
+  ],
+  "win_az_span": 1.0,
+  "win_az_start": -58.0,
+  "win_az_end": -57.0,
+  "win_az_mean": -58.0,
+  "win_el_mean": -26.0,
+  "source_id": "fold4_room8_mix007_s2",
+  "room": "room8",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix002",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   25,
+   213
+  ],
+  "seg_dur_s": 18.9,
+  "win_f": [
+   25,
+   74
+  ],
+  "win_t": [
+   2.5,
+   7.5
+  ],
+  "win_az_span": 1.0,
+  "win_az_start": 38.0,
+  "win_az_end": 38.0,
+  "win_az_mean": 37.8,
+  "win_el_mean": -14.0,
+  "source_id": "fold4_room15_mix002_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room23_mix013",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   6,
+   186
+  ],
+  "seg_dur_s": 18.1,
+  "win_f": [
+   6,
+   55
+  ],
+  "win_t": [
+   0.6,
+   5.6
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -42.0,
+  "win_az_end": -42.0,
+  "win_az_mean": -42.0,
+  "win_el_mean": -20.0,
+  "source_id": "fold4_room23_mix013_s0",
+  "room": "room23",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room24_mix001",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   108,
+   287
+  ],
+  "seg_dur_s": 18.0,
+  "win_f": [
+   108,
+   157
+  ],
+  "win_t": [
+   10.8,
+   15.8
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -130.0,
+  "win_az_end": -130.0,
+  "win_az_mean": -130.0,
+  "win_el_mean": -20.0,
+  "source_id": "fold4_room24_mix001_s0",
+  "room": "room24",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room8_mix007",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   490,
+   669
+  ],
+  "seg_dur_s": 18.0,
+  "win_f": [
+   490,
+   539
+  ],
+  "win_t": [
+   49.0,
+   54.0
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 119.0,
+  "win_az_end": 119.0,
+  "win_az_mean": 119.0,
+  "win_el_mean": -31.0,
+  "source_id": "fold4_room8_mix007_s1",
+  "room": "room8",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room6_mix007",
+  "split": "dev-train-tau",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   805,
+   984
+  ],
+  "seg_dur_s": 18.0,
+  "win_f": [
+   805,
+   854
+  ],
+  "win_t": [
+   80.5,
+   85.5
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -169.0,
+  "win_az_end": -169.0,
+  "win_az_mean": -169.0,
+  "win_el_mean": -23.0,
+  "source_id": "fold3_room6_mix007_s0",
+  "room": "room6",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room10_mix008",
+  "split": "dev-test-tau",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   55,
+   229
+  ],
+  "seg_dur_s": 17.5,
+  "win_f": [
+   55,
+   104
+  ],
+  "win_t": [
+   5.5,
+   10.5
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -42.0,
+  "win_az_end": -42.0,
+  "win_az_mean": -42.0,
+  "win_el_mean": -65.0,
+  "source_id": "fold4_room10_mix008_s0",
+  "room": "room10",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room4_mix006",
+  "split": "dev-train-tau",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   1105,
+   1279
+  ],
+  "seg_dur_s": 17.5,
+  "win_f": [
+   1105,
+   1154
+  ],
+  "win_t": [
+   110.5,
+   115.5
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -51.0,
+  "win_az_end": -51.0,
+  "win_az_mean": -51.0,
+  "win_el_mean": -6.0,
+  "source_id": "fold3_room4_mix006_s0",
+  "room": "room4",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room6_mix001",
+  "split": "dev-train-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   1070,
+   1244
+  ],
+  "seg_dur_s": 17.5,
+  "win_f": [
+   1070,
+   1119
+  ],
+  "win_t": [
+   107.0,
+   112.0
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -27.0,
+  "win_az_end": -27.0,
+  "win_az_mean": -27.0,
+  "win_el_mean": -13.0,
+  "source_id": "fold3_room6_mix001_s1",
+  "room": "room6",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room21_mix026",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   2251,
+   2424
+  ],
+  "seg_dur_s": 17.4,
+  "win_f": [
+   2251,
+   2300
+  ],
+  "win_t": [
+   225.1,
+   230.1
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 30.0,
+  "win_az_end": 30.0,
+  "win_az_mean": 30.0,
+  "win_el_mean": -14.0,
+  "source_id": "fold3_room21_mix026_s0",
+  "room": "room21",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room24_mix007",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   583,
+   746
+  ],
+  "seg_dur_s": 16.4,
+  "win_f": [
+   583,
+   632
+  ],
+  "win_t": [
+   58.3,
+   63.3
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -90.0,
+  "win_az_end": -90.0,
+  "win_az_mean": -90.0,
+  "win_el_mean": -48.0,
+  "source_id": "fold4_room24_mix007_s0",
+  "room": "room24",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix004",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   1823,
+   1985
+  ],
+  "seg_dur_s": 16.3,
+  "win_f": [
+   1935,
+   1984
+  ],
+  "win_t": [
+   193.5,
+   198.5
+  ],
+  "win_az_span": 8.0,
+  "win_az_start": 32.0,
+  "win_az_end": 39.0,
+  "win_az_mean": 32.6,
+  "win_el_mean": -14.5,
+  "source_id": "fold4_room15_mix004_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room24_mix008",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   686,
+   846
+  ],
+  "seg_dur_s": 16.1,
+  "win_f": [
+   686,
+   735
+  ],
+  "win_t": [
+   68.6,
+   73.6
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -34.0,
+  "win_az_end": -34.0,
+  "win_az_mean": -34.0,
+  "win_el_mean": -53.0,
+  "source_id": "fold4_room24_mix008_s0",
+  "room": "room24",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room16_mix012",
+  "split": "dev-test-tau",
+  "source": 3,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   843,
+   1003
+  ],
+  "seg_dur_s": 16.1,
+  "win_f": [
+   843,
+   892
+  ],
+  "win_t": [
+   84.3,
+   89.3
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -73.0,
+  "win_az_end": -73.0,
+  "win_az_mean": -73.0,
+  "win_el_mean": -16.0,
+  "source_id": "fold4_room16_mix012_s3",
+  "room": "room16",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room23_mix011",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   1,
+   159
+  ],
+  "seg_dur_s": 15.9,
+  "win_f": [
+   106,
+   155
+  ],
+  "win_t": [
+   10.6,
+   15.6
+  ],
+  "win_az_span": 17.0,
+  "win_az_start": -3.0,
+  "win_az_end": 14.0,
+  "win_az_mean": 6.5,
+  "win_el_mean": -16.4,
+  "source_id": "fold4_room23_mix011_s0",
+  "room": "room23",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room10_mix006",
+  "split": "dev-test-tau",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   80,
+   234
+  ],
+  "seg_dur_s": 15.5,
+  "win_f": [
+   80,
+   129
+  ],
+  "win_t": [
+   8.0,
+   13.0
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -74.0,
+  "win_az_end": -74.0,
+  "win_az_mean": -74.0,
+  "win_el_mean": 15.0,
+  "source_id": "fold4_room10_mix006_s0",
+  "room": "room10",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room23_mix012",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "moving",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   234,
+   384
+  ],
+  "seg_dur_s": 15.1,
+  "win_f": [
+   333,
+   382
+  ],
+  "win_t": [
+   33.3,
+   38.3
+  ],
+  "win_az_span": 50.0,
+  "win_az_start": -57.0,
+  "win_az_end": -13.0,
+  "win_az_mean": -44.6,
+  "win_el_mean": -29.7,
+  "source_id": "fold4_room23_mix012_s0",
+  "room": "room23",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix005",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   372,
+   518
+  ],
+  "seg_dur_s": 14.7,
+  "win_f": [
+   467,
+   516
+  ],
+  "win_t": [
+   46.7,
+   51.7
+  ],
+  "win_az_span": 6.0,
+  "win_az_start": 34.0,
+  "win_az_end": 40.0,
+  "win_az_mean": 35.2,
+  "win_el_mean": -15.2,
+  "source_id": "fold4_room15_mix005_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room8_mix002",
+  "split": "dev-test-tau",
+  "source": 3,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   810,
+   954
+  ],
+  "seg_dur_s": 14.5,
+  "win_f": [
+   810,
+   859
+  ],
+  "win_t": [
+   81.0,
+   86.0
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 103.0,
+  "win_az_end": 103.0,
+  "win_az_mean": 103.0,
+  "win_el_mean": -31.0,
+  "source_id": "fold4_room8_mix002_s3",
+  "room": "room8",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room8_mix008",
+  "split": "dev-test-tau",
+  "source": 3,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   695,
+   839
+  ],
+  "seg_dur_s": 14.5,
+  "win_f": [
+   695,
+   744
+  ],
+  "win_t": [
+   69.5,
+   74.5
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 124.0,
+  "win_az_end": 124.0,
+  "win_az_mean": 124.0,
+  "win_el_mean": -26.0,
+  "source_id": "fold4_room8_mix008_s3",
+  "room": "room8",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room21_mix020",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "moving",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   12,
+   152
+  ],
+  "seg_dur_s": 14.1,
+  "win_f": [
+   102,
+   151
+  ],
+  "win_t": [
+   10.2,
+   15.2
+  ],
+  "win_az_span": 25.0,
+  "win_az_start": -58.0,
+  "win_az_end": -33.0,
+  "win_az_mean": -53.2,
+  "win_el_mean": -59.2,
+  "source_id": "fold3_room21_mix020_s0",
+  "room": "room21",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room23_mix011",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "moving",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   173,
+   312
+  ],
+  "seg_dur_s": 14.0,
+  "win_f": [
+   257,
+   306
+  ],
+  "win_t": [
+   25.7,
+   30.7
+  ],
+  "win_az_span": 59.0,
+  "win_az_start": -41.0,
+  "win_az_end": 14.0,
+  "win_az_mean": -22.4,
+  "win_el_mean": -39.3,
+  "source_id": "fold4_room23_mix011_s0",
+  "room": "room23",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room21_mix020",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   1001,
+   1140
+  ],
+  "seg_dur_s": 14.0,
+  "win_f": [
+   1073,
+   1122
+  ],
+  "win_t": [
+   107.3,
+   112.3
+  ],
+  "win_az_span": 12.0,
+  "win_az_start": -74.0,
+  "win_az_end": -62.0,
+  "win_az_mean": -72.6,
+  "win_el_mean": -48.8,
+  "source_id": "fold3_room21_mix020_s0",
+  "room": "room21",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room21_mix018",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   254,
+   391
+  ],
+  "seg_dur_s": 13.8,
+  "win_f": [
+   254,
+   303
+  ],
+  "win_t": [
+   25.4,
+   30.4
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -172.0,
+  "win_az_end": -172.0,
+  "win_az_mean": -172.0,
+  "win_el_mean": -33.0,
+  "source_id": "fold3_room21_mix018_s0",
+  "room": "room21",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room21_mix027",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   847,
+   976
+  ],
+  "seg_dur_s": 13.0,
+  "win_f": [
+   920,
+   969
+  ],
+  "win_t": [
+   92.0,
+   97.0
+  ],
+  "win_az_span": 5.0,
+  "win_az_start": 16.0,
+  "win_az_end": 20.0,
+  "win_az_mean": 16.1,
+  "win_el_mean": -34.0,
+  "source_id": "fold3_room21_mix027_s0",
+  "room": "room21",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix003",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   575,
+   699
+  ],
+  "seg_dur_s": 12.5,
+  "win_f": [
+   575,
+   624
+  ],
+  "win_t": [
+   57.5,
+   62.5
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 158.0,
+  "win_az_end": 158.0,
+  "win_az_mean": 158.0,
+  "win_el_mean": -22.0,
+  "source_id": "fold4_room15_mix003_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room21_mix018",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   626,
+   749
+  ],
+  "seg_dur_s": 12.4,
+  "win_f": [
+   626,
+   675
+  ],
+  "win_t": [
+   62.6,
+   67.6
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -172.0,
+  "win_az_end": -172.0,
+  "win_az_mean": -172.0,
+  "win_el_mean": -33.0,
+  "source_id": "fold3_room21_mix018_s0",
+  "room": "room21",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix010",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   4258,
+   4378
+  ],
+  "seg_dur_s": 12.1,
+  "win_f": [
+   4258,
+   4307
+  ],
+  "win_t": [
+   425.8,
+   430.8
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 19.0,
+  "win_az_end": 19.0,
+  "win_az_mean": 19.0,
+  "win_el_mean": -26.0,
+  "source_id": "fold4_room15_mix010_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room8_mix003",
+  "split": "dev-test-tau",
+  "source": 3,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   665,
+   784
+  ],
+  "seg_dur_s": 12.0,
+  "win_f": [
+   665,
+   714
+  ],
+  "win_t": [
+   66.5,
+   71.5
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 99.0,
+  "win_az_end": 99.0,
+  "win_az_mean": 99.0,
+  "win_el_mean": -27.0,
+  "source_id": "fold4_room8_mix003_s3",
+  "room": "room8",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room24_mix014",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   167,
+   283
+  ],
+  "seg_dur_s": 11.7,
+  "win_f": [
+   167,
+   216
+  ],
+  "win_t": [
+   16.7,
+   21.7
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 45.0,
+  "win_az_end": 45.0,
+  "win_az_mean": 45.0,
+  "win_el_mean": -29.0,
+  "source_id": "fold4_room24_mix014_s0",
+  "room": "room24",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room24_mix007",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   776,
+   889
+  ],
+  "seg_dur_s": 11.4,
+  "win_f": [
+   776,
+   825
+  ],
+  "win_t": [
+   77.6,
+   82.6
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -90.0,
+  "win_az_end": -90.0,
+  "win_az_mean": -90.0,
+  "win_el_mean": -48.0,
+  "source_id": "fold4_room24_mix007_s0",
+  "room": "room24",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room21_mix026",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   1483,
+   1595
+  ],
+  "seg_dur_s": 11.3,
+  "win_f": [
+   1483,
+   1532
+  ],
+  "win_t": [
+   148.3,
+   153.3
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -132.0,
+  "win_az_end": -132.0,
+  "win_az_mean": -132.0,
+  "win_el_mean": -29.0,
+  "source_id": "fold3_room21_mix026_s0",
+  "room": "room21",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room10_mix001",
+  "split": "dev-test-tau",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   35,
+   144
+  ],
+  "seg_dur_s": 11.0,
+  "win_f": [
+   35,
+   84
+  ],
+  "win_t": [
+   3.5,
+   8.5
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 23.0,
+  "win_az_end": 23.0,
+  "win_az_mean": 23.0,
+  "win_el_mean": -20.0,
+  "source_id": "fold4_room10_mix001_s0",
+  "room": "room10",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix003",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   1370,
+   1479
+  ],
+  "seg_dur_s": 11.0,
+  "win_f": [
+   1429,
+   1478
+  ],
+  "win_t": [
+   142.9,
+   147.9
+  ],
+  "win_az_span": 13.0,
+  "win_az_start": 161.0,
+  "win_az_end": 148.0,
+  "win_az_mean": 159.7,
+  "win_el_mean": -19.1,
+  "source_id": "fold4_room15_mix003_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix010",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "moving",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   1369,
+   1476
+  ],
+  "seg_dur_s": 10.8,
+  "win_f": [
+   1369,
+   1418
+  ],
+  "win_t": [
+   136.9,
+   141.9
+  ],
+  "win_az_span": 48.0,
+  "win_az_start": 130.0,
+  "win_az_end": 170.0,
+  "win_az_mean": 166.0,
+  "win_el_mean": -13.3,
+  "source_id": "fold4_room15_mix010_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix010",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   3295,
+   3402
+  ],
+  "seg_dur_s": 10.8,
+  "win_f": [
+   3295,
+   3344
+  ],
+  "win_t": [
+   329.5,
+   334.5
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 176.0,
+  "win_az_end": 176.0,
+  "win_az_mean": 176.0,
+  "win_el_mean": -21.0,
+  "source_id": "fold4_room15_mix010_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room23_mix013",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   219,
+   325
+  ],
+  "seg_dur_s": 10.7,
+  "win_f": [
+   219,
+   268
+  ],
+  "win_t": [
+   21.9,
+   26.9
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -42.0,
+  "win_az_end": -42.0,
+  "win_az_mean": -42.0,
+  "win_el_mean": -20.0,
+  "source_id": "fold4_room23_mix013_s0",
+  "room": "room23",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room10_mix004",
+  "split": "dev-test-tau",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   1170,
+   1274
+  ],
+  "seg_dur_s": 10.5,
+  "win_f": [
+   1170,
+   1219
+  ],
+  "win_t": [
+   117.0,
+   122.0
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -81.0,
+  "win_az_end": -81.0,
+  "win_az_mean": -81.0,
+  "win_el_mean": -30.0,
+  "source_id": "fold4_room10_mix004_s0",
+  "room": "room10",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix010",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   4483,
+   4585
+  ],
+  "seg_dur_s": 10.3,
+  "win_f": [
+   4483,
+   4532
+  ],
+  "win_t": [
+   448.3,
+   453.3
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 19.0,
+  "win_az_end": 19.0,
+  "win_az_mean": 19.0,
+  "win_el_mean": -27.0,
+  "source_id": "fold4_room15_mix010_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room21_mix023",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   7,
+   107
+  ],
+  "seg_dur_s": 10.1,
+  "win_f": [
+   7,
+   56
+  ],
+  "win_t": [
+   0.7,
+   5.7
+  ],
+  "win_az_span": 1.0,
+  "win_az_start": 41.0,
+  "win_az_end": 42.0,
+  "win_az_mean": 41.4,
+  "win_el_mean": -61.0,
+  "source_id": "fold3_room21_mix023_s0",
+  "room": "room21",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room23_mix014",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   1,
+   98
+  ],
+  "seg_dur_s": 9.8,
+  "win_f": [
+   1,
+   50
+  ],
+  "win_t": [
+   0.1,
+   5.1
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -144.0,
+  "win_az_end": -144.0,
+  "win_az_mean": -144.0,
+  "win_el_mean": -44.0,
+  "source_id": "fold4_room23_mix014_s0",
+  "room": "room23",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix010",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   3184,
+   3279
+  ],
+  "seg_dur_s": 9.6,
+  "win_f": [
+   3184,
+   3233
+  ],
+  "win_t": [
+   318.4,
+   323.4
+  ],
+  "win_az_span": 1.0,
+  "win_az_start": 176.0,
+  "win_az_end": 176.0,
+  "win_az_mean": 175.9,
+  "win_el_mean": -21.0,
+  "source_id": "fold4_room15_mix010_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room22_mix007",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   1,
+   94
+  ],
+  "seg_dur_s": 9.4,
+  "win_f": [
+   1,
+   50
+  ],
+  "win_t": [
+   0.1,
+   5.1
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -19.0,
+  "win_az_end": -19.0,
+  "win_az_mean": -19.0,
+  "win_el_mean": -25.0,
+  "source_id": "fold3_room22_mix007_s0",
+  "room": "room22",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room23_mix008",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   439,
+   529
+  ],
+  "seg_dur_s": 9.1,
+  "win_f": [
+   439,
+   488
+  ],
+  "win_t": [
+   43.9,
+   48.9
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 162.0,
+  "win_az_end": 162.0,
+  "win_az_mean": 162.0,
+  "win_el_mean": -42.0,
+  "source_id": "fold4_room23_mix008_s0",
+  "room": "room23",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room21_mix026",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   454,
+   544
+  ],
+  "seg_dur_s": 9.1,
+  "win_f": [
+   454,
+   503
+  ],
+  "win_t": [
+   45.4,
+   50.4
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -132.0,
+  "win_az_end": -132.0,
+  "win_az_mean": -132.0,
+  "win_el_mean": -29.0,
+  "source_id": "fold3_room21_mix026_s0",
+  "room": "room21",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room24_mix012",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "moving",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   1478,
+   1567
+  ],
+  "seg_dur_s": 9.0,
+  "win_f": [
+   1513,
+   1562
+  ],
+  "win_t": [
+   151.3,
+   156.3
+  ],
+  "win_az_span": 43.0,
+  "win_az_start": -111.0,
+  "win_az_end": -77.0,
+  "win_az_mean": -108.3,
+  "win_el_mean": -31.2,
+  "source_id": "fold4_room24_mix012_s0",
+  "room": "room24",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room10_mix007",
+  "split": "dev-test-tau",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   110,
+   199
+  ],
+  "seg_dur_s": 9.0,
+  "win_f": [
+   110,
+   159
+  ],
+  "win_t": [
+   11.0,
+   16.0
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 124.0,
+  "win_az_end": 124.0,
+  "win_az_mean": 124.0,
+  "win_el_mean": 2.0,
+  "source_id": "fold4_room10_mix007_s0",
+  "room": "room10",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room12_mix005",
+  "split": "dev-train-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   26,
+   115
+  ],
+  "seg_dur_s": 9.0,
+  "win_f": [
+   26,
+   75
+  ],
+  "win_t": [
+   2.6,
+   7.6
+  ],
+  "win_az_span": 1.0,
+  "win_az_start": 118.0,
+  "win_az_end": 119.0,
+  "win_az_mean": 118.7,
+  "win_el_mean": -30.0,
+  "source_id": "fold3_room12_mix005_s1",
+  "room": "room12",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix007",
+  "split": "dev-test-tau",
+  "source": 3,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   226,
+   314
+  ],
+  "seg_dur_s": 8.9,
+  "win_f": [
+   256,
+   305
+  ],
+  "win_t": [
+   25.6,
+   30.6
+  ],
+  "win_az_span": 3.0,
+  "win_az_start": 23.0,
+  "win_az_end": 20.0,
+  "win_az_mean": 22.5,
+  "win_el_mean": -13.9,
+  "source_id": "fold4_room15_mix007_s3",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room24_mix016",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   171,
+   258
+  ],
+  "seg_dur_s": 8.8,
+  "win_f": [
+   171,
+   220
+  ],
+  "win_t": [
+   17.1,
+   22.1
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 120.0,
+  "win_az_end": 120.0,
+  "win_az_mean": 120.0,
+  "win_el_mean": -40.0,
+  "source_id": "fold4_room24_mix016_s0",
+  "room": "room24",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix007",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   31,
+   118
+  ],
+  "seg_dur_s": 8.8,
+  "win_f": [
+   31,
+   80
+  ],
+  "win_t": [
+   3.1,
+   8.1
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 145.0,
+  "win_az_end": 145.0,
+  "win_az_mean": 145.0,
+  "win_el_mean": -19.0,
+  "source_id": "fold4_room15_mix007_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room24_mix008",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   883,
+   969
+  ],
+  "seg_dur_s": 8.7,
+  "win_f": [
+   883,
+   932
+  ],
+  "win_t": [
+   88.3,
+   93.3
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -34.0,
+  "win_az_end": -34.0,
+  "win_az_mean": -34.0,
+  "win_el_mean": -53.0,
+  "source_id": "fold4_room24_mix008_s0",
+  "room": "room24",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix003",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   9,
+   89
+  ],
+  "seg_dur_s": 8.1,
+  "win_f": [
+   9,
+   58
+  ],
+  "win_t": [
+   0.9,
+   5.9
+  ],
+  "win_az_span": 2.0,
+  "win_az_start": 161.0,
+  "win_az_end": 159.0,
+  "win_az_mean": 159.3,
+  "win_el_mean": -21.8,
+  "source_id": "fold4_room15_mix003_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix010",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   4898,
+   4977
+  ],
+  "seg_dur_s": 8.0,
+  "win_f": [
+   4898,
+   4947
+  ],
+  "win_t": [
+   489.8,
+   494.8
+  ],
+  "win_az_span": 1.0,
+  "win_az_start": 19.0,
+  "win_az_end": 20.0,
+  "win_az_mean": 19.2,
+  "win_el_mean": -27.0,
+  "source_id": "fold4_room15_mix010_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room16_mix012",
+  "split": "dev-test-tau",
+  "source": 3,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   1307,
+   1386
+  ],
+  "seg_dur_s": 8.0,
+  "win_f": [
+   1307,
+   1356
+  ],
+  "win_t": [
+   130.7,
+   135.7
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -73.0,
+  "win_az_end": -73.0,
+  "win_az_mean": -73.0,
+  "win_el_mean": -16.0,
+  "source_id": "fold4_room16_mix012_s3",
+  "room": "room16",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room21_mix020",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   1153,
+   1232
+  ],
+  "seg_dur_s": 8.0,
+  "win_f": [
+   1163,
+   1212
+  ],
+  "win_t": [
+   116.3,
+   121.3
+  ],
+  "win_az_span": 9.0,
+  "win_az_start": -62.0,
+  "win_az_end": -53.0,
+  "win_az_mean": -60.8,
+  "win_el_mean": -51.6,
+  "source_id": "fold3_room21_mix020_s0",
+  "room": "room21",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room21_mix027",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   384,
+   462
+  ],
+  "seg_dur_s": 7.9,
+  "win_f": [
+   384,
+   433
+  ],
+  "win_t": [
+   38.4,
+   43.4
+  ],
+  "win_az_span": 1.0,
+  "win_az_start": 16.0,
+  "win_az_end": 15.0,
+  "win_az_mean": 15.9,
+  "win_el_mean": -34.0,
+  "source_id": "fold3_room21_mix027_s0",
+  "room": "room21",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix010",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   3042,
+   3119
+  ],
+  "seg_dur_s": 7.8,
+  "win_f": [
+   3042,
+   3091
+  ],
+  "win_t": [
+   304.2,
+   309.2
+  ],
+  "win_az_span": 1.0,
+  "win_az_start": 175.0,
+  "win_az_end": 176.0,
+  "win_az_mean": 175.9,
+  "win_el_mean": -21.0,
+  "source_id": "fold4_room15_mix010_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix010",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   3413,
+   3490
+  ],
+  "seg_dur_s": 7.8,
+  "win_f": [
+   3413,
+   3462
+  ],
+  "win_t": [
+   341.3,
+   346.3
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 176.0,
+  "win_az_end": 176.0,
+  "win_az_mean": 176.0,
+  "win_el_mean": -21.0,
+  "source_id": "fold4_room15_mix010_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix010",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   4392,
+   4469
+  ],
+  "seg_dur_s": 7.8,
+  "win_f": [
+   4392,
+   4441
+  ],
+  "win_t": [
+   439.2,
+   444.2
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 19.0,
+  "win_az_end": 19.0,
+  "win_az_mean": 19.0,
+  "win_el_mean": -27.0,
+  "source_id": "fold4_room15_mix010_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room13_mix008",
+  "split": "dev-train-tau",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   1582,
+   1659
+  ],
+  "seg_dur_s": 7.8,
+  "win_f": [
+   1582,
+   1631
+  ],
+  "win_t": [
+   158.2,
+   163.2
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -162.0,
+  "win_az_end": -162.0,
+  "win_az_mean": -162.0,
+  "win_el_mean": -17.0,
+  "source_id": "fold3_room13_mix008_s0",
+  "room": "room13",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix007",
+  "split": "dev-test-tau",
+  "source": 2,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   139,
+   214
+  ],
+  "seg_dur_s": 7.6,
+  "win_f": [
+   164,
+   213
+  ],
+  "win_t": [
+   16.4,
+   21.4
+  ],
+  "win_az_span": 4.0,
+  "win_az_start": -49.0,
+  "win_az_end": -47.0,
+  "win_az_mean": -49.7,
+  "win_el_mean": -11.5,
+  "source_id": "fold4_room15_mix007_s2",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room21_mix024",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   430,
+   504
+  ],
+  "seg_dur_s": 7.5,
+  "win_f": [
+   430,
+   479
+  ],
+  "win_t": [
+   43.0,
+   48.0
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -107.0,
+  "win_az_end": -107.0,
+  "win_az_mean": -107.0,
+  "win_el_mean": -37.0,
+  "source_id": "fold3_room21_mix024_s0",
+  "room": "room21",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room12_mix008",
+  "split": "dev-train-tau",
+  "source": 3,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   131,
+   205
+  ],
+  "seg_dur_s": 7.5,
+  "win_f": [
+   131,
+   180
+  ],
+  "win_t": [
+   13.1,
+   18.1
+  ],
+  "win_az_span": 3.0,
+  "win_az_start": -7.0,
+  "win_az_end": -5.0,
+  "win_az_mean": -6.1,
+  "win_el_mean": -21.7,
+  "source_id": "fold3_room12_mix008_s3",
+  "room": "room12",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room24_mix005",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   1232,
+   1302
+  ],
+  "seg_dur_s": 7.1,
+  "win_f": [
+   1232,
+   1281
+  ],
+  "win_t": [
+   123.2,
+   128.2
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -54.0,
+  "win_az_end": -54.0,
+  "win_az_mean": -54.0,
+  "win_el_mean": -46.0,
+  "source_id": "fold4_room24_mix005_s0",
+  "room": "room24",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room23_mix013",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   354,
+   422
+  ],
+  "seg_dur_s": 6.9,
+  "win_f": [
+   354,
+   403
+  ],
+  "win_t": [
+   35.4,
+   40.4
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -42.0,
+  "win_az_end": -42.0,
+  "win_az_mean": -42.0,
+  "win_el_mean": -20.0,
+  "source_id": "fold4_room23_mix013_s0",
+  "room": "room23",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room24_mix005",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   878,
+   946
+  ],
+  "seg_dur_s": 6.9,
+  "win_f": [
+   878,
+   927
+  ],
+  "win_t": [
+   87.8,
+   92.8
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -54.0,
+  "win_az_end": -54.0,
+  "win_az_mean": -54.0,
+  "win_el_mean": -46.0,
+  "source_id": "fold4_room24_mix005_s0",
+  "room": "room24",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room24_mix016",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   584,
+   652
+  ],
+  "seg_dur_s": 6.9,
+  "win_f": [
+   584,
+   633
+  ],
+  "win_t": [
+   58.4,
+   63.4
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 120.0,
+  "win_az_end": 120.0,
+  "win_az_mean": 120.0,
+  "win_el_mean": -40.0,
+  "source_id": "fold4_room24_mix016_s0",
+  "room": "room24",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix007",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   1551,
+   1618
+  ],
+  "seg_dur_s": 6.8,
+  "win_f": [
+   1568,
+   1617
+  ],
+  "win_t": [
+   156.8,
+   161.8
+  ],
+  "win_az_span": 9.0,
+  "win_az_start": 153.0,
+  "win_az_end": 150.0,
+  "win_az_mean": 154.4,
+  "win_el_mean": -20.0,
+  "source_id": "fold4_room15_mix007_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix002",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   1711,
+   1777
+  ],
+  "seg_dur_s": 6.7,
+  "win_f": [
+   1711,
+   1760
+  ],
+  "win_t": [
+   171.1,
+   176.1
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 40.0,
+  "win_az_end": 40.0,
+  "win_az_mean": 40.0,
+  "win_el_mean": -16.0,
+  "source_id": "fold4_room15_mix002_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix010",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   2965,
+   3027
+  ],
+  "seg_dur_s": 6.3,
+  "win_f": [
+   2965,
+   3014
+  ],
+  "win_t": [
+   296.5,
+   301.5
+  ],
+  "win_az_span": 1.0,
+  "win_az_start": 175.0,
+  "win_az_end": 175.0,
+  "win_az_mean": 175.0,
+  "win_el_mean": -21.0,
+  "source_id": "fold4_room15_mix010_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room24_mix014",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   411,
+   472
+  ],
+  "seg_dur_s": 6.2,
+  "win_f": [
+   411,
+   460
+  ],
+  "win_t": [
+   41.1,
+   46.1
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 45.0,
+  "win_az_end": 45.0,
+  "win_az_mean": 45.0,
+  "win_el_mean": -29.0,
+  "source_id": "fold4_room24_mix014_s0",
+  "room": "room24",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room16_mix012",
+  "split": "dev-test-tau",
+  "source": 3,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   717,
+   778
+  ],
+  "seg_dur_s": 6.2,
+  "win_f": [
+   717,
+   766
+  ],
+  "win_t": [
+   71.7,
+   76.7
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -73.0,
+  "win_az_end": -73.0,
+  "win_az_mean": -73.0,
+  "win_el_mean": -16.0,
+  "source_id": "fold4_room16_mix012_s3",
+  "room": "room16",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room23_mix006",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   6,
+   65
+  ],
+  "seg_dur_s": 6.0,
+  "win_f": [
+   6,
+   55
+  ],
+  "win_t": [
+   0.6,
+   5.6
+  ],
+  "win_az_span": 8.0,
+  "win_az_start": 16.0,
+  "win_az_end": 21.0,
+  "win_az_mean": 19.7,
+  "win_el_mean": -17.0,
+  "source_id": "fold4_room23_mix006_s0",
+  "room": "room23",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room10_mix004",
+  "split": "dev-test-tau",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   1370,
+   1429
+  ],
+  "seg_dur_s": 6.0,
+  "win_f": [
+   1370,
+   1419
+  ],
+  "win_t": [
+   137.0,
+   142.0
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -81.0,
+  "win_az_end": -81.0,
+  "win_az_mean": -81.0,
+  "win_el_mean": -30.0,
+  "source_id": "fold4_room10_mix004_s0",
+  "room": "room10",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room21_mix027",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   695,
+   754
+  ],
+  "seg_dur_s": 6.0,
+  "win_f": [
+   695,
+   744
+  ],
+  "win_t": [
+   69.5,
+   74.5
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 16.0,
+  "win_az_end": 16.0,
+  "win_az_mean": 16.0,
+  "win_el_mean": -34.0,
+  "source_id": "fold3_room21_mix027_s0",
+  "room": "room21",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room21_mix027",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   994,
+   1053
+  ],
+  "seg_dur_s": 6.0,
+  "win_f": [
+   999,
+   1048
+  ],
+  "win_t": [
+   99.9,
+   104.9
+  ],
+  "win_az_span": 4.0,
+  "win_az_start": 16.0,
+  "win_az_end": 15.0,
+  "win_az_mean": 16.6,
+  "win_el_mean": -34.2,
+  "source_id": "fold3_room21_mix027_s0",
+  "room": "room21",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room24_mix001",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   416,
+   474
+  ],
+  "seg_dur_s": 5.9,
+  "win_f": [
+   416,
+   465
+  ],
+  "win_t": [
+   41.6,
+   46.6
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -130.0,
+  "win_az_end": -130.0,
+  "win_az_mean": -130.0,
+  "win_el_mean": -20.0,
+  "source_id": "fold4_room24_mix001_s0",
+  "room": "room24",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room24_mix005",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   332,
+   390
+  ],
+  "seg_dur_s": 5.9,
+  "win_f": [
+   332,
+   381
+  ],
+  "win_t": [
+   33.2,
+   38.2
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -54.0,
+  "win_az_end": -54.0,
+  "win_az_mean": -54.0,
+  "win_el_mean": -46.0,
+  "source_id": "fold4_room24_mix005_s0",
+  "room": "room24",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room21_mix018",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   1125,
+   1183
+  ],
+  "seg_dur_s": 5.9,
+  "win_f": [
+   1125,
+   1174
+  ],
+  "win_t": [
+   112.5,
+   117.5
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -172.0,
+  "win_az_end": -172.0,
+  "win_az_mean": -172.0,
+  "win_el_mean": -33.0,
+  "source_id": "fold3_room21_mix018_s0",
+  "room": "room21",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix010",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   5013,
+   5070
+  ],
+  "seg_dur_s": 5.8,
+  "win_f": [
+   5013,
+   5062
+  ],
+  "win_t": [
+   501.3,
+   506.3
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 19.0,
+  "win_az_end": 19.0,
+  "win_az_mean": 19.0,
+  "win_el_mean": -26.7,
+  "source_id": "fold4_room15_mix010_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room21_mix021",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   1113,
+   1170
+  ],
+  "seg_dur_s": 5.8,
+  "win_f": [
+   1113,
+   1162
+  ],
+  "win_t": [
+   111.3,
+   116.3
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -126.0,
+  "win_az_end": -126.0,
+  "win_az_mean": -126.0,
+  "win_el_mean": -48.0,
+  "source_id": "fold3_room21_mix021_s0",
+  "room": "room21",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room21_mix027",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   305,
+   362
+  ],
+  "seg_dur_s": 5.8,
+  "win_f": [
+   308,
+   357
+  ],
+  "win_t": [
+   30.8,
+   35.8
+  ],
+  "win_az_span": 2.0,
+  "win_az_start": 16.0,
+  "win_az_end": 14.0,
+  "win_az_mean": 15.8,
+  "win_el_mean": -34.0,
+  "source_id": "fold3_room21_mix027_s0",
+  "room": "room21",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room21_mix027",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   543,
+   600
+  ],
+  "seg_dur_s": 5.8,
+  "win_f": [
+   543,
+   592
+  ],
+  "win_t": [
+   54.3,
+   59.3
+  ],
+  "win_az_span": 4.0,
+  "win_az_start": 16.0,
+  "win_az_end": 16.0,
+  "win_az_mean": 16.7,
+  "win_el_mean": -34.1,
+  "source_id": "fold3_room21_mix027_s0",
+  "room": "room21",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room21_mix027",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   225,
+   280
+  ],
+  "seg_dur_s": 5.6,
+  "win_f": [
+   225,
+   274
+  ],
+  "win_t": [
+   22.5,
+   27.5
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 16.0,
+  "win_az_end": 16.0,
+  "win_az_mean": 16.0,
+  "win_el_mean": -34.0,
+  "source_id": "fold3_room21_mix027_s0",
+  "room": "room21",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room24_mix016",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   366,
+   420
+  ],
+  "seg_dur_s": 5.5,
+  "win_f": [
+   366,
+   415
+  ],
+  "win_t": [
+   36.6,
+   41.6
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 120.0,
+  "win_az_end": 120.0,
+  "win_az_mean": 120.0,
+  "win_el_mean": -40.0,
+  "source_id": "fold4_room24_mix016_s0",
+  "room": "room24",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room10_mix002",
+  "split": "dev-test-tau",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   50,
+   104
+  ],
+  "seg_dur_s": 5.5,
+  "win_f": [
+   50,
+   99
+  ],
+  "win_t": [
+   5.0,
+   10.0
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -157.0,
+  "win_az_end": -157.0,
+  "win_az_mean": -157.0,
+  "win_el_mean": -30.0,
+  "source_id": "fold4_room10_mix002_s0",
+  "room": "room10",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room10_mix006",
+  "split": "dev-test-tau",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   1060,
+   1114
+  ],
+  "seg_dur_s": 5.5,
+  "win_f": [
+   1060,
+   1109
+  ],
+  "win_t": [
+   106.0,
+   111.0
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -74.0,
+  "win_az_end": -74.0,
+  "win_az_mean": -74.0,
+  "win_el_mean": 15.0,
+  "source_id": "fold4_room10_mix006_s0",
+  "room": "room10",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room21_mix027",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   78,
+   132
+  ],
+  "seg_dur_s": 5.5,
+  "win_f": [
+   78,
+   127
+  ],
+  "win_t": [
+   7.8,
+   12.8
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 16.0,
+  "win_az_end": 16.0,
+  "win_az_mean": 16.0,
+  "win_el_mean": -34.0,
+  "source_id": "fold3_room21_mix027_s0",
+  "room": "room21",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room21_mix028",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   877,
+   931
+  ],
+  "seg_dur_s": 5.5,
+  "win_f": [
+   877,
+   926
+  ],
+  "win_t": [
+   87.7,
+   92.7
+  ],
+  "win_az_span": 2.0,
+  "win_az_start": 10.0,
+  "win_az_end": 10.0,
+  "win_az_mean": 10.5,
+  "win_el_mean": -36.2,
+  "source_id": "fold3_room21_mix028_s0",
+  "room": "room21",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room23_mix006",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   993,
+   1046
+  ],
+  "seg_dur_s": 5.4,
+  "win_f": [
+   993,
+   1042
+  ],
+  "win_t": [
+   99.3,
+   104.3
+  ],
+  "win_az_span": 7.0,
+  "win_az_start": 18.0,
+  "win_az_end": 22.0,
+  "win_az_mean": 21.9,
+  "win_el_mean": -16.9,
+  "source_id": "fold4_room23_mix006_s0",
+  "room": "room23",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room23_mix009",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   596,
+   649
+  ],
+  "seg_dur_s": 5.4,
+  "win_f": [
+   596,
+   645
+  ],
+  "win_t": [
+   59.6,
+   64.6
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 122.0,
+  "win_az_end": 122.0,
+  "win_az_mean": 122.0,
+  "win_el_mean": -46.0,
+  "source_id": "fold4_room23_mix009_s0",
+  "room": "room23",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room24_mix005",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   616,
+   669
+  ],
+  "seg_dur_s": 5.4,
+  "win_f": [
+   616,
+   665
+  ],
+  "win_t": [
+   61.6,
+   66.6
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -54.0,
+  "win_az_end": -54.0,
+  "win_az_mean": -54.0,
+  "win_el_mean": -46.0,
+  "source_id": "fold4_room24_mix005_s0",
+  "room": "room24",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room24_mix016",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   261,
+   314
+  ],
+  "seg_dur_s": 5.4,
+  "win_f": [
+   261,
+   310
+  ],
+  "win_t": [
+   26.1,
+   31.1
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 120.0,
+  "win_az_end": 120.0,
+  "win_az_mean": 120.0,
+  "win_el_mean": -40.0,
+  "source_id": "fold4_room24_mix016_s0",
+  "room": "room24",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix010",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   3524,
+   3577
+  ],
+  "seg_dur_s": 5.4,
+  "win_f": [
+   3524,
+   3573
+  ],
+  "win_t": [
+   352.4,
+   357.4
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 176.0,
+  "win_az_end": 176.0,
+  "win_az_mean": 176.0,
+  "win_el_mean": -21.0,
+  "source_id": "fold4_room15_mix010_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room24_mix003",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   50,
+   101
+  ],
+  "seg_dur_s": 5.2,
+  "win_f": [
+   50,
+   99
+  ],
+  "win_t": [
+   5.0,
+   10.0
+  ],
+  "win_az_span": 1.0,
+  "win_az_start": 61.0,
+  "win_az_end": 62.0,
+  "win_az_mean": 61.2,
+  "win_el_mean": -26.7,
+  "source_id": "fold4_room24_mix003_s0",
+  "room": "room24",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room24_mix014",
+  "split": "dev-test-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   115,
+   165
+  ],
+  "seg_dur_s": 5.1,
+  "win_f": [
+   115,
+   164
+  ],
+  "win_t": [
+   11.5,
+   16.5
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 45.0,
+  "win_az_end": 45.0,
+  "win_az_mean": 45.0,
+  "win_el_mean": -29.0,
+  "source_id": "fold4_room24_mix014_s0",
+  "room": "room24",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room21_mix029",
+  "split": "dev-train-sony",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   1259,
+   1309
+  ],
+  "seg_dur_s": 5.1,
+  "win_f": [
+   1259,
+   1308
+  ],
+  "win_t": [
+   125.9,
+   130.9
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": 64.0,
+  "win_az_end": 64.0,
+  "win_az_mean": 64.0,
+  "win_el_mean": -30.0,
+  "source_id": "fold3_room21_mix029_s0",
+  "room": "room21",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room10_mix006",
+  "split": "dev-test-tau",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   850,
+   899
+  ],
+  "seg_dur_s": 5.0,
+  "win_f": [
+   850,
+   899
+  ],
+  "win_t": [
+   85.0,
+   90.0
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -74.0,
+  "win_az_end": -74.0,
+  "win_az_mean": -74.0,
+  "win_el_mean": 15.0,
+  "source_id": "fold4_room10_mix006_s0",
+  "room": "room10",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room15_mix003",
+  "split": "dev-test-tau",
+  "source": 1,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   1815,
+   1864
+  ],
+  "seg_dur_s": 5.0,
+  "win_f": [
+   1815,
+   1864
+  ],
+  "win_t": [
+   181.5,
+   186.5
+  ],
+  "win_az_span": 1.0,
+  "win_az_start": 160.0,
+  "win_az_end": 161.0,
+  "win_az_mean": 160.8,
+  "win_el_mean": -21.0,
+  "source_id": "fold4_room15_mix003_s1",
+  "room": "room15",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold4_room8_mix002",
+  "split": "dev-test-tau",
+  "source": 2,
+  "kind": "static",
+  "classes": [
+   9
+  ],
+  "class_names": [
+   "instrument"
+  ],
+  "seg_f": [
+   635,
+   684
+  ],
+  "seg_dur_s": 5.0,
+  "win_f": [
+   635,
+   684
+  ],
+  "win_t": [
+   63.5,
+   68.5
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -121.0,
+  "win_az_end": -121.0,
+  "win_az_mean": -121.0,
+  "win_el_mean": -27.0,
+  "source_id": "fold4_room8_mix002_s2",
+  "room": "room8",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room12_mix004",
+  "split": "dev-train-tau",
+  "source": 2,
+  "kind": "static",
+  "classes": [
+   5
+  ],
+  "class_names": [
+   "domestic"
+  ],
+  "seg_f": [
+   1232,
+   1281
+  ],
+  "seg_dur_s": 5.0,
+  "win_f": [
+   1232,
+   1281
+  ],
+  "win_t": [
+   123.2,
+   128.2
+  ],
+  "win_az_span": 8.0,
+  "win_az_start": 0.0,
+  "win_az_end": 8.0,
+  "win_az_mean": 4.5,
+  "win_el_mean": -30.2,
+  "source_id": "fold3_room12_mix004_s2",
+  "room": "room12",
+  "in_seed12": false
+ },
+ {
+  "clip": "fold3_room7_mix006",
+  "split": "dev-train-tau",
+  "source": 0,
+  "kind": "static",
+  "classes": [
+   8
+  ],
+  "class_names": [
+   "music"
+  ],
+  "seg_f": [
+   1385,
+   1434
+  ],
+  "seg_dur_s": 5.0,
+  "win_f": [
+   1385,
+   1434
+  ],
+  "win_t": [
+   138.5,
+   143.5
+  ],
+  "win_az_span": 0.0,
+  "win_az_start": -139.0,
+  "win_az_end": -139.0,
+  "win_az_mean": -139.0,
+  "win_el_mean": -28.0,
+  "source_id": "fold3_room7_mix006_s0",
+  "room": "room7",
+  "in_seed12": false
+ }
+]

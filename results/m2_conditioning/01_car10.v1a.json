@@ -1,0 +1,47 @@
+{
+  "clip": "01_car10",
+  "window_t0": 2.0,
+  "per_condition": {
+    "correct": {
+      "est_span_deg": 27.84,
+      "azmae": 26.431,
+      "corr": -0.1864,
+      "sign_flip": false,
+      "gt_span": 53.48
+    },
+    "reversed": {
+      "est_span_deg": 70.26,
+      "azmae": 29.989,
+      "corr": -0.0731,
+      "sign_flip": false,
+      "gt_span": 53.48
+    },
+    "static": {
+      "est_span_deg": 27.15,
+      "azmae": 28.311,
+      "corr": -0.0455,
+      "sign_flip": false,
+      "gt_span": 53.48
+    }
+  },
+  "between": {
+    "correct_vs_reversed": {
+      "rms_az_diff_deg": 32.06,
+      "median_abs_diff_deg": 7.64,
+      "between_corr": 0.0628,
+      "n": 99
+    },
+    "correct_vs_static": {
+      "rms_az_diff_deg": 22.71,
+      "median_abs_diff_deg": 7.99,
+      "between_corr": 0.0413,
+      "n": 99
+    },
+    "reversed_vs_static": {
+      "rms_az_diff_deg": 32.07,
+      "median_abs_diff_deg": 9.41,
+      "between_corr": 0.0201,
+      "n": 99
+    }
+  }
+}

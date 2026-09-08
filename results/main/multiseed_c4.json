@@ -1,0 +1,457 @@
+{
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "visage": {
+  "fold3_room12_mix003_574": {
+   "kind": "moving",
+   "source_id": "fold3_room12_mix003_s2",
+   "class_names": [
+    "domestic"
+   ],
+   "per_seed": {
+    "0": 106.26,
+    "1": 106.55,
+    "2": 107.64
+   },
+   "mean": 106.82,
+   "std": 0.73,
+   "min": 106.26,
+   "max": 107.64,
+   "n_seed": 3
+  },
+  "fold3_room21_mix020_480": {
+   "kind": "moving",
+   "source_id": "fold3_room21_mix020_s0",
+   "class_names": [
+    "domestic"
+   ],
+   "per_seed": {
+    "0": 72.63,
+    "1": 71.81,
+    "2": 69.11
+   },
+   "mean": 71.18,
+   "std": 1.84,
+   "min": 69.11,
+   "max": 72.63,
+   "n_seed": 3
+  },
+  "fold3_room22_mix008_383": {
+   "kind": "moving",
+   "source_id": "fold3_room22_mix008_s0",
+   "class_names": [
+    "domestic"
+   ],
+   "per_seed": {
+    "0": 77.16,
+    "1": 73.58,
+    "2": 67.37
+   },
+   "mean": 72.7,
+   "std": 4.95,
+   "min": 67.37,
+   "max": 77.16,
+   "n_seed": 3
+  },
+  "fold4_room15_mix004_1205": {
+   "kind": "moving",
+   "source_id": "fold4_room15_mix004_s1",
+   "class_names": [
+    "instrument"
+   ],
+   "per_seed": {
+    "0": 50.14,
+    "1": 41.85,
+    "2": 48.37
+   },
+   "mean": 46.79,
+   "std": 4.37,
+   "min": 41.85,
+   "max": 50.14,
+   "n_seed": 3
+  },
+  "fold4_room15_mix010_1306": {
+   "kind": "moving",
+   "source_id": "fold4_room15_mix010_s1",
+   "class_names": [
+    "instrument"
+   ],
+   "per_seed": {
+    "0": 150.87,
+    "1": 144.57,
+    "2": 147.16
+   },
+   "mean": 147.53,
+   "std": 3.17,
+   "min": 144.57,
+   "max": 150.87,
+   "n_seed": 3
+  },
+  "fold4_room23_mix011_452": {
+   "kind": "moving",
+   "source_id": "fold4_room23_mix011_s0",
+   "class_names": [
+    "domestic"
+   ],
+   "per_seed": {
+    "0": 100.24,
+    "1": 83.16,
+    "2": 59.98
+   },
+   "mean": 81.13,
+   "std": 20.21,
+   "min": 59.98,
+   "max": 100.24,
+   "n_seed": 3
+  },
+  "fold3_room22_mix007_738": {
+   "kind": "static",
+   "source_id": "fold3_room22_mix007_s0",
+   "class_names": [
+    "music"
+   ],
+   "per_seed": {
+    "0": 40.07,
+    "1": 51.91,
+    "2": 49.3
+   },
+   "mean": 47.09,
+   "std": 6.22,
+   "min": 40.07,
+   "max": 51.91,
+   "n_seed": 3
+  },
+  "fold4_room15_mix001_17": {
+   "kind": "static",
+   "source_id": "fold4_room15_mix001_s1",
+   "class_names": [
+    "instrument"
+   ],
+   "per_seed": {
+    "0": 62.99,
+    "1": 91.52,
+    "2": 116.76
+   },
+   "mean": 90.42,
+   "std": 26.9,
+   "min": 62.99,
+   "max": 116.76,
+   "n_seed": 3
+  },
+  "fold4_room15_mix003_1872": {
+   "kind": "static",
+   "source_id": "fold4_room15_mix003_s1",
+   "class_names": [
+    "instrument"
+   ],
+   "per_seed": {
+    "0": 165.52,
+    "1": 167.97,
+    "2": 167.72
+   },
+   "mean": 167.07,
+   "std": 1.35,
+   "min": 165.52,
+   "max": 167.97,
+   "n_seed": 3
+  },
+  "fold4_room23_mix010_73": {
+   "kind": "static",
+   "source_id": "fold4_room23_mix010_s0",
+   "class_names": [
+    "domestic"
+   ],
+   "per_seed": {
+    "0": 77.76,
+    "1": 69.39,
+    "2": 56.82
+   },
+   "mean": 67.99,
+   "std": 10.54,
+   "min": 56.82,
+   "max": 77.76,
+   "n_seed": 3
+  },
+  "fold3_room21_mix020_1073": {
+   "kind": "static",
+   "source_id": "fold3_room21_mix020_s0",
+   "class_names": [
+    "domestic"
+   ],
+   "per_seed": {
+    "0": 92.15,
+    "1": 136.32,
+    "2": 107.14
+   },
+   "mean": 111.87,
+   "std": 22.46,
+   "min": 92.15,
+   "max": 136.32,
+   "n_seed": 3
+  },
+  "fold3_room21_mix020_1163": {
+   "kind": "static",
+   "source_id": "fold3_room21_mix020_s0",
+   "class_names": [
+    "domestic"
+   ],
+   "per_seed": {
+    "0": 61.12,
+    "1": 87.87,
+    "2": 48.73
+   },
+   "mean": 65.91,
+   "std": 20.0,
+   "min": 48.73,
+   "max": 87.87,
+   "n_seed": 3
+  }
+ },
+ "omni": {
+  "fold3_room12_mix003_574": {
+   "kind": "moving",
+   "source_id": "fold3_room12_mix003_s2",
+   "class_names": [
+    "domestic"
+   ],
+   "per_seed": {
+    "0": 37.98,
+    "1": 101.66,
+    "2": 100.19
+   },
+   "mean": 79.94,
+   "std": 36.35,
+   "min": 37.98,
+   "max": 101.66,
+   "n_seed": 3
+  },
+  "fold3_room21_mix020_480": {
+   "kind": "moving",
+   "source_id": "fold3_room21_mix020_s0",
+   "class_names": [
+    "domestic"
+   ],
+   "per_seed": {
+    "0": 39.12,
+    "1": 42.03,
+    "2": 43.15
+   },
+   "mean": 41.43,
+   "std": 2.08,
+   "min": 39.12,
+   "max": 43.15,
+   "n_seed": 3
+  },
+  "fold3_room22_mix008_383": {
+   "kind": "moving",
+   "source_id": "fold3_room22_mix008_s0",
+   "class_names": [
+    "domestic"
+   ],
+   "per_seed": {
+    "0": 96.89,
+    "1": 85.05,
+    "2": 47.41
+   },
+   "mean": 76.45,
+   "std": 25.84,
+   "min": 47.41,
+   "max": 96.89,
+   "n_seed": 3
+  },
+  "fold4_room15_mix004_1205": {
+   "kind": "moving",
+   "source_id": "fold4_room15_mix004_s1",
+   "class_names": [
+    "instrument"
+   ],
+   "per_seed": {
+    "0": 50.99,
+    "1": 42.86,
+    "2": 89.05
+   },
+   "mean": 60.97,
+   "std": 24.66,
+   "min": 42.86,
+   "max": 89.05,
+   "n_seed": 3
+  },
+  "fold4_room15_mix010_1306": {
+   "kind": "moving",
+   "source_id": "fold4_room15_mix010_s1",
+   "class_names": [
+    "instrument"
+   ],
+   "per_seed": {
+    "0": 89.51,
+    "1": 67.06,
+    "2": 48.21
+   },
+   "mean": 68.26,
+   "std": 20.68,
+   "min": 48.21,
+   "max": 89.51,
+   "n_seed": 3
+  },
+  "fold4_room23_mix011_452": {
+   "kind": "moving",
+   "source_id": "fold4_room23_mix011_s0",
+   "class_names": [
+    "domestic"
+   ],
+   "per_seed": {
+    "0": 108.35,
+    "1": 91.19,
+    "2": 38.91
+   },
+   "mean": 79.48,
+   "std": 36.17,
+   "min": 38.91,
+   "max": 108.35,
+   "n_seed": 3
+  },
+  "fold3_room22_mix007_738": {
+   "kind": "static",
+   "source_id": "fold3_room22_mix007_s0",
+   "class_names": [
+    "music"
+   ],
+   "per_seed": {
+    "0": 87.0,
+    "1": 52.88,
+    "2": 63.09
+   },
+   "mean": 67.66,
+   "std": 17.51,
+   "min": 52.88,
+   "max": 87.0,
+   "n_seed": 3
+  },
+  "fold4_room15_mix001_17": {
+   "kind": "static",
+   "source_id": "fold4_room15_mix001_s1",
+   "class_names": [
+    "instrument"
+   ],
+   "per_seed": {
+    "0": 47.86,
+    "1": 48.15,
+    "2": 48.07
+   },
+   "mean": 48.03,
+   "std": 0.15,
+   "min": 47.86,
+   "max": 48.15,
+   "n_seed": 3
+  },
+  "fold4_room15_mix003_1872": {
+   "kind": "static",
+   "source_id": "fold4_room15_mix003_s1",
+   "class_names": [
+    "instrument"
+   ],
+   "per_seed": {
+    "0": 68.35,
+    "1": 83.84,
+    "2": 52.88
+   },
+   "mean": 68.36,
+   "std": 15.48,
+   "min": 52.88,
+   "max": 83.84,
+   "n_seed": 3
+  },
+  "fold4_room23_mix010_73": {
+   "kind": "static",
+   "source_id": "fold4_room23_mix010_s0",
+   "class_names": [
+    "domestic"
+   ],
+   "per_seed": {
+    "0": 105.56,
+    "1": 72.76,
+    "2": 53.73
+   },
+   "mean": 77.35,
+   "std": 26.22,
+   "min": 53.73,
+   "max": 105.56,
+   "n_seed": 3
+  },
+  "fold3_room21_mix020_1073": {
+   "kind": "static",
+   "source_id": "fold3_room21_mix020_s0",
+   "class_names": [
+    "domestic"
+   ],
+   "per_seed": {
+    "0": 75.37,
+    "1": 70.67,
+    "2": 71.22
+   },
+   "mean": 72.42,
+   "std": 2.57,
+   "min": 70.67,
+   "max": 75.37,
+   "n_seed": 3
+  },
+  "fold3_room21_mix020_1163": {
+   "kind": "static",
+   "source_id": "fold3_room21_mix020_s0",
+   "class_names": [
+    "domestic"
+   ],
+   "per_seed": {
+    "0": 58.57,
+    "1": 59.93,
+    "2": 60.58
+   },
+   "mean": 59.69,
+   "std": 1.03,
+   "min": 58.57,
+   "max": 60.58,
+   "n_seed": 3
+  }
+ },
+ "aggregate": {
+  "visage": {
+   "moving": {
+    "n_win": 6,
+    "win_mean": 87.69,
+    "win_std": 35.1,
+    "n_runs": 18,
+    "run_min": 41.85,
+    "run_max": 150.87
+   },
+   "static": {
+    "n_win": 6,
+    "win_mean": 91.73,
+    "win_std": 43.14,
+    "n_runs": 18,
+    "run_min": 40.07,
+    "run_max": 167.97
+   }
+  },
+  "omni": {
+   "moving": {
+    "n_win": 6,
+    "win_mean": 67.75,
+    "win_std": 14.84,
+    "n_runs": 18,
+    "run_min": 37.98,
+    "run_max": 108.35
+   },
+   "static": {
+    "n_win": 6,
+    "win_mean": 65.58,
+    "win_std": 10.39,
+    "n_runs": 18,
+    "run_min": 47.86,
+    "run_max": 105.56
+   }
+  }
+ }
+}
