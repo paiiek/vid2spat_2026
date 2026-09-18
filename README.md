@@ -6,7 +6,7 @@ Code, results and paper sources for
 > Optical-Mocap Ground Truth*, submitted to ICASSP 2027.
 > InnoCORE AI Meta-Scientist, KAIST / Department of Intelligence and Information, SNU.
 >
-> 📄 [`paper/main.pdf`](paper/main.pdf) · 🧾 [`MANIFEST.json`](MANIFEST.json) (SHA-256 per file)
+> Manuscript: [`paper/main.pdf`](paper/main.pdf). File-level hashes: [`MANIFEST.json`](MANIFEST.json).
 
 Two released video-to-spatial-audio generators, **ViSAGe** and **OmniAudio**, are scored against
 measured per-source direction of arrival from the optical mocap of **STARSS23** — ground truth no
@@ -19,11 +19,11 @@ where it is**, and neither tracks its motion.
 
 |  | finding |
 |---|---|
-| 📐 **Placement** | 40–90° from the true azimuth, **2.0–5.9×** the 15–20° per-frame floor real recordings hit |
-| 🔄 **Motion** | the decoded span stays near 132°/235° without tracking the source (ρ<sub>span</sub> = 0.25 / 0.10; real recordings reach 0.50) |
-| 🎯 **Not the readout** | an independently trained localiser finds the same error in the generated field |
-| 🧮 **Not the objective** | correcting placement lowers neither generator's own training loss; the exposed conditioning supplies at most a rotation |
-| 🔧 **Fixable after the fact** | re-encoding each generator's own content along a trajectory recovers placement **without retraining** |
+| **Placement** | 40–90° from the true azimuth, **2.0–5.9×** the 15–20° per-frame floor real recordings hit |
+| **Motion** | the decoded span stays near 132°/235° without tracking the source (ρ<sub>span</sub> = 0.25 / 0.10; real recordings reach 0.50) |
+| **Not the readout** | an independently trained localiser finds the same error in the generated field |
+| **Not the objective** | correcting placement lowers neither generator's own training loss; the exposed conditioning supplies at most a rotation |
+| **Fixable after the fact** | re-encoding each generator's own content along a trajectory recovers placement **without retraining** |
 
 <p align="center">
   <img src="paper/figures/fig1_two_panel.png" width="720"
