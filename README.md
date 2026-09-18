@@ -1,13 +1,13 @@
-# vid2spat_2026 — Why Video-to-Spatial-Audio Generators Mis-Place Sound
+# vid2spat_2026 — Measuring Source Direction in Video-to-Spatial-Audio Generation
 
 Code, results and paper sources for
 
-> **Seungryeol Paik**, *Why Video-to-Spatial-Audio Generators Mis-Place Sound: Optical-Mocap
-> Evidence That the Training Objective Does Not Reward Placement*, submitted to ICASSP 2027.
+> **Seungryeol Paik**, *Measuring Source Direction in Video-to-Spatial-Audio Generation with
+> Optical-Mocap Ground Truth*, submitted to ICASSP 2027.
 > InnoCORE AI Meta-Scientist, KAIST / Department of Intelligence and Information, SNU.
 
 Two released video-to-spatial-audio generators (ViSAGe, OmniAudio) are scored against measured
-per-source optical-mocap direction of arrival from STARSS23. Both mis-place the source by 40–70°
+per-source optical-mocap direction of arrival from STARSS23. Both mis-place the source by 40–90°
 and over-spin its motion; the failure is in the generated field, not the readout; the models' own
 training objectives do not prefer correct placement; and re-encoding the generator's own content
 along a visually predicted trajectory recovers placement without retraining.
@@ -75,7 +75,7 @@ This work was supported by the InnoCORE program of the Ministry of Science and I
 ```bibtex
 @inproceedings{paik2027vid2spat,
   author    = {Seungryeol Paik},
-  title     = {Why Video-to-Spatial-Audio Generators Mis-Place Sound: Optical-Mocap Evidence That the Training Objective Does Not Reward Placement},
+  title     = {Measuring Source Direction in Video-to-Spatial-Audio Generation with Optical-Mocap Ground Truth},
   booktitle = {submitted to IEEE ICASSP},
   year      = {2027}
 }

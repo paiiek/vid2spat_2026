@@ -1,277 +1,237 @@
 % ICASSP 2027 --- vid2spatial
-% Video-to-spatial-audio generators don't encode source direction.
+% Measuring Source Direction in Video-to-Spatial-Audio Generation with Optical-Mocap Ground Truth
 % Requires the standard ICASSP template files spconf.sty + IEEEbib.bst
 % (https://cmsworkshops.com/ICASSP2027/ -> Paper Kit). If unavailable, swap the
 % \documentclass line for {article} + {IEEEtran}; content is template-agnostic.
 %
-% DRAFT v2 (2026-08-07). B11 length cut applied: 8 physical pages -> 4+1 budget.
-% Every number traces to a spike VERDICT file (see planning/VID2SPATIAL_EXPERIMENTS_LEDGER.md).
-% The pre-cut 8-page draft is preserved verbatim at main_8page_backup.tex; material removed
-% here was compressed, not retracted. Numbers are unchanged from it EXCEPT the 2026-08-14/15
-% additions (identity propagation, speech 42.4->12.4; OmniAudio multi-seed), which postdate it.
-% refs.bib closed out 2026-08-01: all author lists completed and every arXiv ID/title verified
-% against the arXiv API. The perceptual localization test was dropped on 2026-08-01
-% (planning/RESCALE_2026-08-01.md sec.5) and revived on 2026-08-16 as Limitations track 1. It RAN
-% 2026-08-24..09-03 and its data is void: the run failed its own validity gate (listeners localised
-% the real recording no better than a diotic signal), traced to the first-order binaural decode --
-% perceptual_test/T1_RESULTS_2026-09-02.md. Do not quote its raw-vs-fix number. Stimuli were
-% re-rendered through a parametric decoder and the re-run is pre-registered in
-% perceptual_test/T1B_PREREG_2026-09-02.md. The re-run RAN 2026-09-02..09-07 (22 listeners, 19
-% scored): the positive control recovered (GT beats mono, p=4e-9) but every condition still lost to
-% the constant-answer bar and the oracle twin lost to the prediction again, so the pre-registered
-% gate failed a second time -- perceptual_test/T1B_RESULTS_2026-09-07.md. Outcome D of
-% planning/T1_DISPLACEMENT_PLAN_2026-08-20.md: the page does not move. Do not quote either run's
-% raw-vs-fix number.
+% Every number traces to a spike VERDICT file in the project's experiment ledger.
+% The pre-registered binaural listening test failed its own validity gate twice; it is reported as
+% such in Sec. 7.2 and no raw-vs-fix perceptual number is quoted anywhere.
+% JOINT REVISION 2026-09-14: restructured to measure -> locate -> diagnose -> re-encode -> discuss.
+% Pre-revision text frozen at main_orig_2026-09-14.tex; every removed or moved number is logged in
+% CUT_LOG.md. Numbers are unchanged except where CUT_LOG records a recomputation.
 
 \documentclass{article}
-\usepackage{spconf,amsmath,amssymb,graphicx,booktabs,multirow}
+\usepackage{spconf,amsmath,amssymb,graphicx,booktabs,multirow,array}
+\usepackage[hidelinks]{hyperref}   % clickable refs/cites; kit Template.tex loads hyperref too
+\hypersetup{pdftitle={Measuring Source Direction in Video-to-Spatial-Audio Generation with Optical-Mocap Ground Truth},pdfauthor={Seungryeol Paik}}
 % --- fallback if spconf.sty is absent: comment the line above, uncomment below ---
 % \documentclass[10pt,conference]{IEEEtran}\usepackage{amsmath,amssymb,graphicx,booktabs,multirow}
 % \newcommand{\name}[1]{#1}\newcommand{\address}[1]{}
 
+% Shared compressed subsection (identical in all three ICASSP 2027 papers).
+\makeatletter\renewcommand\subsection{\@startsection{subsection}{2}{\z@}{-3pt plus 1pt}{1pt}{\normalfont\normalsize\bfseries}}\makeatother
+
+\raggedbottom % as hoa_v2: spconf's \flushbottom stretches paragraph gaps
 \def\deg{$^\circ$}
-\def\x{$\times$}
 
 % Float spacing only -- margins, font size and column geometry are the template's, untouched.
-\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
-\setlength{\intextsep}{8pt plus 2pt minus 2pt}
-\setlength{\abovecaptionskip}{4pt}
+% Shared preamble of all three ICASSP 2027 papers (ROUND4_PLAN.md, B7).
+\setlength{\textfloatsep}{6pt plus 2pt minus 2pt}
+\setlength{\floatsep}{6pt plus 2pt minus 2pt}
+\setlength{\dblfloatsep}{6pt plus 2pt minus 2pt}
+\setlength{\intextsep}{6pt plus 2pt minus 2pt}
+\setlength{\abovecaptionskip}{3pt}
+\setlength{\belowcaptionskip}{2pt}
+\makeatletter
+\long\def\@makecaption#1#2{\vskip\smallskipamount
+ \setbox\@tempboxa\hbox{#1. #2}%
+ \ifdim \wd\@tempboxa >\hsize #1. #2\par \else
+ \hbox to\hsize{\hfil\box\@tempboxa\hfil}\fi\vskip\belowcaptionskip}
+\makeatother
 
-\title{Why Video-to-Spatial-Audio Generators Mis-Place Sound:\\
-Optical-Mocap Evidence That the Training Objective Does Not Reward Placement}
+\title{Measuring Source Direction in Video-to-Spatial-Audio Generation\\
+with Optical-Mocap Ground Truth}
 
-\name{Seungryeol Paik\(^{1,2}\)\thanks{This work was supported by the InnoCORE program of the Ministry of Science and ICT (AI Meta-Scientist, N10260110).}}
-\address{\(^1\)InnoCORE AI Meta-Scientist, Korea Advanced Institute of Science and Technology (KAIST)\\
+\name{Seungryeol Paik\(^{1,2}\)}
+\address{\(^1\)KAIST InnoCORE AI Meta-Scientist, Korea Advanced Institute of Science and Technology (KAIST)\\
 \(^2\)Department of Intelligence and Information, Seoul National University (SNU)}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-We evaluate, to our knowledge for the first time, pretrained video-to-spatial-audio (V2SA)
-generators against measured per-frame, per-source direction of arrival from STARSS23 optical mocap,
-and diagnose why they mis-place sound. With every exposed conditioning input supplied, including ViSAGe's camera-direction vector, ViSAGe and OmniAudio place the source 40--70\deg{} from its
-true azimuth (per-source means), two to five times the per-frame reverberation floor, and over-spin its motion by up to six times. The
-error persists under a trained SELD decoder (within 5\deg{} of ours on all 156 windows) and under a diffuseness analysis, so it is in the generated field,
-not in our readout. The error is consistent with an objective that does not reward placement:
-correcting it earns no lower loss under the models' own training objectives, and a generator given
-a uniform, position-free conditioning map places sources no worse, to within $\pm$12\deg{} at $n{=}38$, than one told where the source
-is. Re-encoding the generator's own content along the measured trajectory places it at 0.4\deg;
-along a trajectory read from an off-the-shelf detector in the full equirect frame, with no mocap at any stage, at 17.1\deg{} clip-clustered median on non-speech movers.
-What then limits placement is attribution, not geometry: the correct object is already among the
-detector's candidates in 96\% of frames, so the remaining error is a ranking problem.
+We measure where two released video-to-spatial-audio generators, ViSAGe and OmniAudio, place sound in azimuth against per-source
+direction of arrival from STARSS23 optical mocap. With all exposed inputs supplied, they place it 40--90\deg{} from its true azimuth (per source; 156 windows),
+$2.0$--$5.9\times$ the $15$--$20$\deg{} per-frame floor on real recordings; an independently trained
+localiser locates the error in the generated field. On 41 mover
+windows the decoded span stays near 132\deg{}/235\deg{} without detectably tracking motion ($\rho_{\mathrm{span}}{=}0.25$/$0.10$);
+the real recordings' span does ($\rho_{\mathrm{span}}{=}0.50$). Correcting placement lowers neither generator's training objective, and the exposed conditioning supplies at most a rotation. Re-encoding their own content along a trajectory recovers
+placement without retraining; with a mocap-free detector trajectory it reaches
+10.7\deg/11.3\deg{} median under Grounding-DINO (41 movers) but degrades to 56/54\deg{} under a second detector; the residual is largely visual attribution: the correct object is among the candidates in 96\% of frames.
 \end{abstract}
 
 \begin{keywords}
-spatial audio, Ambisonics, video-to-audio generation, source localization, evaluation
+Spatial audio, Ambisonics, Video-to-spatial-audio generation, Direction of arrival, Objective evaluation.
 \end{keywords}
 
 \section{Introduction}
 \label{sec:intro}
-Recent V2SA generators, ViSAGe~\cite{visage}, OmniAudio~\cite{omniaudio} and
-See2Sound~\cite{see2sound}, claim viewpoint-adaptive, directional placement of sound. Existing
-benchmarks (SAVGBench~\cite{savgbench}) measure only static or global alignment, so a system can
-pass them while its spatial image never moves with the object. We show on real optical-mocap ground truth that the deployed V2SA systems we test, both end-to-end generators and
-an explicit per-source pipeline, do not place sound at the source position, whereas predicting the
-DoA trajectory as a parameter places it accurately with no retraining (Fig.~\ref{fig:killer}). Contributions:
-(i)~a diagnosis of why the failure survives training: the objective does not reward
-placement, absolute world azimuth is only partially reachable from the exposed conditioning, and visual
-attribution fails wherever the sounding object must be found;
-(ii)~the trajectory-fidelity benchmark that makes it measurable, on real per-source mocap
-DoA rather than the pseudo-GT (Swan\-Sphere~\cite{swansphere}) or the SELD proxies concurrent work ranks on; (iii)~an existence proof that placement is a low-dimensional parameter: re-encoding the generator's own content along a predicted DoA cuts AzMAE $3$--$11\times$
-($>$100$\times$ with an oracle); and (iv)~a localisation of what is then left: ${\sim}88\%$ of the mean residual is visual attribution, not geometry, and it is a ranking failure, since the correct object is already among the detector's candidates in $96\%$ of frames; what remains is deciding which of them is sounding.
+Spatial audio for 360\deg{} and virtual-reality (VR) video must put each sound where its source is, since the viewer
+can turn toward it. Video-to-spatial-audio (V2SA) generators produce such tracks from video alone:
+ViSAGe~\cite{visage}, OmniAudio~\cite{omniaudio} and See2Sound~\cite{see2sound} claim directional
+placement of sound. Whether they achieve it has not been measured per source. Existing benchmarks
+(SAVGBench~\cite{savgbench}) measure only global alignment, which a static spatial image can pass;
+generator evaluations otherwise score direction of arrival (DoA) from the reference audio itself (pseudo ground truth, GT)~\cite{swansphere}.
+We therefore measure placement against ground truth that no audio estimator produced: the optical-mocap
+per-source DoA of STARSS23~\cite{starss23}, whose real recordings of the
+same scenes also show what a decoder recovers from a real field.
 
+To our knowledge, this is the first geometric evaluation of released V2SA generators against real
+per-source optical-mocap DoA (Fig.~\ref{fig:doa}). We first measure placement and motion, and find both generators 40--90\deg{} from the true azimuth without detectably tracking it. We then locate the error in the generated field and ask why neither training nor conditioning catches it: on this corpus, neither the checkpoints' own training objectives nor their exposed conditioning enforce correct placement. Finally, we impose placement after generation by re-encoding each generator's
+own content along a trajectory, showing direction separable from content. With a mocap-free
+Grounding-DINO trajectory the residual is mostly visual attribution; the re-encoding is a bound, not a system.
+
+\vspace{-8pt}
 \section{Related Work}
 \label{sec:related}
-\noindent\textbf{V2SA generators.} ViSAGe~\cite{visage,visage_ijcv} autoregressively decodes FOA via DAC tokens;
+\subsection{Video-to-Spatial-Audio Generation}
+ViSAGe~\cite{visage} autoregressively decodes first-order ambisonics (FOA) with neural audio codec tokens;
 OmniAudio~\cite{omniaudio} is a dual-branch (panoramic and perspective) latent flow-matching model; See2Sound~\cite{see2sound} places
-per-source audio from image regions. Concurrent work shares the symptom without a
-mechanism. SwanSphere~\cite{swansphere} ranks generators on DoA estimated from the reference audio (pseudo-GT),
-DynFOA~\cite{dynfoa} trains a conditional 360$\to$FOA diffusion decoder for a 26.3\% DoA gain, and
-others add a visual-guided spatialization module for binaural output~\cite{spatialv2a}. All take correct
-placement as given, none with public weights at submission time, so the two field generators we
-evaluate are the deployable population. Sonic4D~\cite{sonic4d} discards the
-spatial generator entirely (mono in, no diagnosis), so it is a baseline: we measure 21.4\deg{} on its own in-distribution crop, where it reports 18.6\deg, and
-${\sim}80$\deg{} on native-360 equirect, out-of-distribution for its perspective-frame grounding model, GroundingGPT. The
-field generators have no such excuse, and reproduce their signature on ordinary perspective video (\S\ref{sec:breadth}).
+per-source audio from image regions. SwanSphere~\cite{swansphere} is scored on DoA estimated from its own reference audio (pseudo-GT),
+DynFOA~\cite{dynfoa} trains a conditional 360$\to$FOA diffusion decoder, and
+others train new conditioned generators, binaural from video~\cite{spatialv2a,visaudio,foleyspace} or stereo/FOA from explicit spatial or text conditioning~\cite{physwave,bewo,immersediffusion}. None of the works in the previous sentence had public weights at submission (September 2026), so our released-checkpoint evaluation covers ViSAGe and OmniAudio; ViSAGe's journal extension~\cite{visage_ijcv} trains on more data, and we evaluate the released ICLR checkpoint.
+Earlier work factorises generation and placement: Morgado et al.~\cite{morgado} place separated sources on the sphere and Text2Move~\cite{text2move} predicts trajectories from text. Sonic4D~\cite{sonic4d} pairs a mono generator with explicit grounding.
 
-\noindent\textbf{Content--placement factorization is not new; the evidence for it is.}
-Morgado et al.~\cite{morgado} place separated sources on the viewing sphere, and a
-trajectory can be predicted from text alone (Text2Move~\cite{text2move}). Working systems built this way support our
-position; what has never been supplied is measured evidence for why end-to-end field generation
-fails to learn placement.
+\subsection{Evaluating Spatial Placement}
+SAVGBench's Spatial AV-Align~\cite{savgbench} is a coarse global
+hit-rate with a fixed horizontal margin ($\pm$20\deg{} in our rebuild), elevation ignored, and
+bounded to person-class boxes in a perspective crop. It cannot resolve the per-frame trajectory (our rebuild scores raw ViSAGe 0.045 / OmniAudio 0.155, below their own baselines).
+Resolving it needs measured per-source ground truth: STARSS23~\cite{starss23} is, to our knowledge, the only real per-source optical-mocap moving-source corpus; MRSAudio~\cite{mrsaudio} carries motion trajectories and is a candidate second.
 
-\noindent\textbf{Benchmarks.} SAVGBench's Spatial AV-Align~\cite{savgbench} is a coarse global
-hit-rate with a fixed horizontal margin ($\pm$20\deg{} in our faithful rebuild), elevation ignored, and
-bounded to person-class boxes in a perspective crop. It
-flags that a generator is mis-placed but cannot resolve the per-frame trajectory; this is not a leniency claim, since a faithful rebuild scores raw ViSAGe 0.045 / OmniAudio 0.155, below their own
-baselines. We use the standard active-intensity-vector FOA DoA~\cite{dirac}.
-STARSS23~\cite{starss23} is, to our knowledge, the only real per-source optical-mocap moving-source corpus (MRSAudio~\cite{mrsaudio}, with motion trajectories, a candidate second).
-
-\section{Benchmark and Metrics}
-\label{sec:bench}
-\noindent\textbf{Corpus and scope.} From STARSS23 real FOA, optical-mocap per-source DoA and 360\deg{}
-video we inventoried 3{,}581 single-active-source segments. Scope is fixed once (Table~\ref{tab:subsets}): 156 windows, exhaustive over the video-available subset, 5~s each (ViSAGe's 20 CLIP frames at 4~fps), classes music/instrument/domestic; speech enters in \S\ref{sec:fix}. Movers are also reported per source.
+\vspace{-8pt}
+\section{Evaluation}
+\label{sec:eval}
+\noindent\textbf{Corpus and ground truth.} From STARSS23 real FOA, optical-mocap per-source DoA and 360\deg{}
+video we inventoried 3{,}581 single-active-source segments. Scope is fixed in advance (Table~\ref{tab:subsets}): 156 windows, exhaustive over the video-available subset, 5\,s each (ViSAGe's 20 CLIP frames at 4\,fps), classes music/instrument/domestic; speech enters only among movers. We score against the measured mocap metadata (OptiTrack Flex~13 with the Eigenmike em32, AmbiX FOA, labels human-confirmed), not the SAM2 track that feeds our re-encoding.
 
 \begin{table}[t]
-\centering\scriptsize\setlength{\tabcolsep}{3pt}
-\caption{Every evaluation set, its size and what it supports.}
+\centering\small\setlength{\tabcolsep}{2.5pt}
+\caption{Main evaluation sets, their sizes and what they support; further mover subsets are named where they are used.}
 \label{tab:subsets}
-\begin{tabular}{@{}lrrp{4.25cm}@{}}
+\begin{tabular}{@{}lrr>{\raggedright\arraybackslash}p{3.55cm}@{}}
 \toprule
-set & win. & src. & used for \\
+\textbf{set} & \textbf{win.} & \textbf{src.} & \textbf{used for} \\
 \midrule
-main (Table~\ref{tab:main_scaled}) & 156 & 67 & headline; 15 moving / 141 static, 13 rooms \\
-\quad moving subset & 15 & 8 & over-spin, Fig.~\ref{fig:killer}, per-source CIs \\
-diagnosis subset & 12 & 11 & See2Sound, loss proxies (\S\ref{sec:diag}) \\
-detector arms & 13 & 7 & 13 of the 15 movers (\S\ref{sec:fix}) \\
-all movers, $\ge$30\deg{} span & 43 & 29 & mocap-free arm; 41 scored by both generators (\S\ref{sec:concl}) \\
-speech movers & 8 & -- & attribution probe (\S\ref{sec:fix}) \\
-LaSOT & 38 & -- & uniform-map control, bbox pseudo-GT (\S\ref{sec:breadth}) \\
+main (Table~\ref{tab:main_scaled}A) & 156 & 67 & placement; 15 mov./141 stat., 13 rooms \\
+movers, $\ge$30\deg{} (Table~\ref{tab:main_scaled}B) & 43 & 29 & motion; 41 scored by both \\
+\quad of which continuous & 15 & 8 & per-source intervals; 13 in Sec.~\ref{sec:oracle} \\
+diagnosis subset & 12 & 11 & content metrics, See2Sound (Sec.~\ref{sec:diag}) \\
+LaSOT & 38 & -- & uniform-map control (Sec.~\ref{sec:cond}) \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-\noindent\textbf{Ground truth is tracker-independent.} We score against the mocap metadata, not the SAM2 track that feeds our re-steer; this de-circularizes the evaluation. STARSS23's
-per-source DoA is measured, not estimated from audio: OptiTrack Flex~13 mocap centred on the
-microphone (Eigenmike em32, converted to SN3D/AmbiX FOA), labels human-confirmed on our 100~ms grid. STARSS23 states no angular label accuracy, so our decoder-vs-mocap agreement
-is the operative bound. Decoding real STARSS23 FOA recovers mocap azimuth to
-3.7\deg{} median, around a $\sim$15--20\deg{} per-frame reverberation
-spread that the median absorbs; we quote the per-frame figure as the conservative floor. Raw
-generator error (40--70\deg) sits $2$--$5\times$ above that floor, outside GT uncertainty, not decoder noise. ViSAGe sees a 110\deg{} crop pointed at the source and the camera-direction vector its training data carries, which we set to the crop yaw, the window's mean mocap azimuth and so the oracle value of that input; left at ``forward'' as in its released demo, its error doubles to 95\deg{} (Mechanism~2). The AmbiX ACN order was confirmed by a $24{\times}8$ perm/sign
-search.
+\noindent\textbf{Generators, inputs and re-encoded variants.} ViSAGe sees a 110\deg{} crop pointed at the source and the camera-direction vector its training data carries, which we set to the crop yaw, i.e.\ the oracle value of that input (channel order verified by a $24{\times}8$ perm/sign search). OmniAudio's released FOA is documented as $[W,X,Y,Z]$; we map it to the
+decoder's AmbiX order once and use that mapping everywhere (a known-azimuth encode recovers eight
+test angles exactly under it and is $90$\deg{} off otherwise; a per-window best-of-two ordering, a lower bound under any fixed ordering, leaves 70.2/61.4\deg{} (A) and 67.9/63.5\deg{} (B)). Re-encoded variants
+keep the generator's own omni/timbre content ($W$) and synthesise FOA by first-order plane-wave encoding~\cite{dirac} along a world DoA
+trajectory (Sec.~\ref{sec:fix}): \emph{oracle}, the mocap DoA; \emph{predicted}, a SAM2~\cite{sam2} vision track, mocap-seeded on frame~0 and mocap-pointed for the crop, so not mocap-free; \emph{det.}, a Grounding-DINO~\cite{groundingdino} detector-only equirect trajectory; and a wrong-azimuth control re-encoded at a random offset $\ge$60\deg.
 
-\noindent\textbf{Metric.} Native intensity-vector DoA; energy-weighted AzMAE($t$), sign-resolved
-tracking correlation $r$, and robust az-span with span-compression ($>$1 = over-spin). Azimuth only: the median per-window elevation span (${\sim}0.5$\deg) is below the decoder's 13.7\deg{} elevation floor.
+\noindent\textbf{Metrics and floors.} DoA is the standard active intensity vector of FOA~\cite{dirac,jarrett}. We score azimuth mean absolute error, AzMAE($t$), and per-frame tracking correlation $r$, both over frames at or above the window-median energy; and a 5--95th-percentile circular az-span with the span ratio (decoded span $\div$ true span; $>$1 means exaggerated motion) and the between-window span correlation $\rho_{\mathrm{span}}$. We score azimuth only, as the median per-window elevation span (${\sim}0.5$\deg) is below the decoder's 13.7\deg{} elevation floor. Decoding real STARSS23 FOA puts the single-point energy-weighted azimuth within 3.7\deg{} median on the 6 static windows, but the per-frame spread is $\sim$15--20\deg; we take that spread as the floor. On the intermittent, reverberant mover windows the floor is higher still (Table~\ref{tab:main_scaled}B), and the mover claims are read against it. Confidence intervals (CIs) are 95\% percentile bootstraps ($B{=}10^4$), cluster-resampled over sources or clips where stated.
 
+{\small \noindent\textbf{Reproducibility.} DoA sums the active intensity vector over short-time Fourier transform (STFT) bins from 150\,Hz to 6\,kHz (100\,ms window, 50\% overlap). The detector arm is grounding-dino-tiny, class prompts, score threshold 0.20, top-1 at 5\,fps, and the second detector runs the same protocol. OmniAudio's $[W,X,Y,Z]$ maps to AmbiX order $[W,Y,Z,X]$ with no sign flip, fixed on synthetic known-azimuth signals. Code, the window manifest and the per-window scores are at \url{github.com/paiiek/vid2spat_2026}.\par}
+
+\vspace{-8pt}
 \section{Results}
 \label{sec:results}
-Table~\ref{tab:main_scaled} is the main result. Both generators mis-place the source by
-$\approx$40--70\deg{} (per-source means; per-window 42--70\deg), for moving and static sources
-alike, and over-spin the azimuth: ViSAGe $2.96\times$ (source-clustered 95\% CI $[1.98,4.03]$, 12/15 windows above 1), OmniAudio $5.96\times$ ($[4.32,7.70]$, 14/15) the true angular
-span on movers. The raw tracking correlation is therefore the sign-maximised $|r|$ of an over-spinning signal, not genuine tracking. The best single constant azimuth for this corpus scores 79.4\deg{} (66.6\deg{} on movers) and uniform-random
-90.6\deg. ViSAGe clears that fixed direction; OmniAudio clears it on static sources
-(61.4\deg) but not on movers (70.2\deg). Seeds: on a 12-window subset ViSAGe averages 47.6\deg$\pm$5.9 over 5 seeds (48.2/47.0\deg{} moving/static), and a 3-seed check
-covers OmniAudio (67.8/65.6\deg{} moving/static, most favourable run 38.0\deg).
+\subsection{Placement Accuracy}
+\label{sec:placement}
+Neither generator places the source at its true azimuth. On block A of Table~\ref{tab:main_scaled}, both miss it by
+$\approx$40--90\deg{} (per-source means), for moving and static sources
+alike; the raw error exceeds the per-frame floor by $2.0$--$5.9\times$, outside GT uncertainty. Against the best constant azimuth per stratum and uniform random (Table~\ref{tab:main_scaled}), ViSAGe beats the fixed direction; OmniAudio loses to it in both strata and to uniform random on movers. These raw numbers presume a known source direction: a fixed forward crop scores raw ViSAGe at 87.5\deg/84.1\deg, a full-frame Grounding-DINO crop at 87.3\deg/65.4\deg{} (mov./stat.). Seeds: ViSAGe 47.6\deg$\pm$5.9 over 5 seeds (12 windows), OmniAudio 86.4/83.0\deg{} over 3; the tabled seed~0 is the lowest, so Table~\ref{tab:main_scaled} understates ViSAGe by ${\sim}5$\deg. The error is also not one global rotation. The best single world rotation per model, grid-searched over 156 windows, leaves most of it (ViSAGe 45.6$\to$45.5, OmniAudio 87.5$\to$81.7).
 
 \input{results_table_compact.tex}
 
+\subsection{Motion}
+\label{sec:motion}
+Neither generator detectably tracks motion. Block B widens the mover claim to all 41 crop-feasible windows both models scored, adding intermittent speech and footsteps. Across windows, the real decoded span tracks the true span ($\rho_{\mathrm{span}}{=}0.50$ $[0.27,0.68]$, $n{=}41$); neither generator's does detectably (0.25 $[-0.04,0.49]$; $0.10$ $[-0.23,0.43]$); we do not compare the two generators on this statistic. Their decoded span stays near 132\deg{}/235\deg{} against a median 49\deg{} of true motion (Fig.~\ref{fig:doa}b). In Fig.~\ref{fig:doa}a (a domestic source chosen for clarity), GT sweeps $-120\to-66$\deg, raw ViSAGe/OmniAudio decode $2.9$/$3.9\times$ that span, and the predicted re-encoding tracks it (AzMAE 9\deg, $r$ 0.99). OmniAudio sits well above that mover floor ($+55.2$\deg{} paired, 95\% CI $[+43.6,+67.2]$) while ViSAGe does not ($+6.9$\deg{} $[-3.9,+18.0]$); the magnitude claim rests on block~A.
+
 \begin{figure}[t]
 \centering
-\includegraphics[width=0.90\linewidth]{figures/fig_killer_doa_vs_time.png}
-\caption{DoA vs time for a moving domestic source (STARSS23 \texttt{fold4\_room24\_mix012\_445}). GT sweeps
-$-120\to-66$\deg; the re-steer tracks it (AzMAE 9\deg, $r$ 0.99, this clip) while raw ViSAGe and OmniAudio over-spin
-($2.9$/$3.9\times$ the GT span). The generators do not place the source; the re-steer does.}
-\label{fig:killer}
+\includegraphics[width=0.9\linewidth]{figures/fig1_two_panel.png}
+\caption{(a) DoA over time for one moving source: ground truth, raw generators and re-encoding. (b) Decoded vs true azimuth span on the 41 mover windows; dotted lines mark each series' median and the labels above the panel give its $\rho_{\mathrm{span}}$.}
+\label{fig:doa}
 \end{figure}
 
-\section{Diagnosis}
-\label{sec:diag}
-\noindent\textbf{Prerequisite: the error is in the field, not the readout.} A trained SELD network (PSELDnet) re-decoding the same raw FOA on all 156 windows agrees with our decoder within 5\deg{} for both models (ViSAGe 50.3\deg{} vs 45.6\deg, OmniAudio 59.2\deg{} vs 62.3\deg), although it is the coarser instrument here (30--38\deg{} on real STARSS23 FOA against our 3.7\deg). By
+\subsection{Where the Error Lies}
+\label{sec:locate}
+An independently trained localisation network (PSELDNets~\cite{pseldnets}) re-decoding the same raw FOA on all 156 windows agrees with our decoder within 5\deg{} (ViSAGe 50.3\deg, OmniAudio 84.9\deg), from a coarser floor of its own (30--38\deg{} mean on real FOA). By
 DirAC diffuseness~\cite{dirac} $\Psi$, generated FOA is as coherent as the real recordings (ViSAGe
-$0.49\approx$ real 0.51; OmniAudio 0.30 is more directional; $n{=}156$), on which the same decoder reaches 3.7\deg. ViSAGe's error falls with coherence ($\mathrm{corr}(\Psi,\text{AzMAE}){=}{+}0.41$), yet its most coherent third ($\Psi{\approx}0.27$) still sits at 26.6\deg, seven times the real-field floor; OmniAudio's error is independent of $\Psi$ (corr $0.08$; most coherent third 60.0\deg).
+$0.49\approx$ real 0.51; OmniAudio 0.30 is more directional; $n{=}156$). The error is not explained by our decoder alone; we next ask why the generators' own signals do not correct it.
 
-\noindent\textbf{Mechanism 1: the objective does not reward placement.} Our re-steer holds the generator's own $W$ fixed, isolating placement but making an omni-only metric placement-invariant by construction, so we begin with a result independent of that invariance. A magnitude-STFT over all four FOA channels is 12.7\% lower for the mis-placed raw
-output than for the 56\deg-corrected one, dominated by content mismatch and front--back ambiguity.
+\vspace{-8pt}
+\section{Why the Error Persists}
+\label{sec:diag}
+\subsection{Content Metrics and Training Objectives}
+\label{sec:objectives}
+The content metrics in use are insensitive to placement. Correcting placement by $\sim$56\deg{} (raw$\to$oracle, AzMAE $56.2\to0.3$\deg{} on the 12-window diagnosis subset) leaves
+multi-resolution STFT and log-mel against real STARSS23 GT FOA unchanged to four significant figures, because the correction moves the directional channels far more than the omnidirectional content these metrics read ($1088\times$/$2259\times$ per-clip median, $n{=}12$); and it moves set-level Fr\'echet audio distance (FAD)~\cite{fad} under four embeddings by under 0.5\% (156 windows).
 
-Correcting placement by $\sim$56\deg{} (raw$\to$oracle, AzMAE $56.2\to0.3$\deg{} pooled over both models on the 12-window diagnosis subset) leaves
-multi-resolution STFT and log-mel unchanged to five significant figures against real STARSS23 GT
-FOA, at 0.0\%, both variants scored against that GT, not each other. Set-level
-FAD agrees under four embeddings (VGGish/PANN/CLAP/AST, $\leq$0.5\%); $n{=}312$ model$\times$window. Those same embeddings see content clearly (raw-vs-GT FAD
-$4.9$/$59$/$0.7$/$93$), so the blindness is to placement, not a dead metric. Placement lives
-in the channels these metrics ignore: directional-vs-omni sensitivity is $737\times$ (ViSAGe) / $2669\times$ (OmniAudio), per-clip medians $937\times$/$2259\times$.
+The training objectives are insensitive too. We ran the same raw-vs-oracle comparison ($n{=}156$) on ViSAGe's codec reconstruction distance (the component of its token objective that placement can move; the cross-entropy against its own logits is self-confounded) and OmniAudio's latent flow-matching velocity mean-squared error (its released objective). Their targets move with placement, by $\sim$98\% and $\sim$126\% of their own scale, yet correcting placement does not lower them. On OmniAudio the oracle is lower-loss in $80/156$ windows ($p{=}0.81$), with loss ratio $1.03\times$ (95\% CI
+$[0.89,1.19]$). On ViSAGe the codec distance is higher for the corrected variant in
+$143/156$ ($+4.5\%$, 95\% CI $[+3.6,+5.3]$), and higher by an indistinguishable amount, $+5.0\%$ $[+4.2,+5.8]$, for the wrong-azimuth control. Both re-encoded variants pay the same penalty, so the cost comes from re-encoding rather than placement. Kamath et al.~\cite{kamath_sensitivity} concurrently report the same insensitivity on synthetic sweeps. Since the objectives do not reward placement, we ask whether the conditioning enforces it.
 
-\noindent\textbf{Not a proxy-loss artefact: we instrument the real training objectives.} We re-ran the identical raw-vs-oracle comparison on ViSAGe's per-channel DAC-RVQ token cross-entropy
-(9 RVQ $\times$ 4 FOA channels, the exact loss site) and OmniAudio's latent flow-matching
-velocity MSE (its released rectified-flow objective, VAE and DiT, cached video features). These losses are
-not invariant; their targets move enormously with placement ($\sim$98\% for ViSAGe's
-directional-channel token targets, $\sim$126\% of scale for OmniAudio's diffusion target). What correcting placement does not do is lower them. On OmniAudio ($n{=}156$) the oracle is lower-loss in
-$80/156$ segments ($p{=}0.81$), a coin flip, its loss ratio pinned to $1.03\times$ (95\% CI
-$0.89$--$1.19$). On ViSAGe ($n{=}156$) the codec objective is higher for the corrected variant in
-$143/156$ ($+4.5\%$, 95\% CI $[+3.6,+5.3]$), and higher by the same amount, $+5.0\%$ $[+4.2,+5.8]$, for a variant re-steered to a wrong azimuth (random offset $\ge$60\deg): the cost is re-encoding, and right and wrong placement pay it alike. Kamath et
-al.~\cite{kamath_sensitivity} concurrently show general-purpose content-embedding metrics respond weakly to
-azimuth on synthetic sweeps; ours is, to our knowledge, the first instrumentation of the generators'
-own training objectives. A blind metric cannot explain why training fails to fix the error; an
-unrewarding loss can. We claim this for the released checkpoints on this corpus, not for the objectives in general.
+\subsection{Conditioning Inputs}
+\label{sec:cond}
+The exposed conditioning only partly controls azimuth. ViSAGe's camera-direction vector is its one input carrying world azimuth. Zeroed, it puts the source at world front wherever the crop points (81/156 windows within $\pm$20\deg{} of $0$\deg, 95.2\deg{} mean error); supplied, the error halves to 45.6\deg, the same as rotating the zeroed output by that yaw post hoc (45.9\deg{} mean), so the vector supplies a rotation. We cannot resolve an effect of the conditioning map at this sample size: on 38 paired LaSOT~\cite{lasot} clips (bounding-box azimuth reference), a uniform conditioning map scores 45.9\deg{} median against 48.5\deg{} with the correct map (paired mean $+0.6$\deg, 95\% CI $[-10.4,+12.1]$, $p{=}0.87$). OmniAudio exposes no azimuth input. We turn next to explicit grounding.
 
-\noindent\textbf{Mechanism 2: the exposed conditioning grounds azimuth only partially.} ViSAGe's camera-direction vector is the one input that carries world azimuth. Zeroed, ViSAGe puts the source near the crop centre (81/156 windows within $\pm$20\deg, 95.2\deg{} error); supplied, the error halves to 45.6\deg, the same as rotating the zeroed output by that yaw post hoc (45.9\deg): the vector buys a rotation, not the 0.4\deg{} the oracle shows is available. The position-carrying energy map adds nothing: a uniform map places no worse than the correct one (Sec.~\ref{sec:breadth}). OmniAudio exposes no direction input; pushing its guidance to CFG $20$ locks the motion shape (offset-removed 0.4\deg) but leaves absolute azimuth $\sim$47\deg{} wrong. We claim this for the
-released checkpoints and their exposed inputs, not that retraining could not ground the
-architectures.
+\subsection{Explicit Grounding}
+\label{sec:grounding}
+See2Sound's grounding picks the wrong object. It places its primary source within $\pm$2.2\deg{} of front in all 12 windows while the true azimuth ranges $\pm$174\deg: it selects the largest region, whose box centre is the panorama centre.
+As nothing enforces per-source direction, we impose it after generation by re-encoding along a trajectory.
 
-\noindent\textbf{Mechanism 3: explicit attribution stages pick the wrong object.} The field generators expose no attribution step to probe, so this mechanism is measured on pipelines. See2Sound's primary placed azimuth is
-within $\pm$2.2\deg{} of front in all 12 windows while the true azimuth ranges $\pm$174\deg: it
-selects the biggest visual region, whose bounding-box centre is the panorama centre. It mis-places by 90.3\deg{} (moving) / 69.5\deg{} (static) mean. An explicit 3D-placement stage relocates the problem to attribution, as does language grounding under domain shift (Sonic4D).
-
-\noindent\textbf{M1 and M2 are each necessary in a controlled setting, and we test that rather than argue it.} A placement-rewarding term cannot be judged without M2, so we vary loss and
-conditioning together on a controlled generator predicting directional gains from a
-conditioning map alone (ViSAGe's energy-map role; 3 seeds, 512 held-out clips per cell, seed spread $\le$7\deg).
-Five of six cells sit at chance (89.7\deg): the omni loss (93.6/90.9\deg{} with a position-carrying / uniform map), a four-channel magnitude loss (90.5/90.3\deg), and a signed four-channel loss under a uniform map (89.6\deg). Only a rewarding loss and a position-carrying map resolve it, at 0.4\deg. This is a sufficiency control on a toy (linear encoding, no content model or
-reverberation), not a retraining result.
-
-\section{The Parameter Method}
+\vspace{-8pt}
+\section{Re-encoding Along a Trajectory}
 \label{sec:fix}
-We re-encode the generator's own omni/timbre content ($W$) along a world DoA
-trajectory. The oracle trajectory is the mocap DoA; the predicted one a SAM2 vision track, mocap-seeded on frame~0 and mocap-pointed for the crop, both removed in turn below.
-This is DirAC-style synthesis~\cite{dirac} with a visual DoA estimator; we claim neither. The oracle is an existence proof: AzMAE 0.4\deg{} (moving) and 0.02\deg{} (static) on
-both models, so placement needs only a correct trajectory. The predicted variant recovers
-gross placement, at 14.3/5.4\deg{} (ViSAGe) and 13.4/5.4\deg{} (OmniAudio) per-window
-(Table~\ref{tab:main_scaled}), a $3$--$11\times$ reduction.
-The mocap seed is removable: an off-the-shelf zero-shot detector (Grounding-DINO, prompted
-with the source class) in its place gives 11.8\deg{} mean / 10.6\deg{} median on 13 of the 15 movers (two were added at scale-up) (clustered 12.3\deg), as good as the mocap-seeded track (15.2/12.3\deg, same subset); its one
-failure (instrument, 37\deg) fails under the mocap seed too, so it is scene-hard. This removes the frame-0 seed; the mocap-pointed FoV crop and the generator's mocap-derived
-conditioning map remain; the full-equirect arm below needs neither.
+\subsection{Oracle and Predicted Trajectories}
+\label{sec:oracle}
+Both subsections score movers only (Table~\ref{tab:subsets}). Given a trajectory, placement is recovered (Table~\ref{tab:main_scaled}): the oracle trajectory reaches a bound set by our decoder (0.4\deg{} on movers); the re-encoded field is a plane wave by definition ($\Psi{=}0.00$), so it preserves direction at the cost of the diffuse field: width and reverberant energy are neither preserved nor measured. The predicted variant recovers
+gross placement: raw exceeds predicted in 149/156 (ViSAGe)
+and 156/156 (OmniAudio) windows, and on the 41 movers in 31/41 and 41/41.
+The predicted track still uses mocap for its seed and crop; the seed can be removed. A zero-shot detector (Grounding-DINO, prompted
+with the source class) instead gives 11.8\deg{} mean / 10.6\deg{} median on the 13 pre-scale-up movers (two added later, none dropped) --- the mocap-seeded track scores 15.2\deg{} mean / 12.3\deg{} median on the same subset. The track's mocap-pointed crop remains; Sec.~\ref{sec:detector} removes it from the trajectory.
 
-\noindent\textbf{Fully mocap-free and non-circular.} To remove mocap entirely we take the
-highest-confidence detection (top-1) in the full equirect 360\deg{} frame and read its azimuth from
-the equirect longitude, a fixed camera-free mapping with one global sign, no mocap, no training. This places the source at 10.0\deg{} median per window ($n{=}13$; mean
-37.7\deg), and 17.1\deg{} median / 30.4\deg{} mean clustered over the 7 clips they nest
-in. Because this arm
-needs no generator we also run it on the
-entire qualifying mover population (Table~\ref{tab:subsets}): pooled
-8.3\deg{} median, $\sim$10$\times$ below the generators and flat across classes; the mean (20.8\deg) is carried by the few total attribution failures isolated next.
+\subsection{Mocap-Free Detector}
+\label{sec:detector}
+To remove mocap from the trajectory we take the top-1 detection in the full equirect 360\deg{} frame and read its azimuth from the longitude, a fixed mapping with no training. On the 13 movers this reads 10.0\deg{} median per window (clip-clustered 17.1\deg{} median); on all 43 qualifying movers (Table~\ref{tab:subsets}) it reads 8.3\deg{} median. On the 41 movers, motion shape is recovered too (clip-clustered AzMAE median 9.9\deg/9.8\deg; median $r{=}0.86$/$0.90$ against mocap). The windows above 45\deg{} (8 for ViSAGe, 9 for OmniAudio) carry the Table~\ref{tab:main_scaled} means; they are mostly domestic (class median 39.9\deg/38.9\deg{} vs under 10\deg{} elsewhere), where top-1 picks the wrong object. The detector was fixed before scoring; as a pre-registered second-detector check, OWLv2~\cite{owlv2} under identical prompts, threshold and mapping raises the re-encoded median to 56.0\deg/54.3\deg{} (mostly speech and domestic), while footsteps stay at 9--14\deg{} under both. They are not interchangeable: OWLv2 fails 16 windows that Grounding-DINO resolves and resolves none of its failures, so the swing is one detector losing sixteen attributions, not a coin toss. Nor is it capacity: grounding-dino-base moves the per-window median only 10.7\deg/11.3\deg{} to 9.9\deg/9.8\deg.
 
-\noindent\textbf{We measure the attribution bottleneck rather than assume it.} If attribution is the residual, a harder attribution problem should fail by gross, confident mistakes rather than gradually. Holding everything fixed (detector, prompt, frame rate, mapping, sign, not re-fitted) and re-running on all
-$8$ speech movers STARSS23 affords under the same $\ge 30$\deg{} span criterion gives $42.4$\deg{} median ($73.0$\deg{} mean)
+\subsection{Attribution Bottleneck}
+\label{sec:attrib}
+If attribution dominates the residual, a harder attribution problem should produce gross errors. With detector, prompt, mapping and sign fixed, re-running on
+$8$ speech movers selected by segment span ($\ge$30\deg) gives $42.4$\deg{} median ($73.0$\deg{} mean)
 against $10.0$\deg{} on non-speech.
-Four of eight segments score $2$--$9$\deg, as accurate as the best non-speech, while three land
-near-antipodal at $154$--$164$\deg, the detector having confidently grounded the wrong one of
-several equally person-shaped candidates.
-
 Selecting per frame the detection nearest the mocap azimuth, an oracle over
 the detector's own candidates, cuts the mocap-free error
-from $51.1$\deg{} to $6.3$\deg{} mean over all 21 movers---13 non-speech, 8 speech---($17.1\to5.3$\deg{} clip-clustered median),
-and on speech from $73.0$ to $7.0$\deg{} mean. The geometry is therefore accurate to
-${\sim}6$\deg{} and class-flat, and ${\sim}88\%$ of the mean error is attribution. This is a ranking failure, not a detection one: a box within $30$\deg{} of the true source is present in
-$96\%$ of frames, never below $67\%$ per segment, while a permutation null shuffling the target azimuth within
-each frame's candidate set gives $21.2$\deg{} median, with $0/200$ draws reaching the oracle. Mocap-free geometric rules (circular-median, densest-cluster, smoothest-track: $68$--$96$\deg) and generic audio--visual scoring (motion--envelope synchrony, a joint audio--image embedding~\cite{imagebind}) all lose to top-1's $10.0$\deg. Yet the residual looks tractable. A correct face is trackable in only
-${\sim}$a sixth of frames but a correct box is present in $96\%$, so an active speaker
-detector~\cite{talknet} need only decide which person. We tried one, post hoc: it fixed two of the three antipodal segments but improved only $4$ of $8$ overall, cost non-speech $3$\deg, and broke one of four pre-registered held-out windows ($4.6\to59$\deg), so we report it as an unsuccessful probe, not a result.
+from $51.1$\deg{} to $6.3$\deg{} mean over the 21 movers with detector candidate sets (clip-clustered median $17.1\to5.3$\deg),
+and on speech from $73.0$ to $7.0$\deg{} mean. The correct object is detected but not ranked first: a box within $30$\deg{} of the true source is present in
+$96\%$ of frames, never below $67\%$ per window, while a permutation null over the candidate sets gives $21.2$\deg{} median, with $0/200$ draws reaching the oracle.
 
-\section{Breadth and Robustness}
-\label{sec:breadth}
-\noindent\textbf{Scene breadth (LaSOT).} Across 46 LaSOT categories scored vs on-screen
-bbox-azimuth, both generators over-spin (span-comp median $2.0$--$2.5\times$) and track weakly
-($r$ 0.36--0.43). Control: ViSAGe fed a uniform
-energy map scores AzMAE 45.9\deg{} median against 48.5\deg{} with the correct bbox map on the
-same clips ($n{=}38$ paired; difference $+0.6$\deg, 95\% CI $[-10.4,+12.1]$; sign test 20/38, $p{=}0.87$), so any effect of being told where the source is lies inside $\pm$12\deg{} at $n{=}38$.
+\vspace{-8pt}
+\section{Discussion}
+\label{sec:discussion}
+\subsection{What the Findings Imply}
+\label{sec:implications}
+For evaluating V2SA systems, trajectory-resolved placement error needs per-source real ground truth. Content metrics and FAD ignore a $\sim$56\deg{} correction (Sec.~\ref{sec:objectives}), a global hit-rate cannot resolve the trajectory (Sec.~\ref{sec:related}), and an audio-estimated reference can inherit an estimator floor like ours (Sec.~\ref{sec:eval}). A span figure needs a real-field anchor, since our decoder exaggerates span $3.45\times$ even there (Table~\ref{tab:main_scaled}B), and a mocap-free result must report its detector, since a detector swap changes its error several-fold (Sec.~\ref{sec:detector}).
 
-\section{Limitations and Conclusion}
+For generator design, neither the objectives nor the content metrics reward placement (Sec.~\ref{sec:objectives}) and the exposed conditioning supplies at most a rotation (Sec.~\ref{sec:cond}), yet direction is separable from the generated content (Sec.~\ref{sec:oracle}). We read this, untested, as placement needing to enter explicitly, as a training signal or a per-source direction input.
+
+
+\subsection{Limitations and Future Work}
+\label{sec:limits}
+Per-source CIs on the continuous movers rest on 8 sources with a 17.6\deg{} median real-recording floor, at which the 13--14\deg{} predicted variant sits; Holm correction over the two loss sign tests, the LaSOT test and the listening control changes no verdict; other intervals are descriptive. MRSAudio (Sec.~\ref{sec:related}) is the candidate second corpus for widening it. Our comparisons are geometric. Our pre-registered binaural listening test ($n{=}19$) failed its validity gate under static-head first-order rendering (listeners could not beat a constant answer on the real recording), so we make no perceptual claim; a head-tracked higher-order test is the next attempt.
+
+\vspace{-8pt}
+\section{Conclusion}
 \label{sec:concl}
-\noindent\textbf{Limitations.} Widening from the 15 continuously sounding movers to all 41
-crop-feasible windows that both models scored (28 sources, 12 rooms; the 26 added are intermittent
-speech and footsteps, in Table~\ref{tab:main_scaled}'s metric) keeps the ordering: raw 44.2/67.9\deg,
-predicted 20.9/19.9\deg, oracle 0.5\deg{} (0.4\deg{} on the 15), raw above predicted in 31/41 (ViSAGe) and 37/41 (OmniAudio).
-The matched constant-azimuth bar is 78.8\deg{} on this set, which ViSAGe's raw clears and OmniAudio's does not;. The real-loss instrumentation reconstructs OmniAudio's objective from
-its released sampler convention; the $+4.5\%$ is a re-encoding cost, not a preference. ViSAGe's direction vector is set from the crop yaw only; its elevation component is left at the horizon. A pre-registered binaural listening test
-($n{=}19$) failed its own validity gate: listeners could not beat a constant answer even on the real recording (68\% front--back confusion under non-individual static-head binaural rendering), an apparatus failure rather than inaudibility, so we make no perceptual claim either way.
+Against optical-mocap DoA, two released V2SA generators place sources 40--90\deg{} from their true azimuth without detectably tracking motion. The error lies in the generated field, and on this corpus neither their objectives nor their conditioning enforce placement. Re-encoding their own content along a mocap-free trajectory recovers median placement without retraining, so direction is separable from content; the residual is mostly visual attribution, and the re-encoding is a bound, not a system. Placement should therefore be measured against per-source real ground truth, and entered explicitly as a generator input.
 
-\noindent\textbf{Conclusion.} Placement is a low-dimensional parameter that no current objective
-rewards. Re-encoding it along a predicted trajectory recovers placement without retraining, and what
-is left is not geometry but deciding which visible object is sounding. Our control suggests that
-closing the gap inside a generator needs both a placement-rewarding loss and position-carrying
-conditioning; benchmark and code will be released.
+\section{Acknowledgement}
+\begin{sloppypar}
+This work was supported by the InnoCORE program of the Ministry of Science and ICT (AI Meta-Scientist, N10260110).
+\end{sloppypar}
 
 \bibliographystyle{IEEEbib}
-\bibliography{refs}
+{\small\bibliography{refs}}
 
 \end{document}

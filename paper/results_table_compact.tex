@@ -1,39 +1,45 @@
-% COMPACT (single-column) master results table --- ICASSP 2027 B11 length cut.
-% Identical numbers to ../spike_week12/C4_scaleup/results/results_table_scaled.tex, which
-% remains the authoritative full-width version (per-window AND per-source 95% bootstrap CIs).
-% Here the per-source cluster-robust means are kept in the table and the CIs move to the
-% footnote, to fit the 4-page ICASSP body. Nothing is retracted.
-\begin{table}[t]
+% COMPACT (single-column) master results table --- ICASSP 2027.
+% Block A: identical numbers to ../spike_week12/C4_scaleup_dirfix/results/results_table_scaled.tex
+% (per-window AND per-source 95% bootstrap CIs there). Block B: 41 crop-feasible movers, from
+% ../spike_week12/R2_movers/hi_metric_all_movers_dirfix.json (means, medians) and
+% ../spike_week12/C7_movers_span/results/span_movers.json (span ratios, source-clustered CIs).
+% 2026-09-14 revision: caption shortened; variant definitions, camera-vector footnote and the
+% OmniAudio channel-order check moved to Sec. 3 (Generators, inputs and re-encoded variants);
+% paired win counts (149/156, 156/156) moved to Sec. 6.1. See CUT_LOG.md.
+\begin{table}[!t]
 \centering
-\caption{Trajectory fidelity on STARSS23 optical-mocap DoA (energy-weighted, native
-intensity-vector): 15 moving + 141 static windows, 67 sources / 13 rooms. Oracle = re-steer of the
-generator's own content along the mocap trajectory; predicted = along a SAM2 vision track (mocap-seeded on frame 0; the mocap-free arm is in Sec.~\ref{sec:fix}). Windows nest
-within sources, hence both means.}
+\caption{AzMAE (degrees, intensity-vector DoA) against STARSS23 mocap, by arm (Sec.~\ref{sec:eval}). A: main set, per window and per source. B: the 41 mover windows both models scored, with the decoded-to-true span ratio. ViSAGe seed~0 (the lowest of its five; Sec.~\ref{sec:placement}). Bold: the detector-only (det.) result, Grounding-DINO; OWLv2 gives 56.0/54.3 (Sec.~\ref{sec:detector}); --- = not applicable.}
 \label{tab:main_scaled}
-\footnotesize
-\setlength{\tabcolsep}{4pt}
-\begin{tabular}{llcccc}
+\small
+\setlength{\tabcolsep}{1.25pt}
+\begin{tabular}{llcccc|ccc}
 \toprule
-& & \multicolumn{2}{c}{per-window} & \multicolumn{2}{c}{per-source} \\
-\cmidrule(lr){3-4}\cmidrule(lr){5-6}
-Model & Variant & mov. & stat. & mov. & stat. \\
+& & \multicolumn{4}{c|}{A: main set (156 win.)} & \multicolumn{3}{c}{B: 41 movers} \\
+& & \multicolumn{2}{c}{per-window} & \multicolumn{2}{c|}{per-source} & & & span \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-9}
+\textbf{Model} & \textbf{Variant} & \textbf{mov.} & \textbf{stat.} & \textbf{mov.} & \textbf{stat.} & \textbf{mean} & \textbf{med.} & \textbf{ratio} \\
 \midrule
-\multirow{3}{*}{\shortstack[l]{ViSAGe\\ \scriptsize AR-DAC}}
- & raw$^{\dagger}$ & 42.3 & 46.0 & 39.8 & 50.0 \\
- & predicted & 14.3 & 5.4 & 14.4 & 6.3 \\
- & oracle    & \textbf{0.42} & \textbf{0.02} & \textbf{0.43} & \textbf{0.02} \\
+\multirow{4}{*}{\shortstack[l]{ViSAGe\\ \small AR codec}}
+ & raw & 42.3 & 46.0 & 39.8 & 50.0 & 44.2 & 37.3 & 2.61 \\
+ & predicted & 14.3 & 5.4 & 14.4 & 6.3 & 20.9 & 13.8 & -- \\
+ & det.      & -- & -- & -- & -- & \textbf{28.5} & \textbf{10.7} & 1.45 \\
+ & oracle    & 0.42 & 0.02 & 0.43 & 0.02 & 0.46 & 0.4 & -- \\
 \midrule
-\multirow{3}{*}{\shortstack[l]{OmniAudio\\ \scriptsize diffusion}}
- & raw$^{\S}$ & 70.2 & 61.4 & 67.5 & 65.1 \\
- & predicted  & 13.4 & 5.4 & 13.9 & 6.2 \\
- & oracle     & \textbf{0.39} & \textbf{0.02} & \textbf{0.39} & \textbf{0.02} \\
+\multirow{4}{*}{\shortstack[l]{OmniAudio\\ \small flow matching}}
+ & raw & 94.1 & 86.8 & 88.6 & 88.4 & 92.5 & 90.8 & 5.47 \\
+ & predicted  & 13.4 & 5.4 & 13.9 & 6.2 & 19.9 & 14.1 & -- \\
+ & det.       & -- & -- & -- & -- & \textbf{27.2} & \textbf{11.3} & 1.45 \\
+ & oracle     & 0.39 & 0.02 & 0.39 & 0.02 & 0.48 & 0.5 & -- \\
+\midrule
+\multicolumn{2}{l}{real FOA (block-B floor)} & -- & -- & -- & -- & 37.2 & 34.8 & 3.45 \\
+\multicolumn{2}{l}{best constant azimuth} & 66.6 & 79.4 & -- & -- & 78.8 & -- & -- \\
+\multicolumn{2}{l}{uniform random} & 90.6 & 90.6 & -- & -- & 90.6 & -- & -- \\
 \bottomrule
 \end{tabular}
 \vspace{2pt}
-\begin{flushleft}\scriptsize
-AzMAE $\downarrow$ in degrees. Raw per-source 95\% bootstrap CIs: ViSAGe [26.8,53.0] / [41.5,59.3],
-OmniAudio [54.0,80.7] / [57.2,72.9] (moving/static); oracle CIs $\pm$0.12 or tighter.
-Paired per window, raw exceeds predicted in 149/156 (ViSAGe) and 154/156 (OmniAudio), and oracle in 156/156 for both.
-$^{\dagger}$camera-direction vector set to the crop yaw (Sec.~\ref{sec:results}). $^{\S}$per-window best of two channel orderings (charitable; a fixed ordering gives 86.4\deg). Seed 0.
+\begin{flushleft}\small
+Raw per-source 95\% CIs (A, mov./stat.): ViSAGe [26.8,53.0]/[41.5,59.3], OmniAudio [70.2,106.5]/[81.5,95.3];
+oracle $\pm$0.12 or tighter. Span ratio (B): means, source-clustered 95\% CIs [2.02,3.30] and
+[4.45,6.49].
 \end{flushleft}
 \end{table}
