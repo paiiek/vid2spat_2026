@@ -3805,22 +3805,22 @@
   },
   {
    "path": "code/direction_fix/run_dirfix_all.sh",
-   "bytes": 1625,
-   "sha256_16": "00aa0d5c9137b3f0",
+   "bytes": 1373,
+   "sha256_16": "964cf4a75ad96d71",
    "supports": "",
    "source": "icassp2027/planning/reviews_2026-09-08/run_dirfix_all.sh"
   },
   {
    "path": "code/direction_fix/rot_rescore.py",
-   "bytes": 1828,
-   "sha256_16": "f79ae2f5a94a9fb1",
+   "bytes": 1816,
+   "sha256_16": "e73f967f75f7e018",
    "supports": "post-hoc crop-yaw rotation check",
    "source": "icassp2027/planning/reviews_2026-09-08/rot_rescore.py"
   },
   {
    "path": "code/direction_fix/pilot_direction_run.sh",
-   "bytes": 1530,
-   "sha256_16": "7a362f42102bbd91",
+   "bytes": 1278,
+   "sha256_16": "49a777af5b2cf8b1",
    "supports": "",
    "source": "icassp2027/planning/reviews_2026-09-08/pilot_direction_run.sh"
   },
@@ -3875,8 +3875,8 @@
   },
   {
    "path": "provenance/V2_number_verification.md",
-   "bytes": 6155,
-   "sha256_16": "af6031435eb6db36",
+   "bytes": 6148,
+   "sha256_16": "ceabf38eb2e75de5",
    "supports": "independent number audit of the corrected manuscript",
    "source": "icassp2027/planning/reviews_2026-09-08/V2_number_verification.md"
   },
